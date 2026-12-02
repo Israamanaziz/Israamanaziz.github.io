@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Linux Text Processing | Bioinformatics With Isra</title>
+
+    <meta name="description"
+        content="Learn Linux text processing for bioinformatics: view, search, count, sort and summarise FASTA, FASTQ and count tables with grep, cut, sort, uniq, sed and awk.">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="nav-inner">
+
+                <a href="../index.html" class="nav-logo">
+                    Isra Aman Aziz
+                </a>
+
+                <ul>
+                    <li><a href="../index.html">About</a></li>
+                    <li><a href="../work.html">Work</a></li>
+               <!-- <li><a href="personal.html">Personal</a></li> -->
+                    <li><a href="../blog.html" class="active">Blog</a></li>
+                    <li><a href="../resources.html">Resources</a></li>
+                
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="page">
+
+        <div class="container article">
+
+            <p class="crumb">
+                <a href="../blog.html">← Back to Blog</a>
+            </p>
+
+            <div class="article-meta">
+                <span class="chapter-no">LESSON 03</span>
+            </div>
+
+            <h1>Linux Text Processing</h1>
+
+            <p class="lede">
+                Bioinformatics files are plain text, which means a few
+                simple commands can tell you a lot about your data.
+                In this lesson, we will view, search, count, sort and
+                summarise FASTA and FASTQ files from the terminal.
+            </p>
+
+            <div class="article-body">
+
+                <h2>1. Why text processing matters</h2>
+
+                <p>
+                    Most bioinformatics data is plain text. FASTA files, FASTQ files, annotation files and count tables can all be opened, searched and summarised from the terminal without any special software.
+                </p>
+
+                <p>
+                    The commands in this lesson let you answer questions like these in seconds:
+                </p>
+
+                <ul>
+                    <li>How many sequences are in my FASTA file?</li>
+                    <li>How many reads are in my FASTQ file?</li>
+                    <li>Which genes have the highest counts?</li>
+                    <li>Which sequence headers mention a particular organism?</li>
+                </ul>
+
+                <h2>2. Create practice files</h2>
+
+                <p>
+                    Let's make small files so you can try every command. Go to your project folder and run the following.
+                </p>
+
+                <p>
+                    First, a FASTA file with four sequences:
+                </p>
+
+                <pre><code>cat &gt; sample.fasta &lt;&lt; 'EOF'
+&gt;gene1 Escherichia coli
+ATGCGTACGTTAGC
+&gt;gene2 Bacteroides fragilis
+GGCTAAGCTTAGCA
+&gt;gene3 Escherichia coli
+ATGAAACCCGGGTT
+&gt;gene4 Bacteroides fragilis
+TTGACCGGATCCAA
+EOF</code></pre>
+
+                <p>
+                    Next, a FASTQ file with three reads. Each read takes four lines: the read name, the sequence, a plus sign and the quality scores.
+                </p>
+
+                <pre><code>cat &gt; sample.fastq &lt;&lt; 'EOF'
+@read1
+ATGCGTACGT
++
+IIIIIIIIII
+@read2
+GGCTAAGCTT
++
+IIIIIHHHII
+@read3
+ATGAAACCCG
++
+IIIIIIIIII
+EOF</code></pre>
+
+                <p>
+                    Finally, a small tab-separated count table. Type a real Tab between the columns, or use the printf command below, which adds the tabs for you.
+                </p>
+
+                <pre><code>printf 'gene_id\tcontrol\ttreated\nGeneA\t120\t340\nGeneB\t85\t90\nGeneC\t500\t210\nGeneD\t12\t450\n' &gt; counts.tsv</code></pre>
+
+                <p>
+                    Check that the files exist:
+                </p>
+
+                <pre><code>ls</code></pre>
+
+                <h2>3. Viewing files</h2>
+
+                <h3>Command 1: cat</h3>
+
+                <p>
+                    <code>cat</code> prints a whole file on the screen. Use it for small files only.
+                </p>
+
+                <pre><code>cat sample.fasta</code></pre>
+
+                <h3>Command 2: head and tail</h3>
+
+                <p>
+                    <code>head</code> shows the beginning of a file and <code>tail</code> shows the end. By default they show 10 lines. Use <code>-n</code> to choose how many.
+                </p>
+
+                <pre><code>head -n 2 sample.fasta</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>&gt;gene1 Escherichia coli
+ATGCGTACGTTAGC</code></pre>
+
+                <pre><code>tail -n 2 sample.fasta</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>&gt;gene4 Bacteroides fragilis
+TTGACCGGATCCAA</code></pre>
+
+                <p>
+                    Sequencing files can be several gigabytes, so <code>head</code> is the safest way to peek at them.
+                </p>
+
+                <h3>Command 3: less</h3>
+
+                <p>
+                    <code>less</code> lets you scroll through a large file one page at a time.
+                </p>
+
+                <pre><code>less sample.fasta</code></pre>
+
+                <p>
+                    Use the arrow keys to move and press <code>q</code> to quit.
+                </p>
+
+                <h2>4. Counting with wc</h2>
+
+                <p>
+                    <code>wc</code> means word count. With <code>-l</code> it counts lines.
+                </p>
+
+                <pre><code>wc -l sample.fasta</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>8 sample.fasta</code></pre>
+
+                <p>
+                    A FASTQ read uses exactly four lines, so the number of reads is the number of lines divided by four:
+                </p>
+
+                <pre><code>wc -l sample.fastq</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>12 sample.fastq</code></pre>
+
+                <p>
+                    12 lines divided by 4 gives 3 reads.
+                </p>
+
+                <h2>5. Searching with grep</h2>
+
+                <p>
+                    <code>grep</code> prints the lines that match a pattern. It is probably the command you will use most.
+                </p>
+
+                <p>
+                    Show every FASTA header. Headers start with a <code>&gt;</code> sign:
+                </p>
+
+                <pre><code>grep "&gt;" sample.fasta</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>&gt;gene1 Escherichia coli
+&gt;gene2 Bacteroides fragilis
+&gt;gene3 Escherichia coli
+&gt;gene4 Bacteroides fragilis</code></pre>
+
+                <p>
+                    Some useful options:
+                </p>
+
+                <ul>
+                    <li><code>-c</code>: counts matching lines instead of printing them.</li>
+                    <li><code>-n</code>: shows the line number of each match.</li>
+                    <li><code>-i</code>: ignores upper and lower case.</li>
+                    <li><code>-v</code>: shows the lines that do not match.</li>
+                    <li><code>-A 1</code>: also shows 1 line After each match.</li>
+                </ul>
+
+                <p>
+                    Count the sequences in a FASTA file:
+                </p>
+
+                <pre><code>grep -c "&gt;" sample.fasta</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>4</code></pre>
+
+                <p>
+                    Find which lines mention E. coli:
+                </p>
+
+                <pre><code>grep -n "coli" sample.fasta</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>1:&gt;gene1 Escherichia coli
+5:&gt;gene3 Escherichia coli</code></pre>
+
+                <p>
+                    Show only the sequence lines, without the headers:
+                </p>
+
+                <pre><code>grep -v "&gt;" sample.fasta</code></pre>
+
+                <p>
+                    Show the header of gene2 together with its sequence:
+                </p>
+
+                <pre><code>grep -A 1 "gene2" sample.fasta</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>&gt;gene2 Bacteroides fragilis
+GGCTAAGCTTAGCA</code></pre>
+
+                <h2>6. Selecting columns with cut</h2>
+
+                <p>
+                    <code>cut</code> pulls out columns from a table. Tab is the default separator, so it works directly on <code>counts.tsv</code>.
+                </p>
+
+                <p>
+                    Show columns 1 and 3 (the gene and the treated count):
+                </p>
+
+                <pre><code>cut -f1,3 counts.tsv</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>gene_id	treated
+GeneA	340
+GeneB	90
+GeneC	210
+GeneD	450</code></pre>
+
+                <p>
+                    For files that use another separator, set it with <code>-d</code>. For example, to take everything after the first word of a FASTA header, use a space as the separator:
+                </p>
+
+                <pre><code>grep "&gt;" sample.fasta | cut -d" " -f2-</code></pre>
+
+                <p>
+                    The <code>-f2-</code> means column 2 and everything after it. Do not worry about the <code>|</code> symbol yet. We will cover it in section 8.
+                </p>
+
+                <h2>7. Sorting with sort and uniq</h2>
+
+                <p>
+                    <code>sort</code> puts lines in order. Useful options:
+                </p>
+
+                <ul>
+                    <li><code>-n</code>: sorts numbers properly (without it, 100 comes before 20).</li>
+                    <li><code>-r</code>: reverses the order.</li>
+                    <li><code>-k3,3</code>: sorts by column 3.</li>
+                </ul>
+
+                <p>
+                    Sort the genes by treated count, highest first. <code>tail -n +2</code> skips the header line:
+                </p>
+
+                <pre><code>tail -n +2 counts.tsv | sort -k3,3nr</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>GeneD	12	450
+GeneA	120	340
+GeneC	500	210
+GeneB	85	90</code></pre>
+
+                <p>
+                    <code>uniq</code> removes repeated lines, but only when they sit next to each other. That is why it is almost always used after <code>sort</code>. With <code>-c</code> it counts how many times each line appears.
+                </p>
+
+                <p>
+                    Count how many sequences belong to each organism:
+                </p>
+
+                <pre><code>grep "&gt;" sample.fasta | cut -d" " -f2- | sort | uniq -c</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>      2 Bacteroides fragilis
+      2 Escherichia coli</code></pre>
+
+                <h2>8. Pipes and redirection</h2>
+
+                <p>
+                    The pipe symbol <code>|</code> sends the output of one command into the next. This lets you build small tools out of simple commands.
+                </p>
+
+                <p>
+                    Count the sequences in a FASTA file a second way:
+                </p>
+
+                <pre><code>grep "&gt;" sample.fasta | wc -l</code></pre>
+
+                <p>
+                    Read it from left to right: find the header lines, then count them.
+                </p>
+
+                <p>
+                    The <code>&gt;</code> symbol saves output into a file instead of printing it:
+                </p>
+
+                <pre><code>grep "&gt;" sample.fasta &gt; headers.txt</code></pre>
+
+                <p>
+                    Use <code>&gt;&gt;</code> to add to the end of a file without overwriting it.
+                </p>
+
+                <p>
+                    Be careful. A single <code>&gt;</code> replaces the file if it already exists.
+                </p>
+
+                <h2>9. A little sed and awk</h2>
+
+                <p>
+                    <code>sed</code> and <code>awk</code> are large tools. At this stage you only need a few simple patterns.
+                </p>
+
+                <h3>sed: find and replace</h3>
+
+                <p>
+                    The pattern is <code>s/old/new/</code>. Add a K-12 label to the first header:
+                </p>
+
+                <pre><code>sed "s/coli/coli K-12/" sample.fasta | head -n 1</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>&gt;gene1 Escherichia coli K-12</code></pre>
+
+                <p>
+                    <code>sed</code> prints the changed text on the screen and leaves the original file as it was. Add a prefix to every sequence name:
+                </p>
+
+                <pre><code>sed 's/^&gt;/&gt;seq_/' sample.fasta | head -n 2</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>&gt;seq_gene1 Escherichia coli
+ATGCGTACGTTAGC</code></pre>
+
+                <p>
+                    Here <code>^</code> means the start of the line.
+                </p>
+
+                <h3>awk: work with columns</h3>
+
+                <p>
+                    <code>awk</code> reads a file line by line. Inside it, <code>$1</code> is column 1, <code>$2</code> is column 2 and <code>NR</code> is the current line number.
+                </p>
+
+                <p>
+                    Show only genes with a treated count above 200:
+                </p>
+
+                <pre><code>awk '$3 &gt; 200' counts.tsv</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>gene_id	control	treated
+GeneA	120	340
+GeneC	500	210
+GeneD	12	450</code></pre>
+
+                <p>
+                    The header line is printed too because the text "treated" is compared as a string. Skip the header by using <code>NR &gt; 1</code>:
+                </p>
+
+                <pre><code>awk 'NR &gt; 1 &amp;&amp; $3 &gt; 200' counts.tsv</code></pre>
+
+                <p>
+                    Add up the control column:
+                </p>
+
+                <pre><code>awk 'NR &gt; 1 {sum += $2} END {print sum}' counts.tsv</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>717</code></pre>
+
+                <p>
+                    Print only the sequence line of each FASTQ read. The sequence is line 2 of every group of four:
+                </p>
+
+                <pre><code>awk 'NR % 4 == 2' sample.fastq</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>ATGCGTACGT
+GGCTAAGCTT
+ATGAAACCCG</code></pre>
+
+                <h2>10. Working with real sequencing files</h2>
+
+                <p>
+                    Real FASTQ files are usually compressed and end in <code>.gz</code>. You do not need to unzip them first. <code>zcat</code> prints the contents of a compressed file, so it works with <code>head</code>, <code>wc</code> and <code>grep</code> through a pipe.
+                </p>
+
+                <p>
+                    Look at the first read of a compressed file (create the compressed copy first with <code>gzip -k sample.fastq</code>):
+                </p>
+
+                <pre><code>gzip -k sample.fastq
+zcat sample.fastq.gz | head -n 4</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>@read1
+ATGCGTACGT
++
+IIIIIIIIII</code></pre>
+
+                <p>
+                    Count the reads in a compressed FASTQ file:
+                </p>
+
+                <pre><code>echo $(( $(zcat sample.fastq.gz | wc -l) / 4 ))</code></pre>
+
+                <p>
+                    Output:
+                </p>
+
+                <pre><code>3</code></pre>
+
+                <p>
+                    Always count reads by dividing the number of lines by four. Searching for lines that start with <code>@</code> is not reliable, because quality scores can also begin with that character.
+                </p>
+
+                <p>
+                    These checks are a quick way to confirm that a download is complete before running tools such as FastQC, Fastp or Salmon.
+                </p>
+
+                <h2>11. Quick command reference</h2>
+
+                <div class="table-wrap">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Command</th>
+                                <th>Purpose</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td><code>cat</code></td>
+                                <td>Prints a whole file.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>head -n 5</code></td>
+                                <td>Shows the first 5 lines.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>tail -n 5</code></td>
+                                <td>Shows the last 5 lines.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>less</code></td>
+                                <td>Scrolls through a file page by page.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>wc -l</code></td>
+                                <td>Counts lines.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>grep</code></td>
+                                <td>Prints lines that match a pattern.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>grep -c</code></td>
+                                <td>Counts matching lines.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>grep -v</code></td>
+                                <td>Prints lines that do not match.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>cut -f1,3</code></td>
+                                <td>Selects columns 1 and 3 of a tab-separated file.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>sort -n</code></td>
+                                <td>Sorts numerically.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>uniq -c</code></td>
+                                <td>Counts repeated lines (use after sort).</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>|</code></td>
+                                <td>Sends output of one command into the next.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>&gt;</code></td>
+                                <td>Saves output into a file.</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+
+                <h2>12. Practice</h2>
+
+                <p>
+                    Open your Ubuntu terminal and complete these tasks using the practice files:
+                </p>
+
+                <ol>
+                    <li>Show the first 6 lines of <code>sample.fasta</code>.</li>
+                    <li>Count how many sequences <code>sample.fasta</code> contains.</li>
+                    <li>Print only the headers that mention <code>Bacteroides</code> and save them to <code>bacteroides_headers.txt</code>.</li>
+                    <li>Count how many reads <code>sample.fastq</code> contains.</li>
+                    <li>Show columns 1 and 2 of <code>counts.tsv</code>.</li>
+                    <li>Sort <code>counts.tsv</code> by the control column, highest first, without the header line.</li>
+                    <li>Use <code>awk</code> to print the genes with a control count above 100.</li>
+                </ol>
+
+                <h2>For more:</h2>
+
+                <ul>
+                    <li>
+                        <a href="https://www.gnu.org/software/grep/manual/grep.html">
+                            GNU grep manual
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.gnu.org/software/gawk/manual/gawk.html">
+                            GNU awk user guide
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.gnu.org/software/sed/manual/sed.html">
+                            GNU sed manual
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="chapter-nav">
+
+                <a href="linux_file_navigation.html">
+                    <span>← Previous lesson</span>
+                    <strong>Linux File Navigation</strong>
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>
+            <a href="../blog.html">Back to blog</a>
+            · Bioinformatics with Isra
+        </p>
+    </footer>
+
+</body>
+</html>
