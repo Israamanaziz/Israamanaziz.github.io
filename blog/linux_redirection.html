@@ -58,13 +58,13 @@
                 <p>
                     Now let's learn how to keep them. There are just five small symbols, and we'll go through them one at a time with simple commands.
                 </p>
-                <h2>2. Make a practice folder</h2>
+                <h2>1. Make a practice folder</h2>
                 <p>
                     Make a new folder and go inside. Everything in this lesson happens here.
                 </p>
                 <pre><code>mkdir redirect_practice
 cd redirect_practice</code></pre>
-                <h2>3. Save output with &gt;</h2>
+                <h2>2. Save output with &gt;</h2>
                 <p>
                     Normally <code>echo</code> prints text on the screen.
                 </p>
@@ -97,7 +97,7 @@ cat a.txt</code></pre>
                 <p>
                     "hello" is gone. <code>&gt;</code> replaces the whole file. Remember that.
                 </p>
-                <h2>4. Add to a file with &gt;&gt;</h2>
+                <h2>3. Add to a file with &gt;&gt;</h2>
                 <p>
                     <code>&gt;&gt;</code> adds a new line at the end. Nothing is replaced.
                 </p>
@@ -115,7 +115,7 @@ more</code></pre>
                 <p>
                     <code>&gt;</code> starts. <code>&gt;&gt;</code> adds.
                 </p>
-                <h2>5. Read from a file with &lt;</h2>
+                <h2>4. Read from a file with &lt;</h2>
                 <p>
                     First, a command that counts lines:
                 </p>
@@ -135,7 +135,7 @@ more</code></pre>
                 <p>
                     <code>&lt;</code> hands the file to the command. This time you get only the number.
                 </p>
-                <h2>6. Connect commands with |</h2>
+                <h2>5. Connect commands with |</h2>
                 <p>
                     <code>|</code> takes the output of one command and gives it to the next. First make a second file:
                 </p>
@@ -160,7 +160,7 @@ b.txt</code></pre>
                 <p>
                     <code>|</code> goes to another command. <code>&gt;</code> goes to a file.
                 </p>
-                <h2>7. Save error messages with 2&gt;</h2>
+                <h2>6. Save error messages with 2&gt;</h2>
                 <p>
                     Ask for a file that does not exist:
                 </p>
@@ -181,7 +181,7 @@ cat error.txt</code></pre>
                 <p>
                     The screen stayed quiet. The error is saved in a file.
                 </p>
-                <h2>8. One tiny bioinformatics example</h2>
+                <h2>7. One tiny bioinformatics example</h2>
                 <p>
                     Make a list of gene names, one per line, then count them and save the answer:
                 </p>
@@ -197,7 +197,7 @@ cat gene_count.txt</code></pre>
                 <p>
                     <code>&gt;</code> started the list. <code>&gt;&gt;</code> added to it. <code>&lt;</code> fed it to <code>wc</code>. The final <code>&gt;</code> saved the count. All five ideas in one example, using only plain text.
                 </p>
-                <h2>9. Quick reference</h2>
+                <h2>8. Quick reference</h2>
                 <div class="table-wrap">
 
                     <table>
@@ -239,7 +239,7 @@ cat gene_count.txt</code></pre>
 
                 </div>
 
-                <h2>10. Practice</h2>
+                <h2>9. Practice</h2>
                 <p>
                     Your turn. Open your Ubuntu terminal, inside <code>redirect_practice</code>:
                 </p>
