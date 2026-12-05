@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Linux Redirection and Pipes | Bioinformatics With Isra</title>
+
+    <meta name="description"
+        content="Learn Linux redirection for bioinformatics: the most used symbols &gt;, &gt;&gt;, &lt;, | and 2&gt; to save, add, read and connect command output.">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="nav-inner">
+
+                <a href="../index.html" class="nav-logo">
+                    Isra Aman Aziz
+                </a>
+
+                <ul>
+                    <li><a href="../index.html">About</a></li>
+                    <li><a href="../work.html">Work</a></li>
+               <!-- <li><a href="personal.html">Personal</a></li> -->
+                    <li><a href="../blog.html" class="active">Blog</a></li>
+                    <li><a href="../resources.html">Resources</a></li>
+                
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="page">
+
+        <div class="container article">
+
+            <p class="crumb">
+                <a href="../blog.html">← Back to Blog</a>
+            </p>
+
+            <div class="article-meta">
+                <span class="chapter-no">LESSON 04</span>
+            </div>
+
+            <h1>Linux Redirection and Pipes</h1>
+
+            <p class="lede">
+                Save your results. Connect your commands.
+                Five small symbols, one at a time.
+            </p>
+
+            <div class="article-body">
+
+                <h2>1. Where we are</h2>
+                <p>
+                    In Lesson 03 you ran commands and the results appeared on the screen. Then they were gone.
+                </p>
+                <p>
+                    Now we learn to keep them. Just five small symbols. We will learn them one at a time, with the simplest commands.
+                </p>
+                <h2>2. Make a practice folder</h2>
+                <p>
+                    Make a new folder and go inside. Everything in this lesson happens here.
+                </p>
+                <pre><code>mkdir redirect_practice
+cd redirect_practice</code></pre>
+                <h2>3. Save output with &gt;</h2>
+                <p>
+                    Normally <code>echo</code> prints text on the screen.
+                </p>
+                <pre><code>echo "hello"</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>hello</code></pre>
+                <p>
+                    Add <code>&gt;</code> and the text goes into a file instead.
+                </p>
+                <pre><code>echo "hello" &gt; a.txt</code></pre>
+                <p>
+                    Nothing printed. Look inside the file with <code>cat</code>:
+                </p>
+                <pre><code>cat a.txt</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>hello</code></pre>
+                <p>
+                    Now run <code>&gt;</code> again on the same file:
+                </p>
+                <pre><code>echo "bye" &gt; a.txt
+cat a.txt</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>bye</code></pre>
+                <p>
+                    "hello" is gone. <code>&gt;</code> replaces the whole file. Remember that.
+                </p>
+                <h2>4. Add to a file with &gt;&gt;</h2>
+                <p>
+                    <code>&gt;&gt;</code> adds a new line at the end. Nothing is replaced.
+                </p>
+                <pre><code>echo "hello" &gt; a.txt
+echo "more" &gt;&gt; a.txt
+cat a.txt</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>hello
+more</code></pre>
+                <p>
+                    First line: <code>&gt;</code> started a fresh file. Second line: <code>&gt;&gt;</code> added to it.
+                </p>
+                <p>
+                    <code>&gt;</code> starts. <code>&gt;&gt;</code> adds.
+                </p>
+                <h2>5. Read from a file with &lt;</h2>
+                <p>
+                    First, a command that counts lines:
+                </p>
+                <pre><code>wc -l a.txt</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>2 a.txt</code></pre>
+                <p>
+                    It counts 2 lines and shows the file name. Now use <code>&lt;</code>:
+                </p>
+                <pre><code>wc -l &lt; a.txt</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>2</code></pre>
+                <p>
+                    <code>&lt;</code> hands the file to the command. This time you get only the number.
+                </p>
+                <h2>6. Connect commands with |</h2>
+                <p>
+                    <code>|</code> takes the output of one command and gives it to the next. First make a second file:
+                </p>
+                <pre><code>echo "second file" &gt; b.txt
+ls</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>a.txt
+b.txt</code></pre>
+                <p>
+                    <code>ls</code> lists the files. Now count them:
+                </p>
+                <pre><code>ls | wc -l</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>2</code></pre>
+                <p>
+                    <code>ls</code> lists the files. <code>|</code> passes the list along. <code>wc -l</code> counts the lines. Two files.
+                </p>
+                <p>
+                    <code>|</code> goes to another command. <code>&gt;</code> goes to a file.
+                </p>
+                <h2>7. Save error messages with 2&gt;</h2>
+                <p>
+                    Ask for a file that does not exist:
+                </p>
+                <pre><code>ls nofile.txt</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>ls: cannot access 'nofile.txt': No such file or directory</code></pre>
+                <p>
+                    That is an error message. <code>&gt;</code> cannot catch it. <code>2&gt;</code> can:
+                </p>
+                <pre><code>ls nofile.txt 2&gt; error.txt
+cat error.txt</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>ls: cannot access 'nofile.txt': No such file or directory</code></pre>
+                <p>
+                    The screen stayed quiet. The error is saved in a file.
+                </p>
+                <h2>8. One tiny bioinformatics example</h2>
+                <p>
+                    Make a list of gene names, one per line, then count them and save the answer:
+                </p>
+                <pre><code>echo "BRCA1" &gt; genes.txt
+echo "TP53" &gt;&gt; genes.txt
+echo "EGFR" &gt;&gt; genes.txt
+wc -l &lt; genes.txt &gt; gene_count.txt
+cat gene_count.txt</code></pre>
+                <p>
+                    Output:
+                </p>
+                <pre><code>3</code></pre>
+                <p>
+                    <code>&gt;</code> started the list. <code>&gt;&gt;</code> added to it. <code>&lt;</code> fed it to <code>wc</code>. The final <code>&gt;</code> saved the count. All five ideas in one example, using only plain text.
+                </p>
+                <h2>9. Quick reference</h2>
+                <div class="table-wrap">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Symbol</th>
+                                <th>Purpose</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td><code>&gt;</code></td>
+                                <td>Saves output into a file (replaces it).</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>&gt;&gt;</code></td>
+                                <td>Adds output to the end of a file.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>&lt;</code></td>
+                                <td>Feeds a file into a command.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>|</code></td>
+                                <td>Passes output to the next command.</td>
+                            </tr>
+
+                            <tr>
+                                <td><code>2&gt;</code></td>
+                                <td>Saves error messages into a file.</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+
+                <h2>10. Practice</h2>
+                <p>
+                    Your turn. Open your Ubuntu terminal, inside <code>redirect_practice</code>:
+                </p>
+                <ol>
+                    <li>Save your name into <code>me.txt</code> with <code>&gt;</code>.</li>
+                    <li>Add the line <code>I am learning Linux</code> to <code>me.txt</code> with <code>&gt;&gt;</code>.</li>
+                    <li>Print <code>me.txt</code> with <code>cat</code>.</li>
+                    <li>Count the lines in <code>me.txt</code> using <code>&lt;</code>.</li>
+                    <li>Save the list of files into <code>files.txt</code> with <code>ls &gt; files.txt</code>.</li>
+                    <li>Run <code>ls missing.txt</code> and save the error into <code>my_error.txt</code>.</li>
+                </ol>
+                <h2>For more:</h2>
+                <ul>
+                    <li>
+                        <a href="https://www.gnu.org/software/bash/manual/html_node/Redirections.html">
+                            GNU Bash manual: Redirections
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="chapter-nav">
+
+                <a href="linux_text_processing.html">
+                    <span>← Previous lesson</span>
+                    <strong>Linux Text Processing</strong>
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>
+            <a href="../blog.html">Back to blog</a>
+            · Bioinformatics with Isra
+        </p>
+    </footer>
+
+</body>
+</html>
+
