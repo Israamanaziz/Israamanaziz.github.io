@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WSL for Bioinformatics | Bioinformatics With Isra</title>
+    <meta name="description"
+        content="Install WSL on Windows to run Linux for bioinformatics: what WSL is, how to install it with Ubuntu, and how to check it works.">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="nav-inner">
+
+                <a href="../index.html" class="nav-logo">
+                    Isra Aman Aziz
+                </a>
+
+                <ul>
+                    <li><a href="../index.html">About</a></li>
+                    <li><a href="../work.html">Work</a></li>
+                    <!-- <li><a href="personal.html">Personal</a></li> -->
+                    <li><a href="../blog.html" class="active">Blog</a></li>
+                    <li><a href="../resources.html">Resources</a></li>
+                    
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="page">
+
+        <div class="container article">
+
+            <p class="crumb">
+                <a href="../blog.html">← Back to Blog</a>
+            </p>
+
+            <div class="article-meta">
+                <span class="chapter-no">LESSON 00</span>
+            </div>
+
+            <h1>WSL for Bioinformatics: A Complete Beginner's Guide to Linux</h1>
+
+            <div class="article-body">
+
+                <p>
+                    If you are starting bioinformatics, you will eventually encounter Linux.
+                </p>
+                <p>
+                    Many commonly used bioinformatics tools are designed to run in Linux environments. Tools such as FastQC, Trimmomatic, HISAT2, Salmon, Trinity, Samtools are frequently used through the command line.
+                </p>
+                <p>
+                    But what if you use Windows?
+                </p>
+                <p>
+                    You don't necessarily need to install a separate operating system or purchase another computer. You can use the Windows Subsystem for Linux (WSL).
+                </p>
+
+                <h2>1. What is WSL?</h2>
+                <p>
+                    WSL stands for Windows Subsystem for Linux.
+                </p>
+                <p>
+                    It allows Windows users to run a Linux environment directly on their computers without setting up a traditional dual-boot system.
+                </p>
+                <p>
+                    Think of it as having two working environments on one computer:
+                </p>
+                <ul>
+                    <li>Windows for everyday applications and graphical interfaces.</li>
+                    <li>Linux for command-line operations, programming and bioinformatics.</li>
+                </ul>
+                <p>
+                    WSL 2 uses a real Linux kernel running inside a lightweight virtual machine.
+                </p>
+
+                <h3>Understanding the terminology</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Term</th>
+                                <th>Explanation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Windows</td>
+                                <td>Your primary operating system</td>
+                            </tr>
+                            <tr>
+                                <td>WSL</td>
+                                <td>Windows Subsystem for Linux</td>
+                            </tr>
+                            <tr>
+                                <td>WSL 2</td>
+                                <td>The version using a Linux kernel inside a lightweight VM</td>
+                            </tr>
+                            <tr>
+                                <td>Ubuntu</td>
+                                <td>A Linux distribution</td>
+                            </tr>
+                            <tr>
+                                <td>Terminal</td>
+                                <td>Interface for entering commands</td>
+                            </tr>
+                            <tr>
+                                <td>Bash</td>
+                                <td>A command-line shell</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Why is WSL useful for bioinformatics?</h3>
+                <p>
+                    Many bioinformatics pipelines and tools are developed and tested primarily in Linux environments. WSL provides access to these tools without requiring you to abandon Windows.
+                </p>
+
+                <h2>2. Installing WSL and Ubuntu</h2>
+                <p>
+                    First, open Windows PowerShell as Administrator.
+                </p>
+                <p>
+                    Execute:
+                </p>
+                <pre><code>wsl --install</code></pre>
+                <p>
+                    This installs WSL and the default Linux distribution, generally Ubuntu.
+                </p>
+                <p>
+                    Restart your computer if requested.
+                </p>
+                <p>
+                    Open Ubuntu from the Windows Start menu.
+                </p>
+                <p>
+                    During the first launch, Ubuntu will ask you to create:
+                </p>
+                <ol>
+                    <li>A Linux username.</li>
+                    <li>A Linux password.</li>
+                </ol>
+                <p>
+                    These credentials are separate from your Windows account.
+                </p>
+                <p>
+                    <strong>Note:</strong> When entering your password in the Linux terminal, the characters will not appear. This is normal behaviour.
+                </p>
+
+                <h3>Verify your installation</h3>
+                <p>
+                    Open PowerShell and execute:
+                </p>
+                <pre><code>wsl --status</code></pre>
+                <p>
+                    To list installed distributions:
+                </p>
+                <pre><code>wsl -l -v</code></pre>
+                <p>
+                    You should see Ubuntu listed with version 2.
+                </p>
+
+            </div>
+
+            <div class="chapter-nav">
+
+                <div>
+                    <span>Lesson 00</span>
+                    <strong>WSL for Bioinformatics</strong>
+                </div>
+
+                <a href="linux_basics.html" class="next">
+                    <span>Next lesson →</span>
+                    <strong>Getting Started with Linux</strong>
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>
+            <a href="../blog.html">Back to blog</a>
+            · Bioinformatics with Isra
+        </p>
+    </footer>
+
+</body>
+</html>
