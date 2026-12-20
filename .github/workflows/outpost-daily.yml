@@ -1,0 +1,40 @@
+name: outpost daily check
+
+on:
+  schedule:
+    - cron: "0 6 * * *"      # 06:00 UTC every day
+    - cron: "37 7 * * *"     # 07:37 UTC retry: GitHub delays or drops top-of-hour schedules
+  workflow_dispatch:          # run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: outpost-daily
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Re-read sources, recompute deadlines, move closed listings to the archive
+        run: python3 Opportunities/scripts/daily.py
+
+      - name: Commit the refreshed listings
+        run: |
+          git config user.name "Israamanaziz"
+          git config user.email "azizisra2001@gmail.com"
+          git add Opportunities/data
+          if git diff --cached --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "outpost: daily check $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash origin main
+            git push
+          fi
