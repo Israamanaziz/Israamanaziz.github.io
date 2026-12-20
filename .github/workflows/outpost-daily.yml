@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: outpost-daily
@@ -27,14 +28,23 @@ jobs:
         run: python3 Opportunities/scripts/outpost_daily.py
 
       - name: Commit the refreshed listings
+        id: commit
         run: |
           git config user.name "Israamanaziz"
           git config user.email "azizisra2001@gmail.com"
           git add Opportunities/data
           if git diff --cached --quiet; then
             echo "No changes today."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "outpost: daily check $(date -u +%Y-%m-%d)"
             git pull --rebase --autostash origin main
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Rebuild the site
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent
