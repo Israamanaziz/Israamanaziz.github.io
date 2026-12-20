@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
 
       - name: Re-read sources, recompute deadlines, move closed listings to the archive
-        run: python3 Opportunities/scripts/daily.py
+        run: python3 Opportunities/scripts/outpost_daily.py
 
       - name: Commit the refreshed listings
         run: |
