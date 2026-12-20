@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OUTPOST - Find your next place in research.</title>
+<meta name="description" content="OUTPOST">
+<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%235b3ea6'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23fff' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site">
+  <div class="wrap site-inner">
+    <a class="brand" href="index.html">OUT<span>P</span>OST</a>
+    <nav class="main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="india-jobs.html">India</a>
+      <a href="global-jobs.html">International</a>
+      <a href="phd.html">PhD</a>
+      <a href="internships.html">Internships</a>
+      <a href="archive.html">Archive</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Find your next place in research.</h1>
+    <form class="searchbar" id="home-form">
+      <input id="home-q" type="search" placeholder="Search" aria-label="Search" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <div class="toolbar">
+    <div class="chips" id="home-chips" role="group" aria-label="Sections">
+      <button class="chip" type="button" data-key="india" aria-pressed="true">India</button>
+      <button class="chip" type="button" data-key="global" aria-pressed="true">International</button>
+      <button class="chip" type="button" data-key="phd" aria-pressed="true">PhD</button>
+      <button class="chip" type="button" data-key="internships" aria-pressed="true">Internships</button>
+    </div>
+    <div class="sortslot" id="home-sort-slot"></div>
+  </div>
+
+  <div class="resultline"><span id="home-count"></span></div>
+  <div class="list" id="home-results"></div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>OUTPOST 2026.</p>
+  </div>
+</footer>
+<script src="assets/app.js?v=8"></script>
+</body>
+</html>
