@@ -1,8 +1,13 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "new": [],
- "verified": 64,
+ "verified": 63,
  "failed": [
+  {
+   "id": "ja-dty326",
+   "url": "http://www.jobs.cam.ac.uk/job/58141",
+   "error": "HTTP Error 404: Not Found"
+  },
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX953/teaching-associate-in-genomics-bioinformatics",
@@ -16,11 +21,6 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTZ830/senior-bioinformatics-research-software-engineer",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTH301/postdoctoral-associate-in-ai-for-precision-medicine-and-therapeutics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -126,6 +126,11 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTW275/computational-biology-research-software-engineer",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTP939/research-fellow-in-computational-biology",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -249,9 +254,8 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTM143/lecturer-in-zoology-or-animal-science",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -290,11 +294,6 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
@@ -305,17 +304,17 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTW170/research-assistant-rare-disease-functional-genomics-temporary-22-months",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTN274/phd-studentship-historical-genomics-of-the-declining-red-squirrel-in-britain",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTY326/research-associate-in-t-cell-immunology-and-crispr-functional-genomics-fixed-term",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -380,7 +379,17 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DUA452/research-assistant-in-advanced-t-cell-therapeutics",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX578/postdoctoral-research-assistant-in-computational-microbiome-science",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DUA718/research-scientist",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -406,6 +415,11 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTM143/lecturer-in-zoology-or-animal-science",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DUA785/research-technician",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -535,12 +549,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTX426/senior-technician",
+   "url": "https://www.jobs.ac.uk/job/DTU019/microstructural-statistics-for-green-steel-efficient-predictions-under-compositional-uncertainty",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTU019/microstructural-statistics-for-green-steel-efficient-predictions-under-compositional-uncertainty",
+   "url": "https://www.jobs.ac.uk/job/DTX426/senior-technician",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -549,7 +563,12 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   }
  ],
- "archived": [],
+ "archived": [
+  {
+   "title": "Postdoctoral Associate in AI for Precision Medicine and Therapeutics",
+   "deadline": "2026-12-20"
+  }
+ ],
  "closing_soon": [
   {
    "title": "Junior Research Fellow - 3D chromatin structure and accessibility in heart disease",
@@ -560,16 +579,8 @@
    "deadline": "2026-12-22"
   },
   {
-   "title": "Postdoctoral Associate in AI for Precision Medicine and Therapeutics",
-   "deadline": "2026-12-20"
-  },
-  {
    "title": "Postdoctoral Research Assistant in Computational Microbiome Science",
    "deadline": "2026-12-22"
-  },
-  {
-   "title": "Research Associate in T Cell Immunology & CRISPR Functional Genomics (Fixed Term)",
-   "deadline": "2026-12-20"
   },
   {
    "title": "Microbiology Scientist",
@@ -577,6 +588,18 @@
   }
  ],
  "watch_changes": [
+  {
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://uohyd.ac.in/careers-uoh/",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
   {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."

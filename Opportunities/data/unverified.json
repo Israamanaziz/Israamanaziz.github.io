@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
   {
    "id": "ja-dtu736",
@@ -32,6 +32,40 @@
    "verification": "verified",
    "notes": "",
    "status_note": "Not shown: source page could not be read on 2026-12-20."
+  },
+  {
+   "id": "ja-dty326",
+   "title": "Research Associate in T Cell Immunology & CRISPR Functional Genomics (Fixed Term)",
+   "organisation": "University of Cambridge",
+   "department": "Department of Medicine",
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "type": "Full-time",
+   "contract": "Fixed-Term/Contract",
+   "sector": "Academic / university",
+   "experience": "Not specified",
+   "qualification": "PhD (as stated in the advert)",
+   "research_areas": [
+    "Genomics",
+    "Immunology",
+    "Cell biology",
+    "Genetics"
+   ],
+   "salary": "£38,448 to £46,970",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-20",
+   "posted": "2026-12-11",
+   "added": "2026-12-18",
+   "status": "open",
+   "source": "University of Cambridge - official vacancy page",
+   "source_url": "http://www.jobs.cam.ac.uk/job/58141",
+   "application_url": "http://www.jobs.cam.ac.uk/job/58141",
+   "employer_url": "http://www.jobs.cam.ac.uk/job/58141",
+   "last_verified": "2026-12-20",
+   "verification": "verified",
+   "notes": "",
+   "status_note": "Not shown: source page could not be read on 2026-12-21."
   }
  ]
 }

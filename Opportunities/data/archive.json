@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
   {
    "id": "csmcri-project-associate-i-mmp025302-2026",
@@ -64,6 +64,38 @@
    "verification": "verified",
    "notes": "",
    "status_note": "Applications for September 2027 SWBio DTP studentships closed at noon GMT on 2 December 2026."
+  },
+  {
+   "id": "ja-dth301",
+   "title": "Postdoctoral Associate in AI for Precision Medicine and Therapeutics",
+   "organisation": "Mohamed bin Zayed University of Artificial Intelligence",
+   "department": "Biological and Life Sciences Division",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "type": "Postdoctoral",
+   "contract": "Fixed-Term/Contract",
+   "sector": "Academic / university",
+   "experience": "Postdoctoral candidate",
+   "qualification": "PhD (as stated in the advert)",
+   "research_areas": [
+    "Multi-omics",
+    "Precision medicine"
+   ],
+   "salary": "Competitive salaries aligned with leading global academic institutions",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-20",
+   "posted": "2026-10-21",
+   "added": "2026-12-18",
+   "status": "closed",
+   "source": "Mohamed bin Zayed University of Artificial Intelligence - official vacancy page",
+   "source_url": "https://apply.interfolio.com/194024",
+   "application_url": "https://apply.interfolio.com/194024",
+   "employer_url": "https://apply.interfolio.com/194024",
+   "last_verified": "2026-12-21",
+   "verification": "verified",
+   "notes": "",
+   "status_note": "Deadline passed (2026-12-20); moved to the archive on 2026-12-21."
   }
  ]
 }
