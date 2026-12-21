@@ -1,13 +1,8 @@
 {
  "date": "2026-12-21",
  "new": [],
- "verified": 63,
+ "verified": 62,
  "failed": [
-  {
-   "id": "ja-dty326",
-   "url": "http://www.jobs.cam.ac.uk/job/58141",
-   "error": "HTTP Error 404: Not Found"
-  },
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX953/teaching-associate-in-genomics-bioinformatics",
@@ -185,6 +180,11 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DUA965/computational-postdoctoral-research-fellow",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTY295/senior-research-fellow-in-functional-genomics-and-sepsis-biology",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
@@ -245,17 +245,13 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTU123/lecturer-associate-professor-in-artificial-intelligence-for-biomolecular-design-and-molecular-interactions",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX828/postdoctoral-fellow-bull-lab",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
+   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTM143/lecturer-in-zoology-or-animal-science",
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -364,12 +360,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL154/phd-studentship-functional-genomic-characterisation-of-genetic-risk-for-diabetic-neuropathy-using-human-stem-cell-models",
+   "url": "https://www.jobs.ac.uk/job/DTL148/phd-studentship-developing-a-variant-effect-predictor-for-multiple-missense-variants-in-the-same-protein-molecule-to-aid-clinical-interpretation",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL148/phd-studentship-developing-a-variant-effect-predictor-for-multiple-missense-variants-in-the-same-protein-molecule-to-aid-clinical-interpretation",
+   "url": "https://www.jobs.ac.uk/job/DTL154/phd-studentship-functional-genomic-characterisation-of-genetic-risk-for-diabetic-neuropathy-using-human-stem-cell-models",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -390,6 +386,11 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DUA718/research-scientist",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DUA971/research-associate-in-microbial-evolution-mathematical",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -563,12 +564,7 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   }
  ],
- "archived": [
-  {
-   "title": "Postdoctoral Associate in AI for Precision Medicine and Therapeutics",
-   "deadline": "2026-12-20"
-  }
- ],
+ "archived": [],
  "closing_soon": [
   {
    "title": "Junior Research Fellow - 3D chromatin structure and accessibility in heart disease",
@@ -588,18 +584,6 @@
   }
  ],
  "watch_changes": [
-  {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://uohyd.ac.in/careers-uoh/",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
   {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
