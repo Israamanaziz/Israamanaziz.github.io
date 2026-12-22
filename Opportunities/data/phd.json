@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
   {
    "id": "ja-dua022",
@@ -16,6 +16,7 @@
    "research_areas": [
     "Genetics"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Sponsorship/visa mentioned - check advert",
@@ -46,6 +47,7 @@
    "research_areas": [
     "Antimicrobial resistance"
    ],
+   "field": "microbiology",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -76,6 +78,7 @@
    "research_areas": [
     "Multi-omics"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -107,6 +110,7 @@
     "Genomics",
     "Genetics"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -137,6 +141,7 @@
    "research_areas": [
     "Evolutionary biology"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -167,6 +172,7 @@
    "research_areas": [
     "Genetics"
    ],
+   "field": "bioinformatics",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -198,6 +204,7 @@
     "Genomics",
     "Genetics"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -229,6 +236,7 @@
     "Genomics",
     "Genetics"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -260,6 +268,7 @@
     "Genomics",
     "Genetics"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -290,6 +299,7 @@
    "research_areas": [
     "Genetics"
    ],
+   "field": "bioinformatics",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -321,6 +331,7 @@
     "Genomics",
     "Genetics"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -351,6 +362,7 @@
    "research_areas": [
     "Microbiome"
    ],
+   "field": "microbiology",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -381,6 +393,7 @@
    "research_areas": [
     "Life sciences"
    ],
+   "field": "plant-biology",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -411,6 +424,7 @@
    "research_areas": [
     "Plant biology"
    ],
+   "field": "plant-biology",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Sponsorship/visa mentioned - check advert",
@@ -443,6 +457,7 @@
     "Plant biology",
     "Genetics"
    ],
+   "field": "plant-biology",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -475,6 +490,7 @@
     "Evolutionary biology",
     "Infection biology"
    ],
+   "field": "microbiology",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -508,6 +524,7 @@
     "Multi-omics",
     "Genetics"
    ],
+   "field": "neuroscience",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -538,6 +555,7 @@
    "research_areas": [
     "Genetics"
    ],
+   "field": "other",
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -570,6 +588,7 @@
     "Genomics",
     "Microbiome"
    ],
+   "field": "microbiology",
    "salary": "Salary follows MSCA regulations for doctoral candidates, with living and mobility allowances and a family allowance if eligible. Exact salary confirmed upon appointment.",
    "funding": "MSCA GlycoAxis Doctoral Network",
    "visa": "Not specified",
@@ -604,6 +623,7 @@
     "Bioinformatics",
     "Infection biology"
    ],
+   "field": "microbiology",
    "salary": "Enligt fast lönestege (fixed salary scale); the advert gives no amount.",
    "funding": "No separate funding source specified.",
    "visa": "Not specified",
@@ -633,6 +653,7 @@
    "experience": "PhD applicant",
    "qualification": "A degree qualifying the applicant for doctoral study, completed by 1 Feb 2027; English at B2 level or higher. See the official call for all eligibility criteria.",
    "research_areas": [],
+   "field": "other",
    "salary": "Funded research employment at 75% FTE for an intended three years; the programme page gives no numeric salary amount.",
    "funding": "Jointly funded by the KIT host institute and GradExcPro. A funding commitment is separate from the host institute employment contract.",
    "visa": "Not specified",
@@ -648,6 +669,38 @@
    "verification": "verified",
    "curated": true,
    "notes": "Programme, not a single vacancy. Applicants choose one participating Graduate School, up to two affiliated prospective supervisors, and submit a research idea for each. The programme spans multiple disciplines; no single research area applies."
+  },
+  {
+   "id": "kcl-drive-health4mnd-2027",
+   "title": "DRIVE-Health4MND PhD Studentships - data science for motor neuron disease (12 projects)",
+   "organisation": "King's College London (EPSRC DRIVE-Health CDT with the MND Association)",
+   "department": "EPSRC DRIVE-Health Centre for Doctoral Training in Data-Driven Health",
+   "city": "London",
+   "country": "United Kingdom",
+   "type": "PhD position",
+   "contract": "Fully funded for four years; see the advert.",
+   "sector": "Academic / university",
+   "experience": "PhD applicant",
+   "qualification": "First or upper-second class degree (or international equivalent)",
+   "research_areas": [
+    "Genomics",
+    "Bioinformatics"
+   ],
+   "field": "neuroscience",
+   "salary": "Fully funded 4 years: fees + UKRI stipend + GBP 2,000 London weighting + GBP 2,000 enhancement + GBP 16,000 research and training grant",
+   "funding": "Fully funded, international fees covered at the same rate as home students; UKRI caps international studentships at 30%",
+   "visa": "Student visa required; visa fee and Immigration Health Surcharge not covered",
+   "deadline": "2027-01-19",
+   "added": "2026-12-22",
+   "status": "open",
+   "source": "DRIVE-Health (King's College London) - official programme page",
+   "source_url": "https://www.drive-health.org.uk/partners/mnda-projects/",
+   "application_url": "https://www.drive-health.org.uk/apply/",
+   "employer_url": "https://www.drive-health.org.uk/",
+   "last_verified": "2026-12-22",
+   "verification": "verified",
+   "curated": true,
+   "notes": "Programme of 12 projects; applications close at 13:00 UK time on 19 January 2027. Closest project for a bioinformatics profile: Longreads sequencing analysis of RNA splicing and non coding RNA in ALS (Sarah Marzi, project 2728cfm066). No microbiome or gut-brain project in this round."
   }
  ]
 }
