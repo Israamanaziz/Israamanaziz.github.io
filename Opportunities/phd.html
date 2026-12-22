@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PhD - OUTPOST</title>
 <meta name="description" content="OUTPOST">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%235b3ea6'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23fff' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -25,14 +25,57 @@
 </header>
 <main class="wrap">
   <h1 class="pageh1">PhD</h1>
+  <div class="filterbar">
+    <input id="q" class="filtersearch" type="search" placeholder="Search title, organisation or field" aria-label="Search listings" autocomplete="off">
+    <div class="chips fieldchips" id="field-chips" role="group" aria-label="Filter by field">
+      <button class="chip" type="button" data-field="" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-field="bioinformatics" aria-pressed="false">Bioinformatics</button>
+      <button class="chip" type="button" data-field="microbiology" aria-pressed="false">Microbiology</button>
+      <button class="chip" type="button" data-field="neuroscience" aria-pressed="false">Neuroscience</button>
+      <button class="chip" type="button" data-field="plant-biology" aria-pressed="false">Plant biology</button>
+      <button class="chip" type="button" data-field="other" aria-pressed="false">Other life sciences</button>
+    </div>
+  </div>
   <div class="resultline"><span id="count"></span></div>
   <div class="list" id="list" data-dataset="phd"></div>
+  <noscript>
+    <!-- field-noscript:start -->
+    <p class="note">This list is built in the browser with JavaScript. Below is a saved copy from 22 December 2026 that lists every post with its field.</p>
+    <table class="win">
+      <thead><tr><th>Post</th><th>Organisation</th><th>Field</th><th>Deadline</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-epigenetics-gene-regulation-and-disease-how-hdac-complexes-control-gene-activity">PhD Studentship: Nigel Groome Studentship: Epigenetics, gene regulation and disease: how HDAC complexes control gene activity</a></td><td>Oxford Brookes University</td><td>Other life sciences</td><td>5 Feb 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/funding/award/?id=6062">PhD Studentship - Assessing Microplastics as Drivers of AMR Selection and Spread</a></td><td>University of Exeter</td><td>Microbiology</td><td>7 Jan 2027</td></tr>
+        <tr><td><a href="https://www.surrey.ac.uk/fees-and-funding/studentships/investigating-role-pericytes-exercise-induced-pulmonary-haemorrhage-disease-and-progression">PhD Studentship: Investigating the role of pericytes in Exercise-induced Pulmonary haemorrhage disease and progression</a></td><td>University of Surrey</td><td>Other life sciences</td><td>17 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/funding/award/?id=6040">PhD Studentship: Investigating the Viability of a Mainland Re-introduction of the Glanville Fritillary Butterfly: A Genomic and Habitat Viability Assessment</a></td><td>University of Exeter</td><td>Other life sciences</td><td>7 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/funding/award/?id=6067">PhD Studentship: Self-Sabotage or Secret Advantage? The Biology of Fish Thiaminase</a></td><td>University of Exeter</td><td>Other life sciences</td><td>7 Jan 2027</td></tr>
+        <tr><td><a href="https://www.c2d3.cam.ac.uk/opportunities/epsrc-dla-studentship-ai-driven-design-robust-genetic-circuits">EPSRC DLA Studentship - AI-Driven Design of Robust Genetic Circuits</a></td><td>University of Cambridge</td><td>Bioinformatics</td><td>28 Feb 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/mrcfgxdla/">PhD Studentship: Functional genomic approaches to convergent mechanisms in chromatinopathies</a></td><td>University of Exeter</td><td>Other life sciences</td><td>5 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/mrcfgxdla/">PhD Studentship: Functional genomics of health and unhealthy fat distribution</a></td><td>University of Exeter</td><td>Other life sciences</td><td>5 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/mrcfgxdla/">PhD Studentship: Decoding the rules of human gene interaction networks using combinatorial functional genomics</a></td><td>University of Exeter</td><td>Other life sciences</td><td>5 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/mrcfgxdla/">PhD Studentship: Developing a variant effect predictor for multiple missense variants in the same protein molecule to aid clinical interpretation</a></td><td>University of Exeter</td><td>Bioinformatics</td><td>5 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/mrcfgxdla/">PhD Studentship: Functional genomic characterisation of genetic risk for diabetic neuropathy using human stem cell models</a></td><td>University of Exeter</td><td>Other life sciences</td><td>5 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/funding/award/?id=6050">PhD Studentship: Seagrass as a Natural Defence: Microbiomes, Pathogens and Coastal Water Quality in the Face of Environmental Change</a></td><td>University of Exeter</td><td>Microbiology</td><td>7 Jan 2027</td></tr>
+        <tr><td><a href="https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/valorizing-insect-frass-as-biobased-inputs-in-vegetable-production">PhD Fellowship/Scholarship in Valorizing Insect Frass as Biobased Inputs in Vegetable Production</a></td><td>Aarhus University</td><td>Plant biology</td><td>14 Jan 2027</td></tr>
+        <tr><td><a href="https://centa.ac.uk/studentship/2027-b26-thermal-sensitivity-of-west-african-tropical-moist-forests/">PhD Studentship: CENTA 2027-B26 Thermal Sensitivity of West African Tropical Moist Forests</a></td><td>University of Birmingham</td><td>Plant biology</td><td>6 Jan 2027</td></tr>
+        <tr><td><a href="https://centa.ac.uk/studentship/2027-b01-can-a-tree-remember-a-drought-understanding-the-mechanisms-of-tree-memory/">PhD Studentship: CENTA 2027-B01 Can a Tree Remember a Drought? Understanding the Mechanisms of Tree Memory</a></td><td>University of Birmingham</td><td>Plant biology</td><td>6 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/funding/award/?id=6056">PhD Studentship - Understanding the Ecological and Evolutionary Drivers of Virus and Bacteria Host Shifts in UK Moths</a></td><td>University of Exeter</td><td>Microbiology</td><td>7 Jan 2027</td></tr>
+        <tr><td><a href="https://www.kcl.ac.uk/study/funding/funding-opportunities/understanding-comorbidity-of-psychiatric-and-cardiometabolic-conditions-and-how-genes-and-environments-shape-it">PhD Studentship: Understanding the comorbidity of psychiatric and cardiometabolic conditions and how genes and environment shape it</a></td><td>King&#x27;s College London</td><td>Neuroscience</td><td>20 Jan 2027</td></tr>
+        <tr><td><a href="https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/fundedcentres/mrcfgxdla/">PhD Studentship: Functional interpretation of human NF1 genetic variation using precision genome editing and in vivo phenotyping</a></td><td>University of Exeter</td><td>Other life sciences</td><td>5 Jan 2027</td></tr>
+        <tr><td><a href="https://jobs.helsinki.fi/talentcommunity/apply/1377231357/?locale=en_GB">Doctoral Researcher (MSCA) in Microbiology / Molecular biology</a></td><td>University of Helsinki</td><td>Microbiology</td><td>1 Feb 2027</td></tr>
+        <tr><td><a href="https://uu.varbi.com/en/what:login/jobID:1003025/type:job/apply:1/">PhD student in Microbiology</a></td><td>Uppsala University</td><td>Microbiology</td><td>22 Jan 2027</td></tr>
+        <tr><td><a href="https://jobs.pse.kit.edu/en/jobs/170929/kit-graduate-excellence-program-gradexcpro">KIT Graduate Excellence Program (GradExcPro)</a></td><td>Karlsruhe Institute of Technology (KIT)</td><td>Other life sciences</td><td>10 Jan 2027</td></tr>
+        <tr><td><a href="https://www.drive-health.org.uk/apply/">DRIVE-Health4MND PhD Studentships - data science for motor neuron disease (12 projects)</a></td><td>King&#x27;s College London (EPSRC DRIVE-Health CDT with the MND Association)</td><td>Neuroscience</td><td>19 Jan 2027</td></tr>
+      </tbody>
+    </table>
+    <!-- field-noscript:end -->
+  </noscript>
 </main>
 <footer class="site">
   <div class="wrap">
     <p>OUTPOST · Find your next place in research.</p>
   </div>
 </footer>
-<script src="assets/app.js?v=7"></script>
+<script src="assets/app.js?v=9"></script>
 </body>
 </html>
