@@ -247,6 +247,8 @@ footer.site p { color: var(--muted); font-size: 0.8rem; margin: 0.2rem 0; }
 table.win { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin: 1rem 0 1.5rem; }
 table.win th, table.win td { text-align: left; padding: 0.6rem 0.6rem; border-bottom: 1px solid var(--border); vertical-align: top; }
 table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+/* The period column holds a short month range; keep it on one line */
+#calendar .win th:first-child, #calendar .win td:first-child { white-space: nowrap; }
 
 /* ---- Mobile menu ---- */
 @media (max-width: 700px) {
@@ -284,7 +286,29 @@ table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: upper
   .item { padding: 1.1rem 0; }
   .item h3 { font-size: 1.02rem; }
   .filtersearch, .filterselect { width: 100%; max-width: none; font-size: 16px; }
-  #calendar .win { overflow-wrap: anywhere; }
+  /* Tables on phones: stack each row as its own block instead of squeezing columns */
+  table.win { display: block; }
+  table.win thead { display: none; }
+  table.win tbody, table.win tr, table.win td { display: block; }
+  table.win tr { padding: 0.9rem 0; border-bottom: 1px solid var(--border); }
+  table.win td { padding: 0; border: 0; overflow-wrap: break-word; }
+  table.win td:first-child { font-weight: 650; color: var(--ink); margin-bottom: 0.3rem; }
+  table.win td + td::before {
+    display: block;
+    margin: 0.65rem 0 0.1rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  table.win td:nth-child(2)::before { content: "Organisation"; }
+  table.win td:nth-child(3)::before { content: "Field"; }
+  table.win td:nth-child(4)::before { content: "Deadline"; }
+  #calendar .win { font-size: 1rem; }
+  #calendar .win td:first-child { font-size: 1.05rem; }
+  #calendar .win td:nth-child(2)::before { content: "What happens"; }
+  #calendar .win td:nth-child(3)::before { content: "What to do"; }
   .details summary { padding: 0.4rem 0; }
   .badges { gap: 0.35rem; }
   footer.site { margin-top: 2.2rem; padding: 1.2rem 0 2rem; }
