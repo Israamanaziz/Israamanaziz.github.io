@@ -1,7 +1,6 @@
 /* OUTPOST listing pages, wearing the israamanaziz.com stylesheet.
    Tokens, type scale, colours and component idioms come from the main site's
-   style.css. The left sidebar, page structure and listing markup are OUTPOST's
-   own and are kept as they are. */
+   style.css. */
 
 /* ---- Tokens: copied from israamanaziz.com/style.css ---- */
 :root {
@@ -45,7 +44,7 @@
 
 /* ---- Base ---- */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 96px; }
 body {
   font-family: var(--sans);
   background: var(--bg);
@@ -63,47 +62,53 @@ a:hover { text-decoration: underline; }
 
 /* ---- Page shell: OUTPOST structure, site colours ---- */
 .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
-header.site { border-bottom: 1px solid var(--border); background: var(--bg); position: sticky; top: 0; z-index: 5; }
-.site-inner { display: flex; align-items: center; gap: 1.5rem; padding: 14px 0; flex-wrap: wrap; }
+header.site { border-bottom: 1px solid var(--border); background: var(--surface); position: sticky; top: 0; z-index: 5; }
+.site-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; }
 .brand { font-size: 1rem; font-weight: 650; letter-spacing: -0.02em; color: var(--ink); white-space: nowrap; }
 .brand span { color: var(--accent); }
-nav.main { display: flex; gap: 1.7rem; flex-wrap: wrap; font-size: 0.85rem; }
+nav.main { display: flex; gap: 0.2rem; font-size: 0.85rem; }
+nav.main a { display: block; padding: 0.75rem 0.8rem; white-space: nowrap; border-bottom: 2px solid transparent; }
 nav.main a { color: var(--muted); font-weight: 500; }
 nav.main a:hover { color: var(--accent); text-decoration: none; }
-nav.main a[aria-current="page"] { color: var(--accent); font-weight: 600; }
+nav.main a[aria-current="page"] { color: var(--accent); font-weight: 600; border-bottom-color: var(--accent); background: var(--accent-light); }
+.nav-toggle { display: none; }
 
-/* ---- Home hero ---- */
-.hero { padding: 3rem 0 2rem; border-bottom: 1px solid var(--border); }
-.hero h1 { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 700; margin-bottom: 0.6rem; }
-.hero p.lede { color: var(--muted); margin-bottom: 1.6rem; max-width: 56ch; font-size: 1rem; }
-.searchbar { display: flex; gap: 0.6rem; max-width: 620px; }
-.searchbar input {
-  flex: 1;
-  padding: 0.8rem 1rem;
-  font: inherit;
-  color: var(--ink);
+/* ---- Home ---- */
+main.home { padding-top: 3rem; padding-bottom: 2rem; }
+.home-copy { max-width: 64ch; font-size: 1.125rem; color: var(--soft); }
+.home-sections {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  max-width: 620px;
+  margin-top: 1.5rem;
+}
+.home-sections a {
+  display: grid;
+  place-items: center;
+  min-height: 56px;
+  padding: 0.55rem 0.35rem;
   background: var(--surface);
   border: 1px solid var(--border);
-}
-.searchbar input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-light); }
-.searchbar button {
-  padding: 0.55rem 1rem;
-  border: 1px solid var(--accent);
-  background: var(--accent);
-  color: var(--on-accent);
-  font: inherit;
-  font-size: 0.85rem;
+  color: var(--accent);
+  font-size: 0.9rem;
   font-weight: 600;
-  border-radius: 4px;
-  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
 }
-.searchbar button:hover { background: var(--accent-light); color: var(--accent); }
+.home-sections a:hover, .home-sections a:focus-visible {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+@media (max-width: 580px) {
+  .home-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 /* ---- Listing page head ---- */
 .pageh1 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 650; margin: 2.5rem 0 0.2rem; }
 
 /* Search bar on the listing pages: the site's blog-search input */
-.filterbar { padding: 1.1rem 0 1rem; border-bottom: 1px solid var(--border); }
+.filterbar { display: flex; gap: 0.65rem; flex-wrap: wrap; align-items: stretch; padding: 1.1rem 0 1rem; border-bottom: 1px solid var(--border); }
 .filtersearch {
   display: block;
   width: 100%;
@@ -114,25 +119,19 @@ nav.main a[aria-current="page"] { color: var(--accent); font-weight: 600; }
   background: var(--surface);
   border: 1px solid var(--border);
 }
+.filterselect {
+  width: auto;
+  max-width: 100%;
+  padding: 0.8rem 1rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
 .filtersearch::placeholder { color: var(--muted); }
 .filtersearch:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-light); }
 
-/* ---- Toolbar, section chips, sort ---- */
-.toolbar { display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap; padding: 1rem 0 0.9rem; border-bottom: 1px solid var(--border); }
-.chips { display: flex; gap: 0.5rem; flex-wrap: wrap; flex: 1; }
-.chip {
-  padding: 0.4rem 0.7rem;
-  color: var(--muted);
-  background: none;
-  border: 1px solid var(--border);
-  font: inherit;
-  font-size: 0.8rem;
-  cursor: pointer;
-}
-.chip:hover { color: var(--accent); border-color: var(--accent); }
-.chip[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
-
-.sortslot { display: flex; align-items: center; }
+/* ---- Sort ---- */
 .sortwrap { position: relative; display: inline-flex; }
 .sortbtn {
   display: inline-flex;
@@ -249,20 +248,9 @@ table.win { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin: 1
 table.win th, table.win td { text-align: left; padding: 0.6rem 0.6rem; border-bottom: 1px solid var(--border); vertical-align: top; }
 table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 
-/* ---- Sidebar on desktop, menu on phone: OUTPOST layout, site colours ---- */
-@media (min-width: 701px) {
-  body { padding-left: 240px; }
-  header.site { position: fixed; top: 0; bottom: 0; left: 0; width: 240px; height: 100vh; border-bottom: 0; border-right: 1px solid var(--border); overflow-y: auto; }
-  .site-inner { display: flex; flex-direction: column; align-items: stretch; gap: 1.6rem; padding: 24px 20px; }
-  nav.main { display: flex; flex-direction: column; align-items: stretch; gap: 0.1rem; font-size: 0.85rem; }
-  nav.main a { display: block; padding: 0.45rem 0.6rem; border-left: 3px solid transparent; }
-  nav.main a[aria-current="page"] { border-left-color: var(--accent); background: var(--accent-light); }
-  .nav-toggle { display: none; }
-}
-
+/* ---- Mobile menu ---- */
 @media (max-width: 700px) {
-  body { padding-left: 0; }
-  header.site { position: sticky; top: 0; width: auto; height: auto; border-right: 0; border-bottom: 1px solid var(--border); overflow: visible; }
+  header.site { overflow: visible; }
   .site-inner { position: relative; display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 10px 18px; }
   .brand { font-size: 0.95rem; }
   .nav-toggle {
@@ -282,21 +270,21 @@ table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: upper
     left: 0;
     right: 0;
     padding: 0.7rem 18px;
-    background: var(--bg);
+    background: var(--surface);
     border-bottom: 1px solid var(--border);
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.2rem 0.5rem;
     z-index: 6;
   }
   .site-inner.nav-open nav.main { display: grid; }
-  nav.main a { display: block; padding: 0.5rem 0.6rem; border-left: 3px solid transparent; }
-  nav.main a[aria-current="page"] { border-left-color: var(--accent); background: var(--accent-light); }
+  nav.main a { padding: 0.5rem 0.6rem; }
   .wrap { padding: 0 18px; }
-  .hero { padding: 2.2rem 0 1.6rem; }
+  main.home { padding-top: 2rem; }
   .pageh1 { margin-top: 1.8rem; }
   .item { padding: 1.1rem 0; }
   .item h3 { font-size: 1.02rem; }
-  .filtersearch { max-width: none; font-size: 16px; }
+  .filtersearch, .filterselect { width: 100%; max-width: none; font-size: 16px; }
+  #calendar .win { overflow-wrap: anywhere; }
   .details summary { padding: 0.4rem 0; }
   .badges { gap: 0.35rem; }
   footer.site { margin-top: 2.2rem; padding: 1.2rem 0 2rem; }

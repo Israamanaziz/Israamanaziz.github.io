@@ -9,7 +9,6 @@
     internships: "data/internships.json",
     archive: "data/archive.json"
   };
-  var HOME_KEYS = ["india", "global", "phd", "internships"];
   var SORTS = [
     { id: "posted-desc", label: "Posted date, newest first" },
     { id: "posted-asc", label: "Posted date, oldest first" },
@@ -230,6 +229,23 @@
     });
   }
 
+  function countryOf(item) {
+    return String(item.country || "").trim();
+  }
+
+  function fillCountries(select, items) {
+    var counts = new Map();
+    items.forEach(function (item) {
+      var country = countryOf(item);
+      if (country) counts.set(country, (counts.get(country) || 0) + 1);
+    });
+    select.replaceChildren(new Option("All countries", ""));
+    Array.from(counts.keys()).sort(function (a, b) { return a.localeCompare(b, "en"); }).forEach(function (country) {
+      select.add(new Option(country + " (" + counts.get(country) + ")", country));
+    });
+    select.disabled = !counts.size;
+  }
+
   function pageListing(opts) {
     var listEl = document.getElementById("list");
     var countEl = document.getElementById("count");
@@ -246,7 +262,7 @@
     getJSON(FILES[opts.dataset.dataset]).then(function (items) {
       var params = new URLSearchParams(location.search);
       if (params.get("q") && qEl) qEl.value = params.get("q");
-      if (sel.country) fillSelect(sel.country, items.map(function (i) { return i.country; }), "All countries");
+      if (sel.country) fillCountries(sel.country, items);
       if (sel.type) fillSelect(sel.type, items.map(function (i) { return i.type; }), "All types");
       if (sel.sector) fillSelect(sel.sector, items.map(function (i) { return i.sector; }), "All sectors");
       if (sel.experience) fillSelect(sel.experience, items.map(function (i) { return i.experience; }), "All experience levels");
@@ -256,20 +272,28 @@
         items.forEach(function (i) { (i.research_areas || []).forEach(function (a) { areas.push(a); }); });
         fillSelect(sel.area, areas, "All research areas");
       }
-      if (sel.country && params.get("country")) sel.country.value = params.get("country");
+      if (sel.country && params.get("country")) {
+        sel.country.value = params.get("country");
+        if (sel.country.selectedIndex < 0) sel.country.value = "";
+      }
 
       var line = document.querySelector(".resultline");
       if (line && !line.querySelector(".sortwrap")) {
         line.appendChild(makeSort(mode, function (m) { mode = m; draw(); }));
       }
 
-      function syncQuery() {
-        if (!qEl) return;
+      function syncFilters() {
         try {
           var u = new URL(location.href);
-          var v = qEl.value.trim();
-          if (v) u.searchParams.set("q", v);
-          else u.searchParams.delete("q");
+          if (qEl) {
+            var v = qEl.value.trim();
+            if (v) u.searchParams.set("q", v);
+            else u.searchParams.delete("q");
+          }
+          if (sel.country) {
+            if (sel.country.value) u.searchParams.set("country", sel.country.value);
+            else u.searchParams.delete("country");
+          }
           history.replaceState(null, "", u);
         } catch (e) {}
       }
@@ -279,7 +303,10 @@
         var shown = items.filter(function (i) {
           if (!matches(i, q)) return false;
           for (var k in sel) {
-            if (sel[k] && sel[k].value && String(i[k === "area" ? "research_areas" : k] || "").indexOf(sel[k].value) === -1) {
+            if (!sel[k] || !sel[k].value) continue;
+            if (k === "country") {
+              if (countryOf(i) !== sel[k].value) return false;
+            } else if (String(i[k === "area" ? "research_areas" : k] || "").indexOf(sel[k].value) === -1) {
               return false;
             }
           }
@@ -297,88 +324,15 @@
 
       [qEl].concat(Object.keys(sel).map(function (k) { return sel[k]; })).forEach(function (c) {
         if (!c) return;
-        c.addEventListener("input", function () { draw(); if (c === qEl) syncQuery(); });
-        c.addEventListener("change", function () { draw(); if (c === qEl) syncQuery(); });
+        c.addEventListener(c === qEl ? "input" : "change", function () {
+          draw();
+          if (c === qEl || c === sel.country) syncFilters();
+        });
       });
       draw();
     }).catch(function () {
       listEl.innerHTML = "";
       listEl.appendChild(el("p", "empty", "Could not load listings."));
-    });
-  }
-
-  function homeListings() {
-    var out = document.getElementById("home-results");
-    var chipsBox = document.getElementById("home-chips");
-    var countEl = document.getElementById("home-count");
-    var slot = document.getElementById("home-sort-slot");
-    var input = document.getElementById("home-q");
-    if (!out || !chipsBox) return;
-    var mode = DEFAULT_SORT;
-
-    Promise.all(HOME_KEYS.map(function (k) { return getJSON(FILES[k]); })).then(function (sets) {
-      var labels = {};
-      var all = [];
-      HOME_KEYS.forEach(function (k, idx) {
-        sets[idx].forEach(function (item) { all.push({ item: item, section: k }); });
-      });
-      Array.prototype.forEach.call(chipsBox.querySelectorAll(".chip"), function (c) {
-        labels[c.getAttribute("data-key")] = c.textContent.trim();
-      });
-
-      if (slot) slot.appendChild(makeSort(mode, function (m) { mode = m; draw(); }));
-
-      function activeSections() {
-        var on = [];
-        Array.prototype.forEach.call(chipsBox.querySelectorAll(".chip"), function (c) {
-          if (c.getAttribute("aria-pressed") === "true") on.push(c.getAttribute("data-key"));
-        });
-        return on;
-      }
-
-      function draw() {
-        var on = activeSections();
-        var q = input ? input.value.trim() : "";
-        var rows = all.filter(function (r) {
-          return on.indexOf(r.section) !== -1 && matches(r.item, q);
-        });
-        var cmp = comparator(mode);
-        rows.sort(function (a, b) { return cmp(a.item, b.item); });
-
-        out.innerHTML = "";
-        if (!on.length) {
-          if (countEl) countEl.textContent = "";
-          out.appendChild(el("p", "empty", "Pick a section above to see listings."));
-          return;
-        }
-        if (countEl) countEl.textContent = rows.length + (rows.length === 1 ? " listing" : " listings");
-        if (!rows.length) {
-          out.appendChild(el("p", "empty", q ? "Nothing matches that search." : "No listings in these sections yet."));
-          return;
-        }
-        var multi = on.length > 1;
-        rows.forEach(function (r) {
-          out.appendChild(renderItem(r.item, false, multi ? labels[r.section] : ""));
-        });
-      }
-
-      Array.prototype.forEach.call(chipsBox.querySelectorAll(".chip"), function (c) {
-        c.addEventListener("click", function () {
-          var pressed = c.getAttribute("aria-pressed") === "true";
-          c.setAttribute("aria-pressed", String(!pressed));
-          draw();
-        });
-      });
-
-      if (input) {
-        input.addEventListener("input", draw);
-        var form = document.getElementById("home-form");
-        if (form) form.addEventListener("submit", function (e) { e.preventDefault(); draw(); });
-      }
-      draw();
-    }).catch(function () {
-      out.innerHTML = "";
-      out.appendChild(el("p", "empty", "Could not load listings."));
     });
   }
 
@@ -414,7 +368,6 @@
     initNav();
     var page = document.querySelector("[data-dataset]");
     if (page) pageListing(page);
-    homeListings();
     var yr = document.getElementById("year");
     if (yr) yr.textContent = new Date().getFullYear();
   }
