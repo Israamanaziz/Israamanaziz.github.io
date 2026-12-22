@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
   {
    "id": "ja-dtu736",
@@ -66,6 +66,39 @@
    "verification": "verified",
    "notes": "",
    "status_note": "Not shown: source page could not be read on 2026-12-21."
+  },
+  {
+   "id": "ja-dty263",
+   "title": "Microbiology Scientist",
+   "organisation": "Animal and Plant Health Agency",
+   "department": " Bacteriology Department",
+   "city": "Addlestone",
+   "country": "United Kingdom",
+   "type": "Full-time",
+   "contract": "Fixed-Term/Contract",
+   "sector": "Research organisation",
+   "experience": "Not specified",
+   "qualification": "Not specified",
+   "research_areas": [
+    "Microbiology",
+    "Plant biology"
+   ],
+   "field": "microbiology",
+   "salary": "£34,434 pro rata if applicable",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-24",
+   "posted": "2026-12-11",
+   "added": "2026-12-18",
+   "status": "open",
+   "source": "Animal and Plant Health Agency - official vacancy page",
+   "source_url": "https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2024769",
+   "application_url": "https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2024769",
+   "employer_url": "https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2024769",
+   "last_verified": "2026-12-21",
+   "verification": "verified",
+   "notes": "",
+   "status_note": "Not shown: source page could not be read on 2026-12-22."
   }
  ]
 }
