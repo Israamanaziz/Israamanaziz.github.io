@@ -28,7 +28,7 @@ LABEL = {
     "microbiology": "Microbiology",
     "neuroscience": "Neuroscience",
     "plant-biology": "Plant biology",
-    "other": "Other life sciences",
+    "other": "Life sciences",
 }
 START = "<!-- field-noscript:start -->"
 END = "<!-- field-noscript:end -->"
