@@ -17,6 +17,13 @@
     { id: "deadline-desc", label: "Deadline, latest first" }
   ];
   var DEFAULT_SORT = "posted-desc";
+  var FIELD_LABELS = {
+    "bioinformatics": "Bioinformatics",
+    "microbiology": "Microbiology",
+    "neuroscience": "Neuroscience",
+    "plant-biology": "Plant biology",
+    "other": "Other life sciences"
+  };
   var cache = {};
 
   function getJSON(path) {
@@ -158,6 +165,9 @@
     var badges = el("div", "badges");
     var st = archived ? { key: "closed", label: "Closed" } : statusOf(item);
     if (sectionLabel) badges.appendChild(el("span", "badge area", sectionLabel));
+    if (item.field && FIELD_LABELS[item.field]) {
+      badges.appendChild(el("span", "badge field", FIELD_LABELS[item.field]));
+    }
     badges.appendChild(el("span", "badge " + st.key, st.label));
     function useful(v) { return v && v !== "Not specified"; }
     if (useful(item.type)) badges.appendChild(el("span", "badge", item.type));
@@ -191,12 +201,15 @@
     return art;
   }
 
+  function norm(s) {
+    return String(s || "").toLowerCase().replace(/[\u2019']/g, "").replace(/[-_\/]+/g, " ");
+  }
+
   function matches(item, q) {
     if (!q) return true;
-    var hay = [item.title, item.organisation, item.department, item.city, item.country,
-      item.type, item.sector, item.experience, item.qualification, item.salary,
-      (item.research_areas || []).join(" "), item.notes].join(" ").toLowerCase();
-    return q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
+    var hay = norm([item.title, item.organisation, item.department, item.city, item.country,
+      (item.research_areas || []).join(" "), FIELD_LABELS[item.field] || "", item.notes].join(" "));
+    return norm(q).split(/\s+/).filter(Boolean).every(function (w) { return hay.indexOf(w) !== -1; });
   }
 
   function fillSelect(sel, values, allLabel) {
@@ -250,6 +263,17 @@
         line.appendChild(makeSort(mode, function (m) { mode = m; draw(); }));
       }
 
+      function syncQuery() {
+        if (!qEl) return;
+        try {
+          var u = new URL(location.href);
+          var v = qEl.value.trim();
+          if (v) u.searchParams.set("q", v);
+          else u.searchParams.delete("q");
+          history.replaceState(null, "", u);
+        } catch (e) {}
+      }
+
       function draw() {
         var q = qEl ? qEl.value : "";
         var shown = items.filter(function (i) {
@@ -272,8 +296,9 @@
       }
 
       [qEl].concat(Object.keys(sel).map(function (k) { return sel[k]; })).forEach(function (c) {
-        if (c) c.addEventListener("input", draw);
-        if (c) c.addEventListener("change", draw);
+        if (!c) return;
+        c.addEventListener("input", function () { draw(); if (c === qEl) syncQuery(); });
+        c.addEventListener("change", function () { draw(); if (c === qEl) syncQuery(); });
       });
       draw();
     }).catch(function () {
