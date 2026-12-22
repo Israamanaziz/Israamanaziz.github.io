@@ -22,7 +22,7 @@
     "microbiology": "Microbiology",
     "neuroscience": "Neuroscience",
     "plant-biology": "Plant biology",
-    "other": "Other life sciences"
+    "other": "Life sciences"
   };
   var cache = {};
 
