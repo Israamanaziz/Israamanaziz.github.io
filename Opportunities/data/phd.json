@@ -16,7 +16,10 @@
    "research_areas": [
     "Genetics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Biochemistry"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Sponsorship/visa mentioned - check advert",
@@ -47,7 +50,9 @@
    "research_areas": [
     "Antimicrobial resistance"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -78,7 +83,10 @@
    "research_areas": [
     "Multi-omics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Zoology",
+    "Wet lab"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -110,7 +118,10 @@
     "Genomics",
     "Genetics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Zoology",
+    "Genetics and genomics"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -141,7 +152,10 @@
    "research_areas": [
     "Evolutionary biology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Zoology",
+    "Biochemistry"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -172,7 +186,10 @@
    "research_areas": [
     "Genetics"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "AI and ML in biology",
+    "Genetics and genomics"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -204,7 +221,10 @@
     "Genomics",
     "Genetics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Developmental biology"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -236,7 +256,10 @@
     "Genomics",
     "Genetics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Healthcare and clinical"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -268,7 +291,10 @@
     "Genomics",
     "Genetics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Bioinformatics"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -299,7 +325,11 @@
    "research_areas": [
     "Genetics"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Genetics and genomics",
+    "Healthcare and clinical"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -331,7 +361,10 @@
     "Genomics",
     "Genetics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Neuroscience"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -362,7 +395,10 @@
    "research_areas": [
     "Microbiome"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology",
+    "Botany"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -393,7 +429,10 @@
    "research_areas": [
     "Life sciences"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Botany",
+    "Zoology"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -424,7 +463,9 @@
    "research_areas": [
     "Plant biology"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Botany"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Sponsorship/visa mentioned - check advert",
@@ -457,7 +498,10 @@
     "Plant biology",
     "Genetics"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Plant biology",
+    "Genetics and genomics"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -490,7 +534,10 @@
     "Evolutionary biology",
     "Infection biology"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology",
+    "Zoology"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -524,7 +571,10 @@
     "Multi-omics",
     "Genetics"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Genetics and genomics"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -555,7 +605,10 @@
    "research_areas": [
     "Genetics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Wet lab"
+   ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
    "visa": "Not specified",
@@ -588,7 +641,11 @@
     "Genomics",
     "Microbiome"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology",
+    "Gut microbiome",
+    "Wet lab"
+   ],
    "salary": "Salary follows MSCA regulations for doctoral candidates, with living and mobility allowances and a family allowance if eligible. Exact salary confirmed upon appointment.",
    "funding": "MSCA GlycoAxis Doctoral Network",
    "visa": "Not specified",
@@ -623,7 +680,10 @@
     "Bioinformatics",
     "Infection biology"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology",
+    "Gut microbiome"
+   ],
    "salary": "Enligt fast lönestege (fixed salary scale); the advert gives no amount.",
    "funding": "No separate funding source specified.",
    "visa": "Not specified",
@@ -653,7 +713,9 @@
    "experience": "PhD applicant",
    "qualification": "A degree qualifying the applicant for doctoral study, completed by 1 Feb 2027; English at B2 level or higher. See the official call for all eligibility criteria.",
    "research_areas": [],
-   "field": "other",
+   "disciplines": [
+    "Life sciences"
+   ],
    "salary": "Funded research employment at 75% FTE for an intended three years; the programme page gives no numeric salary amount.",
    "funding": "Jointly funded by the KIT host institute and GradExcPro. A funding commitment is separate from the host institute employment contract.",
    "visa": "Not specified",
@@ -686,7 +748,11 @@
     "Genomics",
     "Bioinformatics"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Bioinformatics",
+    "Neuroscience",
+    "Healthcare and clinical"
+   ],
    "salary": "Fully funded 4 years: fees + UKRI stipend + GBP 2,000 London weighting + GBP 2,000 enhancement + GBP 16,000 research and training grant",
    "funding": "Fully funded, international fees covered at the same rate as home students; UKRI caps international studentships at 30%",
    "visa": "Student visa required; visa fee and Immigration Health Surcharge not covered",
@@ -719,7 +785,10 @@
     "Mycobacteria",
     "Host-pathogen interaction"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology",
+    "Biochemistry"
+   ],
    "salary": "Home tuition fees and a UKRI-rate stipend are covered; international candidates must fund the difference between home and international fees",
    "funding": "Home tuition fees (£5,238 for 2026/27) and a UKRI-rate stipend (£21,805 for 2026/27) are covered. International candidates can apply, but they must fund the difference between the home and international fee themselves (Band 3 international rate for 2027/28).",
    "visa": "Not specified - check with the university",
@@ -753,7 +822,10 @@
     "Magnetic nanomaterials",
     "Neuromodulation"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "AI and ML in biology",
+    "Neuroscience"
+   ],
    "salary": "€3,673.62 estimated gross/month including living and mobility allowances; €4,208.67 with eligible family allowance.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -786,7 +858,10 @@
     "Computational neuroscience",
     "Magnetic nanomaterials"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "AI and ML in biology",
+    "Neuroscience"
+   ],
    "salary": "€3,673.62 estimated gross/month including living and mobility allowances; €4,208.67 with eligible family allowance.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -819,7 +894,10 @@
     "Mechanobiology",
     "Neuromodulation"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Wet lab"
+   ],
    "salary": "About €3,800 gross/month including living and mobility allowances; family allowance if eligible.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -852,7 +930,10 @@
     "Neural sensing",
     "Calcium signalling"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Wet lab"
+   ],
    "salary": "About €3,800 gross/month including living and mobility allowances; family allowance if eligible.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -885,7 +966,10 @@
     "Surface chemistry",
     "Neuroscience"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Wet lab"
+   ],
    "salary": "€3,491 estimated gross/month including living and mobility allowances; about €3,985 with eligible family allowance (12 instalments per year).",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -919,7 +1003,10 @@
     "Calcium imaging",
     "Neuromodulation"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Wet lab"
+   ],
    "salary": "MSCA salary with living and mobility allowances; family allowance if eligible. Gross pay set under local employment rules.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -953,7 +1040,9 @@
     "Neural sensing",
     "Magnetic nanomaterials"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience"
+   ],
    "salary": "About €3,180 gross/month, including MSCA living and mobility allowances; family allowance if eligible.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -987,7 +1076,9 @@
     "Electromagnetics",
     "Neuromodulation"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience"
+   ],
    "salary": "€3,366.53 gross/month, including MSCA living and mobility allowances, transport and bonuses; family allowance if eligible.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -1021,7 +1112,9 @@
     "Circuit design",
     "Neuromodulation"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience"
+   ],
    "salary": "Advertised indicative salary of £45,000–£55,000 a year; final salary determined under MSCA rates.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -1055,7 +1148,10 @@
     "Preclinical neuroimaging",
     "PET-CT"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Wet lab"
+   ],
    "salary": "€3,673.62 estimated gross/month including living and mobility allowances; €4,208.67 with eligible family allowance.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -1089,7 +1185,10 @@
     "Real-time software",
     "Neuroengineering"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "AI and ML in biology"
+   ],
    "salary": "About €3,000–€3,400 gross/month; about €3,350–€3,800 with eligible family allowance. The advert specifies 13 salary payments per year.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -1123,7 +1222,10 @@
     "Biosafety",
     "Neuromodulation"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Healthcare and clinical"
+   ],
    "salary": "About €3,180 gross/month per the supervisor’s call, including MSCA living and mobility allowances; family allowance if eligible.",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -1157,7 +1259,10 @@
     "Biodistribution",
     "Neuromodulation"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Wet lab"
+   ],
    "salary": "€3,491 estimated gross/month including living and mobility allowances; about €3,985 with eligible family allowance (12 instalments per year).",
    "funding": "EU Horizon Europe MSCA Doctoral Network (GA 101312808)",
    "visa": "Any nationality; MSCA mobility rule applies. See the host notice for visa requirements.",
@@ -1187,6 +1292,10 @@
    "qualification": "See advert",
    "research_areas": [
     "Molecular biology"
+   ],
+   "disciplines": [
+    "Genetics and genomics",
+    "Biochemistry"
    ],
    "salary": "Not specified",
    "funding": "",
@@ -1218,6 +1327,10 @@
    "research_areas": [
     "Plant biology"
    ],
+   "disciplines": [
+    "Botany",
+    "Plant biology"
+   ],
    "salary": "Not specified",
    "funding": "",
    "visa": "Not specified",
@@ -1247,6 +1360,10 @@
    "qualification": "See advert",
    "research_areas": [
     "Genetics"
+   ],
+   "disciplines": [
+    "Genetics and genomics",
+    "Wet lab"
    ],
    "salary": "Not specified",
    "funding": "",

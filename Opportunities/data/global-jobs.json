@@ -18,7 +18,10 @@
     "Transcriptomics",
     "Systems biology"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Genetics and genomics"
+   ],
    "salary": "£50,067 to £56,097 per annum: Grade 8",
    "funding": "",
    "visa": "Not specified",
@@ -52,7 +55,10 @@
     "Transcriptomics",
     "Proteomics"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Genetics and genomics"
+   ],
    "salary": "£50,067 to £56,097 per annum. This is inclusive of a pensionable Oxford University Weighting of £1,730 per year (pro rata) (Grade 8)",
    "funding": "",
    "visa": "Not specified",
@@ -86,7 +92,11 @@
     "Plant biology",
     "Evolutionary biology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Biochemistry",
+    "Microbiology",
+    "Bioinformatics"
+   ],
    "salary": "£38,448 per annum (limited due to funding)",
    "funding": "",
    "visa": "Not specified",
@@ -118,7 +128,10 @@
     "Bioinformatics",
     "Immunology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Bioinformatics",
+    "Healthcare and clinical"
+   ],
    "salary": "£39,560 to £46,970 with potential progression once in post to £52,788",
    "funding": "",
    "visa": "Not specified",
@@ -151,7 +164,10 @@
     "Cancer biology",
     "Genetics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Bioinformatics"
+   ],
    "salary": "£37,369 to £46,970 per annum: Grade 6",
    "funding": "",
    "visa": "Sponsorship/visa mentioned - check advert",
@@ -182,7 +198,11 @@
    "research_areas": [
     "Genomics"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Genetics and genomics",
+    "Healthcare and clinical"
+   ],
    "salary": "£39,560 to £49,798 Per annum",
    "funding": "",
    "visa": "Not specified",
@@ -216,7 +236,10 @@
     "Proteomics",
     "Cancer biology"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Genetics and genomics",
+    "Bioinformatics"
+   ],
    "salary": "£39,560 to £46,970 Grade 7",
    "funding": "",
    "visa": "Not specified",
@@ -249,7 +272,10 @@
     "Transcriptomics",
     "Multi-omics"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Genetics and genomics"
+   ],
    "salary": "Grade 6/7 £34,630 - £38,448 /£41,885- £46,970 per annum",
    "funding": "",
    "visa": "Not specified",
@@ -281,7 +307,10 @@
     "Genomics",
     "Molecular biology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Wet lab"
+   ],
    "salary": "£40,178 to £46,082 per annum",
    "funding": "",
    "visa": "Not specified",
@@ -312,7 +341,10 @@
    "research_areas": [
     "Computational biology"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "AI and ML in biology"
+   ],
    "salary": "£40,704 to £46,970 pa Grade 7",
    "funding": "",
    "visa": "Not specified",
@@ -345,7 +377,10 @@
     "Cancer biology",
     "Genetics"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Genetics and genomics"
+   ],
    "salary": "£38,448 to £46,970",
    "funding": "",
    "visa": "Not specified",
@@ -377,7 +412,10 @@
     "Cancer biology",
     "Systems biology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Bioinformatics",
+    "Wet lab"
+   ],
    "salary": "£39,560 to £41,885 per annum, pro rata if part time. Grade 7",
    "funding": "",
    "visa": "Sponsorship/visa mentioned - check advert",
@@ -409,7 +447,10 @@
     "Proteomics",
     "Cell biology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Biochemistry",
+    "Wet lab"
+   ],
    "salary": "£43,615 to £48,700 per annum",
    "funding": "",
    "visa": "Not specified",
@@ -442,7 +483,10 @@
     "Genetics",
     "Infection biology"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Genetics and genomics",
+    "Microbiology"
+   ],
    "salary": "£66,465 to £76,178 per annum inclusive of London Weighting Allowance",
    "funding": "",
    "visa": "Not specified",
@@ -473,7 +517,10 @@
    "research_areas": [
     "Molecular biology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Wet lab"
+   ],
    "salary": "£40,178 to £48,700 Grade 7, per annum",
    "funding": "",
    "visa": "Not specified",
@@ -504,7 +551,10 @@
    "research_areas": [
     "Life sciences"
    ],
-   "field": "other",
+   "disciplines": [
+    "Developmental biology",
+    "Wet lab"
+   ],
    "salary": "£40,704 to £51,258 Grade I/J, per annum depending on skills and experience",
    "funding": "",
    "visa": "Not specified",
@@ -536,7 +586,10 @@
     "Immunology",
     "Cancer biology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Wet lab",
+    "Healthcare and clinical"
+   ],
    "salary": "£36,360 to £42,343 with a discretionary range to £47,371 p.a. (pro rata): Research Grade 6. This is inclusive of a pensionable Oxford University Weighting of £1",
    "funding": "",
    "visa": "Not specified",
@@ -570,7 +623,10 @@
     "Genetics",
     "Antimicrobial resistance"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology",
+    "Genetics and genomics"
+   ],
    "salary": "£45,399 to £48,876 per annum",
    "funding": "",
    "visa": "Not specified",
@@ -601,7 +657,10 @@
    "research_areas": [
     "Life sciences"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology",
+    "Genetics and genomics"
+   ],
    "salary": "£50,733 to £59,484 per annum",
    "funding": "",
    "visa": "Not specified",
@@ -632,7 +691,10 @@
    "research_areas": [
     "Genomics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Healthcare and clinical"
+   ],
    "salary": "€34,129 to €34,966 or £29,685.27 to £30,413.29 (converted salary*) per annum",
    "funding": "",
    "visa": "Not specified",
@@ -666,7 +728,10 @@
     "Genetics",
     "Infection biology"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Genetics and genomics",
+    "Microbiology"
+   ],
    "salary": "£66,465 to £76,178 per annum inclusive of London Weighting Allowance",
    "funding": "",
    "visa": "Not specified",
@@ -698,7 +763,10 @@
     "Genomics",
     "Genetics"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Genetics and genomics",
+    "Neuroscience"
+   ],
    "salary": "£46,004 to £48,399 per annum, including London Weighting Allowance",
    "funding": "",
    "visa": "Not specified",
@@ -732,7 +800,10 @@
     "Microbiology",
     "Immunology"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology",
+    "Genetics and genomics"
+   ],
    "salary": "£40,704 per annum",
    "funding": "",
    "visa": "Not specified",
@@ -764,7 +835,10 @@
     "Microbiome",
     "Cancer biology"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Healthcare and clinical",
+    "Microbiology"
+   ],
    "salary": "£34,630 to £41,885",
    "funding": "",
    "visa": "Not specified",
@@ -798,7 +872,10 @@
     "Multi-omics",
     "Machine learning"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "AI and ML in biology",
+    "Bioinformatics"
+   ],
    "salary": "£39,253 to £47,543",
    "funding": "",
    "visa": "Not specified",
@@ -831,7 +908,10 @@
     "Plant biology",
     "Genetics"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Plant biology",
+    "Genetics and genomics"
+   ],
    "salary": "£38,655 to £42,492 per annum",
    "funding": "",
    "visa": "Not specified",
@@ -862,7 +942,10 @@
    "research_areas": [
     "Plant biology"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Plant biology",
+    "Wet lab"
+   ],
    "salary": "£39,560 per annum, pro-rata.",
    "funding": "",
    "visa": "Not specified",
@@ -895,7 +978,10 @@
     "Plant biology",
     "Genetics"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Plant biology",
+    "Genetics and genomics"
+   ],
    "salary": "£36,320 to £40,704 per annum",
    "funding": "",
    "visa": "Sponsorship/visa mentioned - check advert",
@@ -926,7 +1012,10 @@
    "research_areas": [
     "Plant biology"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Plant biology",
+    "Botany"
+   ],
    "salary": "From £34,630 per annum on Grade E, depending on knowledge, skills and experience",
    "funding": "",
    "visa": "Not specified",
@@ -957,7 +1046,9 @@
    "research_areas": [
     "Plant biology"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Botany"
+   ],
    "salary": "£40,704 to £46,970 per annum. Grade 7",
    "funding": "",
    "visa": "Not specified",
@@ -987,6 +1078,10 @@
    "qualification": "See advert",
    "research_areas": [
     "Genetics"
+   ],
+   "disciplines": [
+    "Genetics and genomics",
+    "Wet lab"
    ],
    "salary": "Not specified",
    "funding": "",
@@ -1018,6 +1113,9 @@
    "research_areas": [
     "Ecology"
    ],
+   "disciplines": [
+    "Life sciences"
+   ],
    "salary": "Not specified",
    "funding": "",
    "visa": "Not specified",
@@ -1048,6 +1146,10 @@
    "research_areas": [
     "Ecology"
    ],
+   "disciplines": [
+    "Plant biology",
+    "Developmental biology"
+   ],
    "salary": "Not specified",
    "funding": "",
    "visa": "Not specified",
@@ -1077,6 +1179,9 @@
    "qualification": "See advert",
    "research_areas": [
     "Ecology"
+   ],
+   "disciplines": [
+    "Life sciences"
    ],
    "salary": "Not specified",
    "funding": "",

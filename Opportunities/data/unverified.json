@@ -17,6 +17,10 @@
     "Cancer biology",
     "Structural biology"
    ],
+   "disciplines": [
+    "Biochemistry",
+    "Wet lab"
+   ],
    "salary": "From £47,080 with benefits, subject to skills & experience",
    "funding": "",
    "visa": "Not specified",
@@ -51,6 +55,10 @@
     "Cell biology",
     "Genetics"
    ],
+   "disciplines": [
+    "Genetics and genomics",
+    "Wet lab"
+   ],
    "salary": "£38,448 to £46,970",
    "funding": "",
    "visa": "Not specified",
@@ -83,7 +91,9 @@
     "Microbiology",
     "Plant biology"
    ],
-   "field": "microbiology",
+   "disciplines": [
+    "Microbiology"
+   ],
    "salary": "£34,434 pro rata if applicable",
    "funding": "",
    "visa": "Not specified",
@@ -115,6 +125,9 @@
    "research_areas": [
     "Engineering",
     "Natural sciences",
+    "Life sciences"
+   ],
+   "disciplines": [
     "Life sciences"
    ],
    "salary": "",

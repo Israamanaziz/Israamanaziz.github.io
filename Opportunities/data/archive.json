@@ -18,6 +18,11 @@
     "Metabolomics",
     "Bioinformatics"
    ],
+   "disciplines": [
+    "Plant biology",
+    "Bioinformatics",
+    "Biochemistry"
+   ],
    "salary": "Rs 31,000 + HRA with CSIR-UGC/ICAR/ICMR NET or GATE; Rs 25,000 + HRA otherwise",
    "funding": "",
    "visa": "Not applicable - Indian nationals",
@@ -48,6 +53,10 @@
    "research_areas": [
     "Infection biology",
     "Antimicrobial resistance"
+   ],
+   "disciplines": [
+    "Microbiology",
+    "Biochemistry"
    ],
    "salary": "Studentship - see advert for stipend",
    "funding": "",
@@ -80,6 +89,11 @@
    "research_areas": [
     "Multi-omics",
     "Precision medicine"
+   ],
+   "disciplines": [
+    "AI and ML in biology",
+    "Healthcare and clinical",
+    "Bioinformatics"
    ],
    "salary": "Competitive salaries aligned with leading global academic institutions",
    "funding": "",
@@ -114,7 +128,10 @@
     "Protein biochemistry",
     "Cell biology"
    ],
-   "field": "other",
+   "disciplines": [
+    "Biochemistry",
+    "Healthcare and clinical"
+   ],
    "salary": "Rs 37,000 + HRA",
    "funding": "ANRF",
    "visa": "Not applicable - Indian nationals only",
@@ -147,7 +164,10 @@
    "research_areas": [
     "Microbiome"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Microbiology"
+   ],
    "salary": "£40,178 to £48,700 per annum: Grade 7",
    "funding": "",
    "visa": "Not specified",

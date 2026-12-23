@@ -18,7 +18,11 @@
     "Multi-omics",
     "Extracellular vesicles"
    ],
-   "field": "neuroscience",
+   "disciplines": [
+    "Neuroscience",
+    "Bioinformatics",
+    "Wet lab"
+   ],
    "salary": "As per ICMR guidelines",
    "funding": "ICMR",
    "visa": "",
@@ -53,7 +57,10 @@
     "Systems biology",
     "Diabetes research"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Healthcare and clinical"
+   ],
    "salary": "Rs 37,200 per month consolidated (including HRA)",
    "funding": "",
    "visa": "Not applicable - Indian nationals only",
@@ -86,7 +93,11 @@
     "Plant molecular biology",
     "Bioinformatics"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Botany",
+    "Plant biology",
+    "Genetics and genomics"
+   ],
    "salary": "Rs 31,000 + HRA with CSIR-UGC/ICAR/ICMR NET or GATE; Rs 25,000 + HRA otherwise",
    "funding": "",
    "visa": "Not applicable - Indian nationals",
@@ -120,7 +131,11 @@
     "Plant biotechnology",
     "Bioinformatics"
    ],
-   "field": "plant-biology",
+   "disciplines": [
+    "Plant biology",
+    "Genetics and genomics",
+    "Wet lab"
+   ],
    "salary": "Rs 31,000 + HRA with CSIR-UGC/ICAR/ICMR NET or GATE; Rs 25,000 + HRA otherwise",
    "funding": "",
    "visa": "Not applicable - Indian nationals",
@@ -154,7 +169,10 @@
     "Immunology",
     "Bioinformatics"
    ],
-   "field": "bioinformatics",
+   "disciplines": [
+    "Bioinformatics",
+    "Healthcare and clinical"
+   ],
    "salary": "Rs 31,750 per month",
    "funding": "",
    "visa": "Not applicable - Indian nationals",
@@ -188,7 +206,11 @@
     "Genomics",
     "Bioinformatics"
    ],
-   "field": "other",
+   "disciplines": [
+    "Genetics and genomics",
+    "Bioinformatics",
+    "Healthcare and clinical"
+   ],
    "salary": "Rs 37,000 + HRA per month",
    "funding": "",
    "visa": "Not applicable - Indian nationals",
