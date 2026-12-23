@@ -1,57 +1,56 @@
 {
  "date": "2026-12-23",
- "new": [
+ "new": [],
+ "updated": [
   {
+   "id": "hy-1378063457",
+   "file": "phd.json",
    "title": "Doctoral Researcher in Molecular Biology of Transcription",
    "organisation": "University of Helsinki",
-   "deadline": "2026-12-27",
-   "file": "phd.json",
-   "source": "University of Helsinki - official open positions"
+   "fields": []
   },
   {
+   "id": "hy-1378045257",
+   "file": "phd.json",
    "title": "Doctoral Researcher, tree ecophysiology",
    "organisation": "University of Helsinki",
-   "deadline": "2026-12-31",
-   "file": "phd.json",
-   "source": "University of Helsinki - official open positions"
+   "fields": []
   },
   {
+   "id": "hy-1379415357",
+   "file": "phd.json",
    "title": "Doctoral Researcher in Functional Cancer Genomics",
    "organisation": "University of Helsinki",
-   "deadline": "2027-01-15",
-   "file": "phd.json",
-   "source": "University of Helsinki - official open positions"
+   "fields": []
   },
   {
+   "id": "hy-1379414757",
+   "file": "global-jobs.json",
    "title": "Postdoctoral Researcher in Functional Cancer Genomics",
    "organisation": "University of Helsinki",
-   "deadline": "2027-01-15",
-   "file": "global-jobs.json",
-   "source": "University of Helsinki - official open positions"
+   "fields": []
   },
   {
+   "id": "hy-1379191857",
+   "file": "global-jobs.json",
    "title": "Postdoctoral Researcher in Winter Ecology of Arctic Lakes",
    "organisation": "University of Helsinki",
-   "deadline": "2027-01-15",
-   "file": "global-jobs.json",
-   "source": "University of Helsinki - official open positions"
+   "fields": []
   },
   {
+   "id": "hy-1379748757",
+   "file": "global-jobs.json",
    "title": "Postdoctoral and doctoral researchers in plant developmental biology",
    "organisation": "University of Helsinki",
-   "deadline": "2027-01-20",
-   "file": "global-jobs.json",
-   "source": "University of Helsinki - official open positions"
+   "fields": []
   },
   {
+   "id": "hy-1379662657",
+   "file": "global-jobs.json",
    "title": "3 Postdoctoral Researcher positions in Biodiversity Science and Statistical Ecology",
    "organisation": "University of Helsinki",
-   "deadline": "2027-01-29",
-   "file": "global-jobs.json",
-   "source": "University of Helsinki - official open positions"
-  }
- ],
- "updated": [
+   "fields": []
+  },
   {
    "id": "helsinki-5318",
    "file": "phd.json",
@@ -61,7 +60,7 @@
   }
  ],
  "merged": [],
- "verified": 76,
+ "verified": 81,
  "failed": [
   {
    "source": "jobs.ac.uk discovery only",
@@ -181,11 +180,6 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DUA452/research-assistant-in-advanced-t-cell-therapeutics",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTZ654/bioinformatician",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -630,19 +624,10 @@
   },
   {
    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "<urlopen error timed out>"
   }
  ],
- "archived": [
-  {
-   "title": "ANRF-Junior Research Fellow - cone-snail guided insulin against diabetes complications",
-   "deadline": "2026-12-22"
-  },
-  {
-   "title": "Postdoctoral Research Assistant in Computational Microbiome Science",
-   "deadline": "2026-12-22"
-  }
- ],
+ "archived": [],
  "closing_soon": [
   {
    "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
@@ -663,14 +648,6 @@
  ],
  "watch_changes": [
   {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
@@ -681,12 +658,12 @@
    "source": "University of Helsinki open positions",
    "scanned": 24,
    "leads": 8,
-   "published": 7
+   "published": 0
   },
   {
    "source": "EURAXESS",
-   "scanned": 46,
-   "fresh": 46,
+   "scanned": 0,
+   "fresh": 0,
    "leads": 0,
    "published": 0,
    "queued": 0
