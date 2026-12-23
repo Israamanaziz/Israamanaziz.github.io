@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   {
    "id": "csmcri-project-associate-i-mmp025302-2026",
@@ -96,6 +96,73 @@
    "verification": "verified",
    "notes": "",
    "status_note": "Deadline passed (2026-12-20); moved to the archive on 2026-12-21."
+  },
+  {
+   "id": "uoh-anrf-jrf-biochemistry-2026",
+   "title": "ANRF-Junior Research Fellow - cone-snail guided insulin against diabetes complications",
+   "organisation": "University of Hyderabad",
+   "department": "Department of Biochemistry, School of Life Sciences (Room F73)",
+   "city": "Hyderabad",
+   "country": "India",
+   "type": "Project position",
+   "contract": "One year",
+   "sector": "Central university",
+   "experience": "Not specified",
+   "qualification": "M.Sc. in Life Sciences",
+   "research_areas": [
+    "Diabetes research",
+    "Protein biochemistry",
+    "Cell biology"
+   ],
+   "field": "other",
+   "salary": "Rs 37,000 + HRA",
+   "funding": "ANRF",
+   "visa": "Not applicable - Indian nationals only",
+   "deadline": "2026-12-22",
+   "posted": "2026-12-07",
+   "added": "2026-12-20",
+   "status": "closed",
+   "source": "University of Hyderabad - official job notification (PDF)",
+   "source_url": "https://uohyd.ac.in/careers-uoh/files/postings/12043.pdf",
+   "application_url": "https://uohyd.ac.in/careers-uoh/files/postings/12043.pdf",
+   "employer_url": "https://uohyd.ac.in/careers-uoh/",
+   "last_verified": "2026-12-23",
+   "verification": "verified",
+   "notes": "Email your resume to uhnephrology@gmail.com on or before 22 December 2026; shortlisted candidates are interviewed online. The project looks at the therapeutic potential of disulfide-containing cone-snail guided human insulin against diabetes complications. Work is wet-lab: cell culture (podocyte culture preferred), protein isolation, SDS-PAGE, Western blot, RNA isolation, PCR and RT-PCR, plus manuscript writing. Contact: Anil K. Pasupulati, Room F73B, Department of Biochemistry.",
+   "curated": true,
+   "status_note": "Deadline passed (2026-12-22); moved to the archive on 2026-12-23."
+  },
+  {
+   "id": "ja-dtx578",
+   "title": "Postdoctoral Research Assistant in Computational Microbiome Science",
+   "organisation": "University of Oxford",
+   "department": "Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS)",
+   "city": "Oxford",
+   "country": "United Kingdom",
+   "type": "Postdoctoral",
+   "contract": "Fixed-Term/Contract",
+   "sector": "Academic / university",
+   "experience": "Postdoctoral candidate",
+   "qualification": "PhD (as stated in the advert)",
+   "research_areas": [
+    "Microbiome"
+   ],
+   "field": "bioinformatics",
+   "salary": "£40,178 to £48,700 per annum: Grade 7",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-22",
+   "posted": "2026-12-09",
+   "added": "2026-12-18",
+   "status": "closed",
+   "source": "University of Oxford - official vacancy page",
+   "source_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190358",
+   "application_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190358",
+   "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190358",
+   "last_verified": "2026-12-23",
+   "verification": "verified",
+   "notes": "",
+   "status_note": "Deadline passed (2026-12-22); moved to the archive on 2026-12-23."
   }
  ]
 }
