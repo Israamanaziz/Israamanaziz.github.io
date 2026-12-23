@@ -2,6 +2,45 @@
  "updated": "2026-12-23",
  "items": [
   {
+   "id": "iitdh-bsbe-project-assistant-dubey-2026",
+   "title": "Project Assistant - bacterial signaling and bioinformatics",
+   "organisation": "Indian Institute of Technology Dharwad (IIT Dharwad)",
+   "department": "Department of Biosciences and Bioengineering (BSBE), Dr. Badri Nath Dubey (DBT-RRF)",
+   "city": "Dharwad",
+   "country": "India",
+   "type": "Project position",
+   "contract": "6 months, with possible extension",
+   "sector": "Institute of national importance",
+   "experience": "Not specified",
+   "qualification": "B.E./B.Tech. in Biotechnology or a related discipline. Requires basic molecular biology and biochemistry knowledge, hands-on protein expression, purification and biochemical characterization, and familiarity with bioinformatics tools. See the official advertisement for the full requirements.",
+   "research_areas": [
+    "Bacterial second-messenger signaling",
+    "Molecular biology",
+    "Bioinformatics",
+    "Structural biology"
+   ],
+   "disciplines": [
+    "Bioinformatics",
+    "Molecular biology",
+    "Wet lab"
+   ],
+   "salary": "Rs 35,000 per month (consolidated)",
+   "funding": "DBT-RRF",
+   "visa": "Not applicable - Indian nationals",
+   "deadline": "2026-12-25",
+   "posted": "2026-12-17",
+   "added": "2026-12-23",
+   "status": "open",
+   "source": "IIT Dharwad - official Project Assistant advertisement (PDF)",
+   "source_url": "https://www.iitdh.ac.in/sites/default/files/2026-12/Draft%20Advertisement%20General_PA%20position_BND.pdf",
+   "application_url": "https://www.jotform.com/220951115443448",
+   "employer_url": "https://www.iitdh.ac.in/other-recruitments",
+   "last_verified": "2026-12-23",
+   "verification": "verified",
+   "notes": "Apply through the JotForm linked in the official advertisement. Applications are due 25 December 2026. For selection-process queries, email hdeka@iitdh.ac.in. The project studies molecular mechanisms of second-messenger signaling in bacteria and their relevance to developing novel antibiotics.",
+   "curated": true
+  },
+  {
    "id": "aiims-delhi-icmr-autism-extracellular-vesicles-2027",
    "title": "AIIMS New Delhi: 3 project posts in autism and extracellular vesicles",
    "organisation": "All India Institute of Medical Sciences (AIIMS) New Delhi",
