@@ -16,13 +16,22 @@
     { id: "deadline-desc", label: "Deadline, latest first" }
   ];
   var DEFAULT_SORT = "posted-desc";
-  var FIELD_LABELS = {
-    "bioinformatics": "Bioinformatics",
-    "microbiology": "Microbiology",
-    "neuroscience": "Neuroscience",
-    "plant-biology": "Plant biology",
-    "other": "Life sciences"
-  };
+  var DISCIPLINES = [
+    "Bioinformatics",
+    "AI and ML in biology",
+    "Microbiology",
+    "Botany",
+    "Zoology",
+    "Plant biology",
+    "Neuroscience",
+    "Developmental biology",
+    "Genetics and genomics",
+    "Biochemistry",
+    "Gut microbiome",
+    "Healthcare and clinical",
+    "Wet lab",
+    "Life sciences"
+  ];
   var cache = {};
 
   function getJSON(path) {
@@ -73,6 +82,19 @@
   }
 
   function postedKey(item) { return item.posted || item.added || ""; }
+
+  // One to three discipline tags per listing, primary first. Anything outside
+  // the fixed vocabulary, a repeat, or a fourth tag is dropped.
+  function disciplinesOf(item) {
+    var out = [];
+    (item.disciplines || []).forEach(function (d) {
+      if (out.length >= 3) return;
+      if (DISCIPLINES.indexOf(d) === -1) return;
+      if (out.indexOf(d) !== -1) return;
+      out.push(d);
+    });
+    return out;
+  }
 
   function comparator(mode) {
     var byDeadline = mode.indexOf("deadline") === 0;
@@ -164,15 +186,18 @@
     var badges = el("div", "badges");
     var st = archived ? { key: "closed", label: "Closed" } : statusOf(item);
     if (sectionLabel) badges.appendChild(el("span", "badge area", sectionLabel));
-    if (item.field && FIELD_LABELS[item.field]) {
-      badges.appendChild(el("span", "badge field", FIELD_LABELS[item.field]));
-    }
+    var tags = disciplinesOf(item);
+    if (tags.length) badges.appendChild(el("span", "badge field", tags[0]));
+    tags.slice(1).forEach(function (d) {
+      badges.appendChild(el("span", "badge area", d));
+    });
     badges.appendChild(el("span", "badge " + st.key, st.label));
     function useful(v) { return v && v !== "Not specified"; }
     if (useful(item.type)) badges.appendChild(el("span", "badge", item.type));
     if (useful(item.sector)) badges.appendChild(el("span", "badge", item.sector));
     if (useful(item.experience)) badges.appendChild(el("span", "badge", item.experience));
     (item.research_areas || []).slice(0, 3).forEach(function (r) {
+      if (tags.indexOf(r) !== -1) return;
       badges.appendChild(el("span", "badge area", r));
     });
     art.appendChild(badges);
@@ -207,7 +232,7 @@
   function matches(item, q) {
     if (!q) return true;
     var hay = norm([item.title, item.organisation, item.department, item.city, item.country,
-      (item.research_areas || []).join(" "), FIELD_LABELS[item.field] || "", item.notes].join(" "));
+      (item.research_areas || []).join(" "), disciplinesOf(item).join(" "), item.notes].join(" "));
     return norm(q).split(/\s+/).filter(Boolean).every(function (w) { return hay.indexOf(w) !== -1; });
   }
 
