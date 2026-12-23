@@ -3,6 +3,7 @@ name: outpost daily check
 on:
   schedule:
     - cron: "0 6 * * *"      # 06:00 UTC every day
+    - cron: "0 12 * * *"      # 12:00 UTC every day
     - cron: "37 7 * * *"     # 07:37 UTC retry: GitHub delays or drops top-of-hour schedules
   workflow_dispatch:          # run it by hand from the Actions tab
 
