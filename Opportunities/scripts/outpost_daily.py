@@ -5,14 +5,19 @@ What this does, honestly:
   1. Re-reads every listing's own source page and records the date it was read.
   2. Recomputes status from the deadline (open / closing soon / closed).
   3. Moves listings past their deadline to data/archive.json, keeping every field.
-  4. Finds candidates from three places and publishes nothing until the post is
-     confirmed on the organisation's own site:
+  4. Finds candidates from these places and publishes nothing until the post
+     is confirmed on the organisation's own site:
        - University of Helsinki's own open-positions feed. That page is the
          employer's own site, so what it lists is published as found.
        - EURAXESS, the EU research-jobs portal. Every offer is only a lead: the
          post is published when the employer's own page carries it, and the
          rest are queued in data/unverified.json instead.
        - jobs.ac.uk searches, which stay discovery-only for the same reason.
+       - India's life-science companies, read from the company's own careers
+         page or the applicant system it runs its own postings through. An
+         industry post in India goes on the board on the same terms as an
+         academic one: bioinformatics, genomics, molecular biology and lab
+         science count wherever the work is done.
   5. Watches a fixed list of institutional notice pages for changes and flags
      them for a human to read. It does not guess what changed. DAAD is on that
      list: its scholarship database has been offline since the cyber attack of
@@ -49,7 +54,7 @@ BROWSER_UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 
 TIMEOUT = 15
 MAX_NEW = 20
 EXCLUDE = re.compile(r"\bLecturer|Teaching Associate|Associate Lecturer|Professor|Chair in|Senior Lecturer|Reader in|Research Director|Senior Technician", re.I)
-RELEVANT = re.compile(r"bioinformat|computational biol|genomic|transcriptom|proteom|microbiome|microbiolog|molecular biol|biotechnolog|neurosci|immunolog|cancer|plant|structural biol|evolution|multi-omic|systems biol|cell biol|genetic|precision medicine|infection|antimicrobial|life science|health data|epidemiolog|bio-?program", re.I)
+RELEVANT = re.compile(r"bioinformat|computational biol|genomic|transcriptom|proteom|microbiome|microbiolog|molecular biol|biotechnolog|neurosci|immunolog|cancer|plant|structural biol|evolution|multi-omic|systems biol|cell biol|genetic|precision medicine|infection|antimicrobial|life science|health data|epidemiolog|bio-?program|bio-?it|\bngs\b|next.generation sequencing|molecular diagnostic|bioanalyt|drug discovery|vaccine|assay development|clinical genomic", re.I)
 
 # A listing may name an email to write to when the post has no advert page.
 # Only the institution's own address counts; free mail never does.
@@ -75,6 +80,26 @@ WATCH = [
     # after the cyber attack of 17 December 2026 (www.daad.de now redirects to a
     # notice page). Watching it means the daily report says the day it is back.
     "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+]
+# India, industry. Isra's rule of 23 December 2026: company roles in India
+# belong on the board too, in bioinformatics and the life sciences, not only
+# academic and institute posts. A company's own careers page, or the applicant
+# system it runs its own postings through, is the source; a job board or an
+# aggregator is never enough on its own. INDUSTRY_WATCH pages are read for
+# changes and reported. INDUSTRY_POSTINGS are read and published: a post found
+# there is on the company's own system, so it goes up as found.
+INDUSTRY_WATCH = [
+    "https://www.aganitha.ai/careers/",
+    "https://www.premaslifesciences.com/career.html",
+    "https://genotypic.co.in/careers/",
+    "https://careers.mapmygenome.in/",
+    "https://elucidata.io/careers",
+]
+INDUSTRY_POSTINGS = [
+    # (company, system, company id in that system, the page a person reads, searches)
+    ("Eurofins", "smartrecruiters", "Eurofins",
+     "https://jobs.smartrecruiters.com/Eurofins",
+     ["bioinformatics", "genomics", "molecular biology"]),
 ]
 FILES = ["india-jobs.json", "global-jobs.json", "phd.json", "internships.json", "archive.json"]
 
@@ -656,6 +681,80 @@ def euraxess_leads(state, stamp, report, docs, seen_urls, pending):
                               "leads": life, "published": published, "queued": queued})
     return published
 
+# --- India, industry ---------------------------------------------------------
+# Reads each company's own posting system for company roles in India that are
+# bioinformatics, genomics, molecular biology or lab science, and puts them on
+# the India list. Nothing is published from an aggregator.
+
+def industry_leads(stamp, report, docs, seen_urls):
+    published = 0
+    for company, system, token, page, queries in INDUSTRY_POSTINGS:
+        if system != "smartrecruiters":
+            continue
+        scanned = life = 0
+        seen_posts = set()
+        for q in queries:
+            url = ("https://api.smartrecruiters.com/v1/companies/%s/postings?limit=100&q=%s"
+                   % (token, urllib.parse.quote(q)))
+            try:
+                data = json.loads(get(url))
+            except Exception as e:
+                report["failed"].append({"source": company + " postings", "query": q, "error": str(e)[:120]})
+                continue
+            for post in data.get("content") or []:
+                scanned += 1
+                loc = post.get("location") or {}
+                if (loc.get("country") or "").lower() not in ("in", "ind", "india"):
+                    continue
+                title = (post.get("name") or "").strip()
+                if not title or post.get("id") in seen_posts:
+                    continue
+                seen_posts.add(post.get("id"))
+                if EXCLUDE.search(title) or not RELEVANT.search(title):
+                    continue
+                life += 1
+                post_url = "https://jobs.smartrecruiters.com/%s/%s" % (token, post.get("id"))
+                if post_url in seen_urls:
+                    continue
+                rec = {
+                    "id": "in-ind-%s-%s" % (re.sub(r"[^a-z0-9]+", "-", company.lower()).strip("-")[:16], post.get("id")),
+                    "title": title,
+                    "organisation": company,
+                    "department": (post.get("department") or {}).get("label") or "",
+                    "city": loc.get("city") or "",
+                    "country": "India",
+                    "type": (post.get("typeOfEmployment") or {}).get("label") or "Full-time",
+                    "contract": "Company post",
+                    "sector": "Industry",
+                    "experience": (post.get("experienceLevel") or {}).get("label") or "Not specified",
+                    "qualification": "See advert",
+                    "research_areas": ["Life sciences"],
+                    "salary": "Not specified",
+                    "funding": "",
+                    "visa": "Not applicable - Indian nationals",
+                    "deadline": "",
+                    "posted": (post.get("releasedDate") or "")[:10],
+                    "added": stamp,
+                    "status": "open",
+                    "source": company + " - the company's own applicant system",
+                    "source_url": post_url,
+                    "application_url": post_url,
+                    "employer_url": page,
+                    "last_verified": stamp,
+                    "verification": "verified",
+                    "notes": "Company role in India, read from %s's own posting system on %s." % (company, stamp),
+                }
+                seen_urls.add(post_url)
+                if upsert(docs, rec, "india-jobs.json", stamp, report):
+                    report["new"].append({"title": title, "organisation": company,
+                                          "deadline": "", "file": "india-jobs.json",
+                                          "source": rec["source"]})
+                    published += 1
+        report["sources"].append({"source": company + " (India, industry)", "scanned": scanned,
+                                  "leads": life, "published": published, "queued": 0})
+    return published
+
+
 # --- disciplines -------------------------------------------------------------
 # The board's discipline labels, in the order the site knows them. Every listing
 # carries one to three of these, primary first, and nothing outside this list.
@@ -819,13 +918,19 @@ def main():
             rec["id"] = "ja-" + re.sub(r"[^a-z0-9]+", "-", p.split("/")[2].lower())[:48]
             rec["last_verified"] = stamp
             rec["status"] = "open"
-            bucket = "phd.json" if rec["type"] == "PhD position" else "global-jobs.json"
+            if rec["type"] == "PhD position":
+                bucket = "phd.json"
+            elif "india" in (rec.get("country") or "").lower():
+                bucket = "india-jobs.json"
+            else:
+                bucket = "global-jobs.json"
             seen_urls.add(url)
             if upsert(docs, rec, bucket, stamp, report):
                 report["new"].append({"title": rec["title"], "organisation": rec["organisation"], "deadline": rec["deadline"], "file": bucket})
 
     helsinki_leads(stamp, report, docs, seen_urls)
     euraxess_leads(state, stamp, report, docs, seen_urls, pending)
+    industry_leads(stamp, report, docs, seen_urls)
 
     if pending:
         with open(unv_path) as f:
@@ -856,12 +961,15 @@ def main():
             keep.append(item)
         docs[name]["items"] = keep
 
-    for url in WATCH:
+    for url in WATCH + INDUSTRY_WATCH:
         try:
             body = get(url)
             h = hashlib.sha256(strip(body).encode("utf-8")).hexdigest()[:16]
             if state.get(url) and state[url] != h:
-                report["watch_changes"].append({"url": url, "note": "Page content changed since the last check - read it for new postings."})
+                note = ("Company careers page changed - read it for new industry roles in India."
+                        if url in INDUSTRY_WATCH else
+                        "Page content changed since the last check - read it for new postings.")
+                report["watch_changes"].append({"url": url, "note": note})
             state[url] = h
         except Exception as e:
             report["failed"].append({"url": url, "error": str(e)[:120]})
@@ -911,7 +1019,7 @@ def main():
         lines += ["- %s - Closed %s" % (i["title"], i["deadline"]) for i in report["archived"]]
         lines.append("")
     if report["watch_changes"]:
-        lines.append("## Institutional pages that changed (read by hand)")
+        lines.append("## Source pages that changed (read by hand)")
         lines += ["- %s" % i["url"] for i in report["watch_changes"]]
         lines.append("")
     if report["failed"]:
