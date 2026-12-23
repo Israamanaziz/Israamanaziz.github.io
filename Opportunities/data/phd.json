@@ -1416,6 +1416,44 @@
    "last_verified": "2026-12-23",
    "verification": "verified",
    "notes": "The advert does not state a start date or position-specific salary/funding."
+  },
+  {
+   "id": "iitk-nanobiomed-namrata-singh-2027",
+   "title": "PhD position in nanomedicine and chemical biology - NanoBioMed Research Group (rolling call)",
+   "organisation": "Indian Institute of Technology Kanpur (IIT Kanpur)",
+   "department": "Department of Chemistry - NanoBioMed Research Group, Dr. Namrata Singh",
+   "city": "Kanpur",
+   "country": "India",
+   "type": "PhD position",
+   "contract": "Rolling call; admission through IIT Kanpur's PhD admission process",
+   "sector": "Academic / university",
+   "experience": "PhD applicant",
+   "qualification": "Chemistry or a related discipline, as the group's page asks; IIT Kanpur PhD eligibility applies (a master's in the relevant subject or allied area, with GATE or JRF/NET unless exempt).",
+   "research_areas": [
+    "Nanomedicine",
+    "Chemical biology",
+    "Nanomaterials"
+   ],
+   "disciplines": [
+    "Wet lab",
+    "Biochemistry",
+    "Healthcare and clinical"
+   ],
+   "salary": "Not specified on the group's page. IIT Kanpur's admission notice says non-sponsored PhD students receive an institute assistantship.",
+   "funding": "",
+   "visa": "",
+   "deadline": "",
+   "posted": "",
+   "added": "2026-12-23",
+   "status": "open",
+   "source": "IIT Kanpur - NanoBioMed Research Group open positions page (official group site)",
+   "source_url": "https://www.namratasingh.co.in/open-positions",
+   "application_url": "https://www.namratasingh.co.in/open-positions",
+   "employer_url": "https://www.namratasingh.co.in/",
+   "last_verified": "2026-12-23",
+   "verification": "verified",
+   "curated": true,
+   "notes": "Open call rather than a dated vacancy: the group invites PhD enquiries and admission goes through IIT Kanpur's PhD process. The January 2027 (2026-27-II) application window closed on 3 November 2026, so the next round is the mid-2027 semester. The page asks for a CV and a brief research statement by email to namrata@iitk.ac.in, and also invites postdocs through the institute IPDF scheme. Research is materials chemistry and nanomedicine (antimicrobial resistance, cancer nanomedicine, diagnostics); no bioinformatics or microbiome work is listed."
   }
  ]
 }
