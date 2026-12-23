@@ -616,6 +616,81 @@ def euraxess_leads(state, stamp, report, docs, seen_urls, pending):
                               "leads": life, "published": published, "queued": queued})
     return published
 
+# --- disciplines -------------------------------------------------------------
+# The board's discipline labels, in the order the site knows them. Every listing
+# carries one to three of these, primary first, and nothing outside this list.
+# A listing that already has tags keeps them; a new one is tagged from its own
+# title, department, research areas and notes. Life sciences is the fallback.
+
+DISCIPLINES = (
+    "Bioinformatics",
+    "AI and ML in biology",
+    "Microbiology",
+    "Botany",
+    "Zoology",
+    "Plant biology",
+    "Neuroscience",
+    "Developmental biology",
+    "Genetics and genomics",
+    "Biochemistry",
+    "Gut microbiome",
+    "Healthcare and clinical",
+    "Wet lab",
+    "Life sciences",
+)
+DISCIPLINE_HINTS = [
+    ("Gut microbiome", r"gut microbiom|gut colon|gut bacter|gut microbiot|intestinal microbi"),
+    ("Bioinformatics", r"bioinformat|computational biol|computational scien|systems biol|"
+                       r"software engineer|data scien|multi-omic|programming|biostatistic|"
+                       r"genomic informatics|R/Python"),
+    ("AI and ML in biology", r"machine learning|deep learning|artificial intelligence|\bAI\b|"
+                             r"reinforcement learning|neural network|data-driven|computer vision"),
+    ("Microbiology", r"microbiolog|bacteri|microbe|microbiome|fung|mycobact|yeast|virolog|"
+                     r"virus|pathogen|infection|antimicrobial|\bAMR\b"),
+    ("Neuroscience", r"neuro|brain|psychiatr|neuromodulation|neural|glia|cognit|motor neuron"),
+    ("Developmental biology", r"developmental|embryo|stem cell|differentiation|organoid|"
+                              r"morphogenesis|patterning"),
+    ("Genetics and genomics", r"genomic|genetic|epigenet|chromatin|\bgene\b|\bgenes\b|"
+                              r"\bDNA\b|\bRNA\b|transcriptom|variant|CRISPR|genome"),
+    ("Biochemistry", r"biochem|protein|enzyme|metabolom|structural biol|crystallograph|"
+                     r"lipid|membrane|molecular biol"),
+    ("Botany", r"botan|plant ecolog|forest|tree|seagrass|crop|agronom|vegetation|peatland|"
+               r"earth observation|taxonom|flora|germplasm|vegetable"),
+    ("Zoology", r"zoolog|animal|fish|insect|butterfl|moth|bird|mammal|veterinar|wildlife|"
+                r"entomolog|conservation"),
+    ("Plant biology", r"plant"),
+    ("Healthcare and clinical", r"clinical|patient|diagnos|translational|precision medicine|"
+                                r"therap|vaccine|health data|public health|biomedic"),
+    ("Wet lab", r"wet lab|laborator|cell culture|assay|cloning|purif|electrophysiolog|"
+                r"microscop|synthesis|nanomaterial|bench"),
+]
+DISCIPLINE_FIELDS = (("title", 3), ("department", 2), ("research_areas", 2), ("notes", 1))
+
+
+def disciplines_for(item):
+    """One to three discipline tags for a listing, primary first."""
+    text = {k: " ".join(v) if isinstance(v, list) else (v or "") for k, v in
+            ((k, item.get(k)) for k, _ in DISCIPLINE_FIELDS)}
+    scored = []
+    for order, (term, pattern) in enumerate(DISCIPLINE_HINTS):
+        score = 0
+        for key, weight in DISCIPLINE_FIELDS:
+            if re.search(pattern, text[key], re.I):
+                score += weight
+        if score >= 2:
+            scored.append((-score, order, term))
+    scored.sort()
+    tags = [term for _, _, term in scored[:3]]
+    return tags or ["Life sciences"]
+
+
+def tag_disciplines(items):
+    """Fill in the discipline tags of any listing that has none."""
+    for item in items:
+        if not item.get("disciplines"):
+            item["disciplines"] = disciplines_for(item)
+
+
 def main():
     stamp = today()
     report = {"date": stamp, "new": [], "updated": [], "merged": [], "verified": 0, "failed": [],
@@ -721,6 +796,7 @@ def main():
                 unv["items"].append(rec)
                 have.add(rec["id"])
         unv["items"] = unv["items"][-150:]
+        tag_disciplines(unv["items"])
         unv["updated"] = stamp
         with open(unv_path, "w") as f:
             json.dump(unv, f, indent=1, ensure_ascii=False)
@@ -753,6 +829,7 @@ def main():
         json.dump(state, f, indent=1, sort_keys=True)
 
     for n in FILES:
+        tag_disciplines(docs[n]["items"])
         save(n, docs[n])
 
     os.makedirs(REPORTS, exist_ok=True)

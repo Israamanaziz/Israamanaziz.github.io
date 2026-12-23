@@ -2,10 +2,10 @@
 """Regenerate the <noscript> saved copy in the OUTPOST listing pages.
 
 The listing pages are built in the browser from data/*.json. This writes a plain
-HTML copy of each list - title, organisation, field, deadline - inside the
+HTML copy of each list - title, organisation, disciplines, deadline - inside the
 <noscript> block, so the page still shows every post when JavaScript does not run.
 
-Run from the repository root after changing listings or field tags:
+Run from the repository root after changing listings or discipline tags:
 
     python3 Opportunities/scripts/render_field_noscript.py
 
@@ -23,13 +23,8 @@ PAGES = [
     ("india-jobs.html", "data/india-jobs.json"),
     ("global-jobs.html", "data/global-jobs.json"),
 ]
-LABEL = {
-    "bioinformatics": "Bioinformatics",
-    "microbiology": "Microbiology",
-    "neuroscience": "Neuroscience",
-    "plant-biology": "Plant biology",
-    "other": "Life sciences",
-}
+# The same discipline vocabulary the site's badges use. A listing carries one
+# to three tags, primary first, and they are written out in that order.
 START = "<!-- field-noscript:start -->"
 END = "<!-- field-noscript:end -->"
 
@@ -54,7 +49,7 @@ def block(items):
                 html.escape(url, quote=True),
                 html.escape(item.get("title") or ""),
                 html.escape(item.get("organisation") or ""),
-                LABEL.get(item.get("field"), ""),
+                html.escape(", ".join(item.get("disciplines") or [])),
                 html.escape(fmt_date(item.get("deadline"))),
             )
         )
