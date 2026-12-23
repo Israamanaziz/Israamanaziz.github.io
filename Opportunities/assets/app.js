@@ -369,6 +369,8 @@
     nav.id = "primary-navigation";
     var current = location.pathname.split("/").pop() || "index.html";
     Array.prototype.forEach.call(nav.querySelectorAll("a"), function (link) {
+      // The portfolio backlink is not a section of this site: never mark it current.
+      if (link.classList.contains("backlink")) { link.removeAttribute("aria-current"); return; }
       var target = new URL(link.href, location.href).pathname.split("/").pop() || "index.html";
       if (target === current) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
