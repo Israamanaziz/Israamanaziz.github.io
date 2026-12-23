@@ -171,11 +171,16 @@
   function renderItem(item, archived, sectionLabel) {
     var art = el("article", "item");
     if (postedKey(item)) art.appendChild(el("div", "posted", "Posted " + fmtDate(postedKey(item))));
+    var link = item.application_url || item.source_url || "";
     var h3 = el("h3");
-    var a = el("a", null, item.title);
-    a.href = item.application_url || item.source_url || "#";
-    a.rel = "noopener";
-    h3.appendChild(a);
+    if (link) {
+      var a = el("a", null, item.title);
+      a.href = link;
+      a.rel = "noopener";
+      h3.appendChild(a);
+    } else {
+      h3.textContent = item.title;
+    }
     art.appendChild(h3);
 
     if (item.organisation) art.appendChild(el("div", "org", item.organisation));
@@ -213,6 +218,15 @@
     row(list, "Salary / funding", item.salary || item.funding);
     row(list, "Visa", item.visa);
     row(list, "Advert posted", postedKey(item) ? fmtDate(postedKey(item)) : "");
+    if (item.contact) {
+      list.appendChild(el("dt", null, "Email to apply"));
+      var dd = el("dd");
+      var mail = el("a", null, item.contact);
+      mail.href = "mailto:" + item.contact;
+      dd.appendChild(mail);
+      if (item.contact_name) dd.appendChild(document.createTextNode(" \u00b7 " + item.contact_name));
+      list.appendChild(dd);
+    }
     det.appendChild(list);
     if (item.employer_url && item.employer_url !== item.application_url) {
       var p = el("p");
