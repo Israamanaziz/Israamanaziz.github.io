@@ -6,6 +6,7 @@
     india: "data/india-jobs.json",
     global: "data/global-jobs.json",
     phd: "data/phd.json",
+    postdocs: "data/postdocs.json",
     internships: "data/internships.json",
     archive: "data/archive.json"
   };
@@ -240,14 +241,28 @@
   }
 
   function norm(s) {
-    return String(s || "").toLowerCase().replace(/[\u2019']/g, "").replace(/[-_\/]+/g, " ");
+    // Lowercase, drop dots and apostrophes, turn dashes and slashes into spaces,
+    // and drop zero-width characters a phone keyboard can leave behind.
+    return String(s || "").toLowerCase()
+      .replace(/[\u200b-\u200d\ufeff]/g, "")
+      .replace(/[.\u2019']/g, "")
+      .replace(/[-_\/]+/g, " ");
   }
 
+  // Everything the card and its Details show: title, who and where it is, and
+  // the type, sector, experience and qualification labels, so a search for
+  // "phd" finds a listing badged "PhD position" and "academic" finds one
+  // badged "Academic / university". Matching is case-insensitive.
   function matches(item, q) {
     if (!q) return true;
     var hay = norm([item.title, item.organisation, item.department, item.city, item.country,
+      item.type, item.sector, item.experience, item.qualification,
       (item.research_areas || []).join(" "), disciplinesOf(item).join(" "), item.notes].join(" "));
-    return norm(q).split(/\s+/).filter(Boolean).every(function (w) { return hay.indexOf(w) !== -1; });
+    return norm(q).split(/\s+/).filter(Boolean).every(function (w) {
+      if (hay.indexOf(w) !== -1) return true;
+      // A plain plural finds its singular: "postdocs" finds "postdoctoral".
+      return w.length > 3 && w.charAt(w.length - 1) === "s" && hay.indexOf(w.slice(0, -1)) !== -1;
+    });
   }
 
   function fillSelect(sel, values, allLabel) {
@@ -354,7 +369,11 @@
         shown = sorted(shown, mode);
         listEl.innerHTML = "";
         if (!shown.length) {
-          listEl.appendChild(el("p", "empty", "Nothing matches those filters."));
+          // Say what was searched, so a zero is never a mystery.
+          var said = [];
+          if (q.trim()) said.push("\u201c" + q.trim() + "\u201d");
+          if (sel.country && sel.country.value) said.push("in " + sel.country.value);
+          listEl.appendChild(el("p", "empty", said.length ? "Nothing matches " + said.join(" ") + "." : "Nothing matches those filters."));
         } else {
           shown.forEach(function (i) { listEl.appendChild(renderItem(i, opts.dataset.dataset === "archive")); });
         }
@@ -363,10 +382,13 @@
 
       [qEl].concat(Object.keys(sel).map(function (k) { return sel[k]; })).forEach(function (c) {
         if (!c) return;
-        c.addEventListener(c === qEl ? "input" : "change", function () {
+        function onEdit() {
           draw();
           if (c === qEl || c === sel.country) syncFilters();
-        });
+        }
+        c.addEventListener(c === qEl ? "input" : "change", onEdit);
+        // The clear (x) button on a search field fires "search" as well.
+        if (c === qEl) c.addEventListener("search", onEdit);
       });
       draw();
     }).catch(function () {
