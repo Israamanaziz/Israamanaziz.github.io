@@ -67,9 +67,9 @@ header.site { border-bottom: 1px solid var(--border); background: var(--surface)
 .brand { font-size: 1rem; font-weight: 650; letter-spacing: -0.02em; color: var(--ink); white-space: nowrap; }
 .brand span { color: var(--accent); }
 nav.main { display: flex; gap: 0.2rem; font-size: 0.85rem; }
-nav.main a { display: block; padding: 0.75rem 0.8rem; white-space: nowrap; border-bottom: 2px solid transparent; }
+nav.main a { display: block; padding: 0.75rem 0.8rem; white-space: nowrap; border-bottom: 2px solid transparent; touch-action: manipulation; }
 nav.main a { color: var(--muted); font-weight: 500; }
-nav.main a:hover { color: var(--accent); text-decoration: none; }
+@media (hover: hover) { nav.main a:hover { color: var(--accent); text-decoration: none; } }
 nav.main a[aria-current="page"] { color: var(--accent); font-weight: 600; border-bottom-color: var(--accent); background: var(--accent-light); }
 .nav-toggle { display: none; }
 
@@ -257,6 +257,7 @@ table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: upper
   .brand { font-size: 0.95rem; }
   .nav-toggle {
     display: block;
+    touch-action: manipulation;
     padding: 0.45rem 0.8rem;
     border: 1px solid var(--border);
     background: var(--surface);
