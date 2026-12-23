@@ -42,7 +42,8 @@ def fmt_date(value):
 def block(items):
     rows = []
     for item in items:
-        url = item.get("application_url") or item.get("source_url") or ""
+        url = (item.get("application_url") or item.get("source_url")
+               or ("mailto:" + item["contact"] if item.get("contact") else ""))
         rows.append(
             "        <tr><td><a href=\"%s\">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>"
             % (
