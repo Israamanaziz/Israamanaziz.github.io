@@ -101,7 +101,9 @@ INDUSTRY_POSTINGS = [
      "https://jobs.smartrecruiters.com/Eurofins",
      ["bioinformatics", "genomics", "molecular biology"]),
 ]
-FILES = ["india-jobs.json", "global-jobs.json", "phd.json", "internships.json", "archive.json"]
+FILES = ["india-jobs.json", "global-jobs.json", "phd.json", "postdocs.json",
+         "internships.json", "archive.json"]
+LIVE_FILES = [name for name in FILES if name != "archive.json"]
 
 # University of Helsinki: one JSON call behind the university's own
 # open-positions page. No key, no login, every open post in one response.
@@ -263,6 +265,19 @@ def post_level(title):
     if LEVEL_PHD.search(title):
         return "phd"
     return ""
+
+
+def is_postdoc(rec):
+    """True for a postdoctoral post, whatever list it came in through."""
+    return (post_level(rec.get("title")) == "postdoc"
+            or bool(re.match(r"postdocs?", rec.get("type") or "", re.I)))
+
+
+def bucket_for(rec, doctoral):
+    """Which list a new post belongs to: Postdocs, PhD or International."""
+    if is_postdoc(rec):
+        return "postdocs.json"
+    return "phd.json" if doctoral else "global-jobs.json"
 
 
 def same_position(a, b):
@@ -507,7 +522,7 @@ def helsinki_leads(stamp, report, docs, seen_urls):
             "verification": "verified",
             "notes": "",
         }
-        bucket = "phd.json" if doctoral else "global-jobs.json"
+        bucket = bucket_for(rec, doctoral)
         if upsert(docs, rec, bucket, stamp, report):
             report["new"].append({"title": rec["title"], "organisation": rec["organisation"],
                                   "deadline": rec["deadline"], "file": bucket, "source": rec["source"]})
@@ -665,7 +680,7 @@ def euraxess_leads(state, stamp, report, docs, seen_urls, pending):
             rec["source"] = "EURAXESS - confirmed on the organisation's own page"
             rec["verification"] = "verified"
             rec["notes"] = "Found on EURAXESS (offer %d) and confirmed on the organisation's own page %s on %s." % (oid, employer, stamp)
-            bucket = "phd.json" if doctoral else "global-jobs.json"
+            bucket = bucket_for(rec, doctoral)
             if upsert(docs, rec, bucket, stamp, report):
                 report["new"].append({"title": rec["title"], "organisation": rec["organisation"],
                                       "deadline": deadline, "file": bucket, "source": rec["source"]})
@@ -745,9 +760,10 @@ def industry_leads(stamp, report, docs, seen_urls):
                     "notes": "Company role in India, read from %s's own posting system on %s." % (company, stamp),
                 }
                 seen_urls.add(post_url)
-                if upsert(docs, rec, "india-jobs.json", stamp, report):
+                bucket = "postdocs.json" if is_postdoc(rec) else "india-jobs.json"
+                if upsert(docs, rec, bucket, stamp, report):
                     report["new"].append({"title": title, "organisation": company,
-                                          "deadline": "", "file": "india-jobs.json",
+                                          "deadline": "", "file": bucket,
                                           "source": rec["source"]})
                     published += 1
         report["sources"].append({"source": company + " (India, industry)", "scanned": scanned,
@@ -862,7 +878,7 @@ def main():
             item["status_note"] = "Source page could not be read on %s (%s)." % (stamp, type(e).__name__)
             report["failed"].append({"id": item.get("id"), "url": url, "error": str(e)[:120]})
 
-    todo = [i for n in ("india-jobs.json", "global-jobs.json", "phd.json", "internships.json") for i in docs[n]["items"]]
+    todo = [i for n in LIVE_FILES for i in docs[n]["items"]]
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(check, todo))
 
@@ -872,7 +888,7 @@ def main():
         with open(unv_path) as f:
             unv = json.load(f)
     known = {i.get("id") for i in unv["items"]}
-    for name in ("india-jobs.json", "global-jobs.json", "phd.json", "internships.json"):
+    for name in LIVE_FILES:
         keep = []
         for item in docs[name]["items"]:
             if item.pop("_unreadable", False):
@@ -924,6 +940,8 @@ def main():
                 bucket = "india-jobs.json"
             else:
                 bucket = "global-jobs.json"
+            if is_postdoc(rec):
+                bucket = "postdocs.json"
             seen_urls.add(url)
             if upsert(docs, rec, bucket, stamp, report):
                 report["new"].append({"title": rec["title"], "organisation": rec["organisation"], "deadline": rec["deadline"], "file": bucket})
@@ -946,7 +964,7 @@ def main():
         with open(unv_path, "w") as f:
             json.dump(unv, f, indent=1, ensure_ascii=False)
 
-    for name in ("india-jobs.json", "global-jobs.json", "phd.json", "internships.json"):
+    for name in LIVE_FILES:
         keep = []
         for item in docs[name]["items"]:
             dl = item.get("deadline") or ""

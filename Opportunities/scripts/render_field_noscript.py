@@ -20,6 +20,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = [
     ("phd.html", "data/phd.json"),
+    ("postdocs.html", "data/postdocs.json"),
     ("india-jobs.html", "data/india-jobs.json"),
     ("global-jobs.html", "data/global-jobs.json"),
 ]
