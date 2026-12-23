@@ -356,11 +356,23 @@
     toggle.textContent = "Menu";
     toggle.setAttribute("aria-controls", nav.id);
     toggle.setAttribute("aria-expanded", "false");
+
+    function setOpen(open) {
+      toggle.setAttribute("aria-expanded", String(open));
+      inner.classList.toggle("nav-open", open);
+    }
+
     toggle.addEventListener("click", function () {
-      var open = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!open));
-      inner.classList.toggle("nav-open", !open);
+      setOpen(toggle.getAttribute("aria-expanded") !== "true");
     });
+    document.addEventListener("click", function (e) {
+      if (inner.contains(e.target)) return;
+      if (inner.classList.contains("nav-open")) setOpen(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") setOpen(false);
+    });
+
     inner.insertBefore(toggle, nav);
   }
 
