@@ -28,12 +28,15 @@ jobs:
       - name: Re-read sources, recompute deadlines, move closed listings to the archive
         run: python3 Opportunities/scripts/outpost_daily.py
 
+      - name: Refresh the saved no-JS copies of the listing pages
+        run: python3 Opportunities/scripts/render_field_noscript.py
+
       - name: Commit the refreshed listings
         id: commit
         run: |
           git config user.name "Israamanaziz"
           git config user.email "azizisra2001@gmail.com"
-          git add Opportunities/data
+          git add Opportunities
           if git diff --cached --quiet; then
             echo "No changes today."
             echo "changed=false" >> "$GITHUB_OUTPUT"
