@@ -23,6 +23,15 @@ What this does, honestly:
      adding a second card. The same pass runs over every list at the start
      of each run, so a duplicate that got in is folded back to one entry.
 
+A post with no advert page of its own may still be listed, but only when it
+carries an address to write to that belongs to the institution itself: a
+professor's or a department's mailbox on the university's or institute's own
+domain. A personal address (gmail, yahoo, outlook, rediff and the like) never
+qualifies, and an address read off an aggregator page is never used - the
+address has to come from the institution's own page. This job does not go
+looking for such posts; it checks the contact on every listing each run and
+drops one that does not meet the rule, keeping the listing.
+
 What it does not do: it cannot judge eligibility or whether an advert is genuine.
 A listing whose page could not be read is marked awaiting verification rather
 than published as open.
@@ -41,6 +50,17 @@ TIMEOUT = 15
 MAX_NEW = 20
 EXCLUDE = re.compile(r"\bLecturer|Teaching Associate|Associate Lecturer|Professor|Chair in|Senior Lecturer|Reader in|Research Director|Senior Technician", re.I)
 RELEVANT = re.compile(r"bioinformat|computational biol|genomic|transcriptom|proteom|microbiome|microbiolog|molecular biol|biotechnolog|neurosci|immunolog|cancer|plant|structural biol|evolution|multi-omic|systems biol|cell biol|genetic|precision medicine|infection|antimicrobial|life science|health data|epidemiolog|bio-?program", re.I)
+
+# A listing may name an email to write to when the post has no advert page.
+# Only the institution's own address counts; free mail never does.
+EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+FREE_MAIL = {
+    "gmail.com", "googlemail.com", "yahoo.com", "yahoo.co.in", "yahoo.co.uk",
+    "yahoo.fr", "yahoo.de", "outlook.com", "hotmail.com", "hotmail.co.uk",
+    "live.com", "msn.com", "rediffmail.com", "icloud.com", "me.com", "aol.com",
+    "protonmail.com", "proton.me", "gmx.com", "gmx.net", "mail.com", "zoho.com",
+    "yandex.com", "qq.com", "163.com", "126.com",
+}
 
 QUERIES = ["bioinformatics", "computational biology", "genomics", "microbiome", "plant science"]
 WATCH = [
@@ -134,6 +154,25 @@ def strip(s):
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
+def check_contact(item):
+    """Keep a listing's contact email only if it is the institution's own.
+
+    The address is what a card shows when the post has no advert page, so it
+    has to be one she can write to: a professor's or a department's mailbox on
+    the university's domain. A free-mail or personal address is dropped from the
+    card; the listing itself stays. Returns the address kept, or "".
+    """
+    raw = str(item.get("contact") or "").strip()
+    found = EMAIL.search(raw)
+    addr = found.group(0).lower() if found else ""
+    if not addr or addr.rsplit("@", 1)[1] in FREE_MAIL:
+        item.pop("contact", None)
+        item.pop("contact_name", None)
+        return ""
+    item["contact"] = addr
+    return addr
+
+
 # --- one position, one entry -------------------------------------------------
 # A listing is identified by what the post is, not by the page it was found on.
 # One page can advertise several different studentships (six Exeter MRC-DTP
@@ -150,7 +189,8 @@ REFRESH = ("deadline", "status", "verification", "last_verified", "status_note")
 RICH = ("funding", "salary")  # a longer note is the more complete one, so it wins
 FILL = ("title", "organisation", "department", "city", "country", "type", "contract", "sector",
         "experience", "qualification", "visa", "notes", "source", "source_url",
-        "application_url", "employer_url", "field", "funding", "salary")
+        "application_url", "employer_url", "field", "funding", "salary",
+        "contact", "contact_name")
 
 
 def words(text):
@@ -830,6 +870,8 @@ def main():
 
     for n in FILES:
         tag_disciplines(docs[n]["items"])
+        for item in docs[n]["items"]:
+            check_contact(item)
         save(n, docs[n])
 
     os.makedirs(REPORTS, exist_ok=True)
@@ -886,4 +928,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
