@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "id": "heidelberg-rtg3270-2027",
+   "title": "Doctoral Researcher (f/m/d), Generative AI in the Sciences (10 positions)",
+   "organisation": "Heidelberg University / EMBL Heidelberg / DKFZ",
+   "department": "DFG Research Training Group RTG 3270; research group and host assigned after admission",
+   "city": "Heidelberg",
+   "country": "Germany",
+   "type": "PhD position",
+   "contract": "42 months; cohort starts in summer 2027",
+   "sector": "Academic / university",
+   "experience": "PhD applicant",
+   "qualification": "Master's degree in natural or computational sciences (completed or nearing completion), demonstrable programming ability, and excellent English",
+   "research_areas": [
+    "Generative AI",
+    "Statistical genomics",
+    "Computational modelling"
+   ],
+   "disciplines": [
+    "Life sciences",
+    "AI and ML in biology",
+    "Bioinformatics"
+   ],
+   "salary": "See call for host-specific terms; Heidelberg University positions are 75%-100% TV-L E13",
+   "funding": "Ten DFG-funded doctoral researcher positions, each funded for 42 months",
+   "visa": "Two to three months of staggered onboarding are available for visa processing",
+   "deadline": "2027-01-07",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "open",
+   "source": "RTG 3270 - official call",
+   "source_url": "https://rtg3270.uni-heidelberg.de/join/",
+   "application_url": "https://rtg3270.uni-heidelberg.de/join/",
+   "employer_url": "https://rtg3270.uni-heidelberg.de/join/",
+   "last_verified": "2026-12-25",
+   "verification": "verified",
+   "curated": true,
+   "notes": "The RTG's first cohort has ten positions. Deadline is 7 Jan 2027 at 23:59 AoE. Applications are online through the Heidelberg HGSFP applicants' portal linked from the call. Submit a CV without a photograph or date of birth, academic transcripts, a master's thesis or draft, a motivation statement naming up to three research directions or principal investigators, and two referees' contact details. Research projects are assigned after admission by mutual agreement; the host employer is Heidelberg University, EMBL Heidelberg, or DKFZ, depending on the assigned group. The call also allows staggered onboarding for visa processing."
+  },
   {
    "id": "ja-dua022",
    "title": "PhD Studentship: Nigel Groome Studentship: Epigenetics, gene regulation and disease: how HDAC complexes control gene activity",
