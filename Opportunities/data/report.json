@@ -1,14 +1,6 @@
 {
  "date": "2026-12-24",
- "new": [
-  {
-   "title": "Developmental cognitive neuroscience: EEG and fNIRS",
-   "organisation": "Scuola IMT Alti Studi Lucca",
-   "deadline": "2027-01-08",
-   "file": "global-jobs.json",
-   "source": "EURAXESS - confirmed on the organisation's own page"
-  }
- ],
+ "new": [],
  "updated": [
   {
    "id": "hy-1378063457",
@@ -68,7 +60,7 @@
   }
  ],
  "merged": [],
- "verified": 86,
+ "verified": 87,
  "failed": [
   {
    "source": "jobs.ac.uk discovery only",
@@ -629,10 +621,6 @@
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTS628/post-doctoral-research-fellow",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "HTTP Error 403: Forbidden"
   }
  ],
  "archived": [],
@@ -660,54 +648,11 @@
  ],
  "watch_changes": [
   {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.igib.res.in/",
-   "note": "Page content changed since the last check - read it for new postings."
   }
  ],
- "leads": [
-  {
-   "title": "GENERA (Genoma mEdiciNa pERsonalizzatA) Genomic mapping, predictive and personalized medicine of complex genetic diseases (cardiovascular, neurological, oncological)",
-   "organisation": "Università degli Studi di Roma Tor Vergata - Dipartimento di Biomedicina e Prevenzione",
-   "deadline": "2027-01-07",
-   "url": "https://euraxess.ec.europa.eu/jobs/490416"
-  },
-  {
-   "title": "Data analysis and modeling for the AUDIO Evolution ASI experiment, also using Deep Learning Machine techniques",
-   "organisation": "Università degli Studi di Roma Tor Vergata - Dipartimento di Fisica",
-   "deadline": "2027-01-12",
-   "url": "https://euraxess.ec.europa.eu/jobs/490410"
-  },
-  {
-   "title": "RESISTANCE OVERCOMING RESISTANCE IN MELANOMA: MULTI-OMIC STRATEGIES TO ADVANCE NOVEL RAF/MEK AND FAK DUAL TARGETING",
-   "organisation": "ISTITUTO DI FISIOLOGIA CLINICA",
-   "deadline": "2027-01-01",
-   "url": "https://euraxess.ec.europa.eu/jobs/490380"
-  },
-  {
-   "title": "Genetics and genomics diversity of livestock populations: characterization, applications and valorization",
-   "organisation": "Università degli studi di Bari",
-   "deadline": "2027-01-07",
-   "url": "https://euraxess.ec.europa.eu/jobs/490371"
-  },
-  {
-   "title": "Charting the Genomic Landscape of Myeloid Malignancies: A Head-to-Head Comparison of Optical Genome Mapping and Oxford Nanopore Technology Sequencing",
-   "organisation": "AIL Bari ODV",
-   "deadline": "2027-01-07",
-   "url": "https://euraxess.ec.europa.eu/jobs/490370"
-  }
- ],
+ "leads": [],
  "sources": [
   {
    "source": "University of Helsinki open positions",
@@ -717,11 +662,11 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 43,
-   "fresh": 43,
-   "leads": 6,
-   "published": 1,
-   "queued": 5
+   "scanned": 0,
+   "fresh": 0,
+   "leads": 0,
+   "published": 0,
+   "queued": 0
   },
   {
    "source": "Eurofins (India, industry)",
