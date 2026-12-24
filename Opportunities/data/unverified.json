@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
    "id": "ja-dtu736",
@@ -145,6 +145,172 @@
    "verification": "verified",
    "notes": "Programme runs roughly the second week of May to the second week of July. Every 2027 date is still listed as to be announced, and registration is not open yet - this is a planning entry, not an open application.",
    "status_note": "Not shown: source page could not be read on 2026-12-22."
+  },
+  {
+   "id": "eu-490416",
+   "title": "GENERA (Genoma mEdiciNa pERsonalizzatA) Genomic mapping, predictive and personalized medicine of complex genetic diseases (cardiovascular, neurological, oncological)",
+   "organisation": "Università degli Studi di Roma Tor Vergata - Dipartimento di Biomedicina e Prevenzione",
+   "department": "Medical sciences",
+   "city": "ROMA, RM",
+   "country": "Italy",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [
+    "Medical sciences"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-07",
+   "posted": "",
+   "added": "2026-12-24",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490416",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490416",
+   "employer_url": "",
+   "last_verified": "2026-12-24",
+   "verification": "awaiting verification",
+   "notes": "Found on EURAXESS (offer 490416); not yet confirmed on the organisation's own website, so not shown on the board.",
+   "disciplines": [
+    "Neuroscience",
+    "Genetics and genomics"
+   ]
+  },
+  {
+   "id": "eu-490410",
+   "title": "Data analysis and modeling for the AUDIO Evolution ASI experiment, also using Deep Learning Machine techniques",
+   "organisation": "Università degli Studi di Roma Tor Vergata - Dipartimento di Fisica",
+   "department": "Physics",
+   "city": "ROMA, RM",
+   "country": "Italy",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [
+    "Physics"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-12",
+   "posted": "",
+   "added": "2026-12-24",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490410",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490410",
+   "employer_url": "",
+   "last_verified": "2026-12-24",
+   "verification": "awaiting verification",
+   "notes": "Found on EURAXESS (offer 490410); not yet confirmed on the organisation's own website, so not shown on the board.",
+   "disciplines": [
+    "AI and ML in biology"
+   ]
+  },
+  {
+   "id": "eu-490380",
+   "title": "RESISTANCE OVERCOMING RESISTANCE IN MELANOMA: MULTI-OMIC STRATEGIES TO ADVANCE NOVEL RAF/MEK AND FAK DUAL TARGETING",
+   "organisation": "ISTITUTO DI FISIOLOGIA CLINICA",
+   "department": "Medical sciences",
+   "city": "PISA",
+   "country": "Italy",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [
+    "Medical sciences"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-01",
+   "posted": "",
+   "added": "2026-12-24",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490380",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490380",
+   "employer_url": "",
+   "last_verified": "2026-12-24",
+   "verification": "awaiting verification",
+   "notes": "Found on EURAXESS (offer 490380); not yet confirmed on the organisation's own website, so not shown on the board.",
+   "disciplines": [
+    "Bioinformatics"
+   ]
+  },
+  {
+   "id": "eu-490371",
+   "title": "Genetics and genomics diversity of livestock populations: characterization, applications and valorization",
+   "organisation": "Università degli studi di Bari",
+   "department": "Biological sciences",
+   "city": "Bari",
+   "country": "Italy",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [
+    "Biological sciences"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-07",
+   "posted": "",
+   "added": "2026-12-24",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490371",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490371",
+   "employer_url": "",
+   "last_verified": "2026-12-24",
+   "verification": "awaiting verification",
+   "notes": "Found on EURAXESS (offer 490371); not yet confirmed on the organisation's own website, so not shown on the board.",
+   "disciplines": [
+    "Genetics and genomics"
+   ]
+  },
+  {
+   "id": "eu-490370",
+   "title": "Charting the Genomic Landscape of Myeloid Malignancies: A Head-to-Head Comparison of Optical Genome Mapping and Oxford Nanopore Technology Sequencing",
+   "organisation": "AIL Bari ODV",
+   "department": "Medical sciences",
+   "city": "Bari",
+   "country": "Italy",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [
+    "Medical sciences"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-07",
+   "posted": "",
+   "added": "2026-12-24",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490370",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490370",
+   "employer_url": "",
+   "last_verified": "2026-12-24",
+   "verification": "awaiting verification",
+   "notes": "Found on EURAXESS (offer 490370); not yet confirmed on the organisation's own website, so not shown on the board.",
+   "disciplines": [
+    "Genetics and genomics"
+   ]
   }
  ]
 }

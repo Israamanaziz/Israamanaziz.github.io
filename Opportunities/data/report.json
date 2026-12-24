@@ -1,6 +1,14 @@
 {
- "date": "2026-12-23",
- "new": [],
+ "date": "2026-12-24",
+ "new": [
+  {
+   "title": "Developmental cognitive neuroscience: EEG and fNIRS",
+   "organisation": "Scuola IMT Alti Studi Lucca",
+   "deadline": "2027-01-08",
+   "file": "global-jobs.json",
+   "source": "EURAXESS - confirmed on the organisation's own page"
+  }
+ ],
  "updated": [
   {
    "id": "hy-1378063457",
@@ -60,7 +68,7 @@
   }
  ],
  "merged": [],
- "verified": 81,
+ "verified": 86,
  "failed": [
   {
    "source": "jobs.ac.uk discovery only",
@@ -99,12 +107,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTZ636/postdoctoral-research-fellow-in-cancer-genomics",
+   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
+   "url": "https://www.jobs.ac.uk/job/DTZ636/postdoctoral-research-fellow-in-cancer-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -349,12 +357,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
+   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
+   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -369,12 +377,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
+   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
+   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -404,12 +412,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL154/phd-studentship-functional-genomic-characterisation-of-genetic-risk-for-diabetic-neuropathy-using-human-stem-cell-models",
+   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
+   "url": "https://www.jobs.ac.uk/job/DTL154/phd-studentship-functional-genomic-characterisation-of-genetic-risk-for-diabetic-neuropathy-using-human-stem-cell-models",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -479,12 +487,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTU064/senior-postdoctoral-research-scientist",
+   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
+   "url": "https://www.jobs.ac.uk/job/DTU064/senior-postdoctoral-research-scientist",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -624,7 +632,7 @@
   },
   {
    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "<urlopen error timed out>"
+   "error": "HTTP Error 403: Forbidden"
   }
  ],
  "archived": [],
@@ -644,27 +652,81 @@
   {
    "title": "Doctoral Researcher in Molecular Biology of Transcription",
    "deadline": "2026-12-27"
+  },
+  {
+   "title": "Doctoral Researcher, tree ecophysiology",
+   "deadline": "2026-12-31"
   }
  ],
  "watch_changes": [
   {
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
    "url": "https://www.nbri.res.in/",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://www.igib.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
  ],
- "leads": [],
+ "leads": [
+  {
+   "title": "GENERA (Genoma mEdiciNa pERsonalizzatA) Genomic mapping, predictive and personalized medicine of complex genetic diseases (cardiovascular, neurological, oncological)",
+   "organisation": "Università degli Studi di Roma Tor Vergata - Dipartimento di Biomedicina e Prevenzione",
+   "deadline": "2027-01-07",
+   "url": "https://euraxess.ec.europa.eu/jobs/490416"
+  },
+  {
+   "title": "Data analysis and modeling for the AUDIO Evolution ASI experiment, also using Deep Learning Machine techniques",
+   "organisation": "Università degli Studi di Roma Tor Vergata - Dipartimento di Fisica",
+   "deadline": "2027-01-12",
+   "url": "https://euraxess.ec.europa.eu/jobs/490410"
+  },
+  {
+   "title": "RESISTANCE OVERCOMING RESISTANCE IN MELANOMA: MULTI-OMIC STRATEGIES TO ADVANCE NOVEL RAF/MEK AND FAK DUAL TARGETING",
+   "organisation": "ISTITUTO DI FISIOLOGIA CLINICA",
+   "deadline": "2027-01-01",
+   "url": "https://euraxess.ec.europa.eu/jobs/490380"
+  },
+  {
+   "title": "Genetics and genomics diversity of livestock populations: characterization, applications and valorization",
+   "organisation": "Università degli studi di Bari",
+   "deadline": "2027-01-07",
+   "url": "https://euraxess.ec.europa.eu/jobs/490371"
+  },
+  {
+   "title": "Charting the Genomic Landscape of Myeloid Malignancies: A Head-to-Head Comparison of Optical Genome Mapping and Oxford Nanopore Technology Sequencing",
+   "organisation": "AIL Bari ODV",
+   "deadline": "2027-01-07",
+   "url": "https://euraxess.ec.europa.eu/jobs/490370"
+  }
+ ],
  "sources": [
   {
    "source": "University of Helsinki open positions",
-   "scanned": 24,
+   "scanned": 23,
    "leads": 8,
    "published": 0
   },
   {
    "source": "EURAXESS",
-   "scanned": 0,
-   "fresh": 0,
-   "leads": 0,
+   "scanned": 43,
+   "fresh": 43,
+   "leads": 6,
+   "published": 1,
+   "queued": 5
+  },
+  {
+   "source": "Eurofins (India, industry)",
+   "scanned": 155,
+   "leads": 1,
    "published": 0,
    "queued": 0
   }
