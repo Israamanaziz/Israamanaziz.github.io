@@ -82,7 +82,10 @@
     dl.appendChild(el("dd", null, value));
   }
 
-  function postedKey(item) { return item.posted || item.added || ""; }
+  // The date at the top of a card is the day the role went on OUTPOST, which
+  // is when it was added to the board. The employer's own advert date is kept
+  // separately and shown in Details, so the two never get mixed up.
+  function postedKey(item) { return item.added || item.posted || ""; }
 
   // One to three discipline tags per listing, primary first. Anything outside
   // the fixed vocabulary, a repeat, or a fourth tag is dropped.
@@ -218,7 +221,8 @@
     row(list, "Research area", (item.research_areas || []).join(", "));
     row(list, "Salary / funding", item.salary || item.funding);
     row(list, "Visa", item.visa);
-    row(list, "Advert posted", postedKey(item) ? fmtDate(postedKey(item)) : "");
+    var advertDate = item.posted && item.posted !== postedKey(item) ? fmtDate(item.posted) : "";
+    row(list, "Advert posted", advertDate);
     if (item.contact) {
       list.appendChild(el("dt", null, "Email to apply"));
       var dd = el("dd");
