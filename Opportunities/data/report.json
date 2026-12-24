@@ -648,6 +648,10 @@
  ],
  "watch_changes": [
   {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
@@ -662,8 +666,8 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 0,
-   "fresh": 0,
+   "scanned": 5,
+   "fresh": 5,
    "leads": 0,
    "published": 0,
    "queued": 0
