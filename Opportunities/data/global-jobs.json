@@ -74,7 +74,8 @@
    "employer_url": "https://strathvacancies.engageats.co.uk/Vacancies/I/5816/0/476984/15019/research-associate-bbsrc-dreamtime-865184",
    "last_verified": "2026-12-25",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "status_note": "Advert says the application window closed on 2026-01-04 while the stored deadline is 2027-01-04; left in place for a human to check."
   },
   {
    "id": "ja-dua030",
@@ -144,7 +145,8 @@
    "employer_url": "https://jobs.soton.ac.uk/3340126AF",
    "last_verified": "2026-12-25",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "status_note": "Advert says the application window closed on 2026-03-20 while the stored deadline is 2027-01-22; left in place for a human to check."
   },
   {
    "id": "ja-dtx452",
@@ -1047,7 +1049,7 @@
    "salary": "Not specified",
    "funding": "",
    "visa": "Not specified",
-   "deadline": "",
+   "deadline": "2027-01-05",
    "posted": "2026-12-16",
    "added": "2026-12-25",
    "status": "open",
@@ -1057,7 +1059,8 @@
    "employer_url": "https://www.auckland.ac.nz/",
    "last_verified": "2026-12-25",
    "verification": "verified",
-   "notes": "Supports research animal care and compliance in the School of Biological Sciences."
+   "notes": "Supports research animal care and compliance in the School of Biological Sciences.",
+   "status_note": "Deadline read from the advert's own application window (2027-01-05)."
   },
   {
    "id": "ja-d5956b",

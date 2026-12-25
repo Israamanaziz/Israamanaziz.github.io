@@ -104,7 +104,8 @@
    "employer_url": "https://cbs.riken.jp/en/summer/",
    "last_verified": "2026-12-25",
    "verification": "verified",
-   "notes": "Two months in a RIKEN CBS lab at Wako, outside Tokyo, from 8 June to 5 August 2027; the five-day lecture course (5-9 July) can be added. Applications opened on 9 November 2026 and close at 9:00 JST on 8 January 2027."
+   "notes": "Two months in a RIKEN CBS lab at Wako, outside Tokyo, from 8 June to 5 August 2027; the five-day lecture course (5-9 July) can be added. Applications opened on 9 November 2026 and close at 9:00 JST on 8 January 2027.",
+   "status_note": "Advert says the application window closed on 2026-11-09 while the stored deadline is 2027-01-08; left in place for a human to check."
   },
   {
    "id": "vbc-summer-school-2027",
@@ -285,7 +286,8 @@
    "employer_url": "https://www.kaust.edu.sa/",
    "last_verified": "2026-12-25",
    "verification": "verified",
-   "notes": "Applications are taken all year with flexible start dates, so there is no closing date; pick a project from the VSRP project list and apply from its page."
+   "notes": "Applications are taken all year with flexible start dates, so there is no closing date; pick a project from the VSRP project list and apply from its page.",
+   "status_note": "The advert states an application period this checker could not read; check the closing date by hand."
   },
   {
    "id": "astar-research-attachment",

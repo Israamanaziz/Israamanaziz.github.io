@@ -3,6 +3,15 @@
  "new": [],
  "updated": [
   {
+   "id": "ja-609ab9",
+   "file": "global-jobs.json",
+   "title": "Research Assistant - School of Biological Sciences",
+   "organisation": "The University of Auckland",
+   "fields": [
+    "deadline"
+   ]
+  },
+  {
    "id": "hy-1378063457",
    "file": "phd.json",
    "title": "Doctoral Researcher in Molecular Biology of Transcription",
@@ -60,12 +69,12 @@
   }
  ],
  "merged": [],
- "verified": 113,
+ "verified": 116,
  "failed": [
   {
-   "id": "hku-summer-research-2027",
-   "url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2027",
-   "error": "<urlopen error timed out>"
+   "id": "alfaisal-postdoc-biosensors",
+   "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -628,8 +637,12 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "url": "https://surge.iitk.ac.in/",
    "error": "<urlopen error timed out>"
+  },
+  {
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "error": "HTTP Error 403: Forbidden"
   }
  ],
  "archived": [],
@@ -673,8 +686,8 @@
  ],
  "watch_changes": [
   {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
+   "url": "https://admissions.kaust.edu.sa/study/internships",
+   "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
    "url": "https://www.nbri.res.in/",
