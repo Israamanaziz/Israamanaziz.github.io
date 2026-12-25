@@ -23,6 +23,7 @@ PAGES = [
     ("postdocs.html", "data/postdocs.json"),
     ("india-jobs.html", "data/india-jobs.json"),
     ("global-jobs.html", "data/global-jobs.json"),
+    ("archive.html", "data/archive.json"),
 ]
 # The same discipline vocabulary the site's badges use. A listing carries one
 # to three tags, primary first, and they are written out in that order.
