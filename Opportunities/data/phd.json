@@ -2,6 +2,44 @@
  "updated": "2026-12-25",
  "items": [
   {
+   "id": "uit-312705",
+   "title": "PhD Fellow in Health Sciences: Sex differences in colorectal cancer risk in Norway",
+   "organisation": "UiT The Arctic University of Norway",
+   "department": "Department of Community Medicine, Faculty of Health Sciences - Systems Epidemiology research group",
+   "city": "Tromsø",
+   "country": "Norway",
+   "type": "PhD position",
+   "contract": "Four-year full-time fixed-term appointment; the PhD programme is three years, with teaching and other career-enhancing work accounting for 25% of the appointment, distributed across the period",
+   "sector": "Academic / university",
+   "experience": "PhD applicant",
+   "qualification": "Master's degree in epidemiology, biostatistics, medicine, bioinformatics, molecular biology or a closely related health-sciences field; competence in quantitative research methods",
+   "research_areas": [
+    "Sex differences in colorectal cancer risk",
+    "Genetic susceptibility and polygenic risk scores",
+    "Gut microbiome signatures"
+   ],
+   "disciplines": [
+    "Healthcare and clinical",
+    "Bioinformatics",
+    "Gut microbiome"
+   ],
+   "salary": "Normally NOK 580,000/year, with a 3% annual increase; state salary scale code 1017; 2% pension contribution deducted",
+   "funding": "Full-time salaried PhD Research Fellow appointment",
+   "visa": "Not specified",
+   "deadline": "2027-01-25",
+   "posted": "",
+   "added": "2026-12-25",
+   "status": "open",
+   "source": "Jobbnorge official recruitment advert for UiT The Arctic University of Norway",
+   "source_url": "https://www.jobbnorge.no/en/available-jobs/job/312705/phd-fellow-in-health-sciences-sex-differences-in-colorectal-cancer-risk-in-norway",
+   "application_url": "https://www.jobbnorge.no/en/available-jobs/job/312705/phd-fellow-in-health-sciences-sex-differences-in-colorectal-cancer-risk-in-norway",
+   "employer_url": "https://uit.no/tavla/stillinger",
+   "last_verified": "2026-12-25",
+   "verification": "verified",
+   "curated": true,
+   "notes": "The advert gives no specific start date; the successful candidate should start within a reasonable time after receiving the offer. Apply via Jobbnorge by 25 January 2027. Submit a cover letter explaining motivation and research interests, CV, official bachelor's and master's diplomas and transcripts, English-proficiency documentation, explanation of the foreign grading system (Diploma Supplement if available), two references with contact details, and the master's thesis and any other academic work."
+  },
+  {
    "id": "heidelberg-rtg3270-2027",
    "title": "Doctoral Researcher (f/m/d), Generative AI in the Sciences (10 positions)",
    "organisation": "Heidelberg University / EMBL Heidelberg / DKFZ",
