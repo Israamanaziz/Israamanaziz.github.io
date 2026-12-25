@@ -593,6 +593,7 @@
    ],
    "disciplines": [
     "Microbiology",
+    "Ecology",
     "Genetics and genomics"
    ],
    "salary": "£40,704 per annum",
@@ -832,7 +833,7 @@
     "Ecology"
    ],
    "disciplines": [
-    "Life sciences"
+    "Ecology"
    ],
    "salary": "Not specified",
    "funding": "",
@@ -865,8 +866,9 @@
     "Ecology"
    ],
    "disciplines": [
+    "Developmental biology",
     "Plant biology",
-    "Developmental biology"
+    "Ecology"
    ],
    "salary": "Not specified",
    "funding": "",
@@ -899,7 +901,7 @@
     "Ecology"
    ],
    "disciplines": [
-    "Life sciences"
+    "Ecology"
    ],
    "salary": "Not specified",
    "funding": "",
@@ -1117,8 +1119,9 @@
     "Coral reef fisheries"
    ],
    "disciplines": [
-    "Bioinformatics",
-    "Life sciences"
+    "Marine biology",
+    "Ecology",
+    "Bioinformatics"
    ],
    "salary": "Not specified",
    "funding": "",

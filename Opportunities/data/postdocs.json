@@ -457,9 +457,9 @@
     "Proteomics"
    ],
    "disciplines": [
-    "Plant biology",
-    "Botany",
-    "Wet lab"
+    "Physiology",
+    "Genetics and genomics",
+    "Plant biology"
    ],
    "salary": "Not specified",
    "funding": "",
@@ -531,8 +531,8 @@
     "Food security"
    ],
    "disciplines": [
-    "Life sciences",
-    "Bioinformatics"
+    "Marine biology",
+    "Zoology"
    ],
    "salary": "Not specified",
    "funding": "",
@@ -722,7 +722,8 @@
     "Science-policy"
    ],
    "disciplines": [
-    "Life sciences"
+    "Ecology",
+    "Zoology"
    ],
    "salary": "Not specified",
    "funding": "",
