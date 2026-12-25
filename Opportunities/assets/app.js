@@ -37,6 +37,18 @@
     "Wet lab",
     "Life sciences"
   ];
+  // The visitor's own field and level, kept in their browser only. No account,
+  // nothing sent anywhere: picking it once filters the listing pages to it
+  // until they change it or choose to see everything.
+  var PREF_KEY = "outpost:pref";
+  var LEVELS = [
+    ["", "Any level"],
+    ["phd", "PhD"],
+    ["postdoc", "Postdoc"],
+    ["job", "Job"],
+    ["internship", "Internship"]
+  ];
+
   // Country short forms, so a search for "UK" finds "United Kingdom". Keys are
   // matched against the whole query or against one word of it, already lowered
   // and stripped of punctuation.
@@ -384,6 +396,40 @@
     select.disabled = !counts.size;
   }
 
+  function loadPref() {
+    try {
+      var raw = window.localStorage.getItem(PREF_KEY);
+      if (!raw) return null;
+      var p = JSON.parse(raw);
+      if (!p || !p.field) return null;
+      return { field: String(p.field), level: String(p.level || "") };
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function storePref(pref) {
+    try {
+      if (pref) window.localStorage.setItem(PREF_KEY, JSON.stringify(pref));
+      else window.localStorage.removeItem(PREF_KEY);
+    } catch (e) {}
+  }
+
+  function levelOf(item) {
+    var t = String(item.type || "").toLowerCase();
+    if (t.indexOf("phd") !== -1) return "phd";
+    if (t.indexOf("postdoc") !== -1) return "postdoc";
+    if (t.indexOf("intern") !== -1) return "internship";
+    return "job";
+  }
+
+  function levelLabel(key) {
+    for (var i = 0; i < LEVELS.length; i++) {
+      if (LEVELS[i][0] === key) return LEVELS[i][1];
+    }
+    return "";
+  }
+
   function pageListing(opts) {
     var listEl = document.getElementById("list");
     var countEl = document.getElementById("count");
@@ -420,6 +466,118 @@
         line.appendChild(makeSort(mode, function (m) { mode = m; draw(); }));
       }
 
+      var pref = loadPref();
+      var showEverything = false;
+      try {
+        showEverything = window.sessionStorage.getItem(PREF_KEY + ":all") === "1";
+      } catch (e) {}
+      var levelApplies = !!(pref && pref.level) && items.some(function (i) {
+        return levelOf(i) === pref.level;
+      });
+      var lastShown = items.length;
+
+      function prefKeeps(item) {
+        if (!pref || showEverything) return true;
+        if (disciplinesOf(item).indexOf(pref.field) === -1) return false;
+        if (pref.level && levelApplies && levelOf(item) !== pref.level) return false;
+        return true;
+      }
+
+      function setPref(next) {
+        pref = next;
+        storePref(next);
+        showEverything = false;
+        try { window.sessionStorage.removeItem(PREF_KEY + ":all"); } catch (e) {}
+        draw();
+      }
+
+      function setShowEverything(on) {
+        showEverything = on;
+        try {
+          if (on) window.sessionStorage.setItem(PREF_KEY + ":all", "1");
+          else window.sessionStorage.removeItem(PREF_KEY + ":all");
+        } catch (e) {}
+        draw();
+      }
+
+      var bar = null;
+      function prefBar() {
+        if (bar && document.body.contains(bar)) return bar;
+        var h1 = document.querySelector(".pageh1");
+        if (!h1 || !h1.parentNode) return null;
+        bar = el("div", "prefbar");
+        bar.id = "prefbar";
+        h1.parentNode.insertBefore(bar, h1.nextSibling);
+        return bar;
+      }
+
+      function picker(host, field, level, onSave, onCancel) {
+        var f = el("select", null, null);
+        f.setAttribute("aria-label", "Your field");
+        DISCIPLINES.forEach(function (d) {
+          var o = el("option", null, d);
+          o.value = d;
+          if (d === field) o.selected = true;
+          f.appendChild(o);
+        });
+        var l = el("select", null, null);
+        l.setAttribute("aria-label", "Your level");
+        LEVELS.forEach(function (pair) {
+          var o = el("option", null, pair[1]);
+          o.value = pair[0];
+          if (pair[0] === level) o.selected = true;
+          l.appendChild(o);
+        });
+        var save = el("button", "prefgo", "Save");
+        save.type = "button";
+        save.addEventListener("click", function () { onSave(f.value, l.value); });
+        host.appendChild(f);
+        host.appendChild(l);
+        host.appendChild(save);
+        if (onCancel) {
+          var cancel = el("button", "preflink", "Cancel");
+          cancel.type = "button";
+          cancel.addEventListener("click", onCancel);
+          host.appendChild(cancel);
+        }
+      }
+
+      function drawBar() {
+        var host = prefBar();
+        if (!host) return;
+        host.innerHTML = "";
+        if (!pref) {
+          host.appendChild(el("span", "preftext", "Show posts for your field:"));
+          picker(host, "", "", function (field, level) {
+            setPref({ field: field, level: level });
+          });
+          return;
+        }
+        var label = pref.field + (pref.level ? " \u00b7 " + levelLabel(pref.level) : "");
+        if (showEverything) {
+          host.appendChild(el("span", "preftext", "Showing every field and level."));
+        } else if (pref.level && !levelApplies) {
+          host.appendChild(el("span", "preftext", "Showing " + label +
+            ". No " + levelLabel(pref.level) + " posts on this page yet."));
+        } else {
+          host.appendChild(el("span", "preftext", "Showing " + label + " \u00b7 " +
+            lastShown + (lastShown === 1 ? " post" : " posts")));
+        }
+        var change = el("button", "preflink", "Change");
+        change.type = "button";
+        change.addEventListener("click", function () {
+          host.innerHTML = "";
+          picker(host, pref.field, pref.level, function (field, level) {
+            setPref({ field: field, level: level });
+          }, drawBar);
+        });
+        host.appendChild(change);
+        var all = el("button", "preflink", showEverything ? "Use my fields" : "Show everything");
+        all.type = "button";
+        all.addEventListener("click", function () { setShowEverything(!showEverything); });
+        host.appendChild(all);
+      }
+
       function syncFilters() {
         try {
           var u = new URL(location.href);
@@ -444,6 +602,7 @@
           // and whether or not today's run has archived it yet.
           if (!showClosed && statusOf(i).key === "closed") return false;
           if (!matches(i, q)) return false;
+          if (!prefKeeps(i)) return false;
           for (var k in sel) {
             if (!sel[k] || !sel[k].value) continue;
             if (k === "country") {
@@ -456,6 +615,8 @@
           return true;
         });
         shown = sorted(shown, mode);
+        lastShown = shown.length;
+        drawBar();
         listEl.innerHTML = "";
         if (!shown.length) {
           // Say what was searched, so a zero is never a mystery.
