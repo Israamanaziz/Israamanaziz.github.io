@@ -935,6 +935,15 @@ DISCIPLINE_HINTS = [
     ("Neuroscience", r"neuro|brain|psychiatr|neuromodulation|neural|glia|cognit|motor neuron"),
     ("Developmental biology", r"developmental|embryo|stem cell|differentiation|organoid|"
                               r"morphogenesis|patterning"),
+    ("Ecology", r"ecolog|ecosystem|biodiversity|conservation biolog|population biolog|"
+                r"community ecolog|landscape|habitat|pollinat|food web|biogeograph|species distribution|"
+                r"species richness|trophic"),
+    ("Entomology", r"entomolog|insect|arthropod|butterfl|moth|beetle|\bbees?\b|mosquito|drosophila|"
+                   r"hymenopter|lepidopter|coleopter|dipter|orthopter|larva"),
+    ("Physiology", r"physiolog|metaboli|endocrin|cardiovascular|respirat|renal|thermoregulat|"
+                   r"osmoregulat|homeostas|exercise physiol|electrophysiolog"),
+    ("Marine biology", r"marine|ocean|coastal|reef|coral|plankton|estuar|seagrass|benthic|pelagic|"
+                       r"fisheries|\bfish\b|aquatic"),
     ("Genetics and genomics", r"genomic|genetic|epigenet|chromatin|\bgene\b|\bgenes\b|"
                               r"\bDNA\b|\bRNA\b|transcriptom|variant|CRISPR|genome"),
     ("Biochemistry", r"biochem|protein|enzyme|metabolom|structural biol|crystallograph|"
