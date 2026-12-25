@@ -280,6 +280,18 @@
       det.appendChild(p);
     }
     art.appendChild(det);
+    // One obvious way in at the foot of the card, to the same place as the title.
+    if (link) {
+      var viewrole = el("a", "viewrole");
+      viewrole.href = link;
+      viewrole.rel = "noopener";
+      viewrole.setAttribute("aria-label", "View role: " + (item.title || ""));
+      viewrole.appendChild(document.createTextNode("View role "));
+      var arrow = el("span", "arrow", "\u2192");
+      arrow.setAttribute("aria-hidden", "true");
+      viewrole.appendChild(arrow);
+      art.appendChild(viewrole);
+    }
     return art;
   }
 

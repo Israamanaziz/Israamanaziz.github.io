@@ -19,6 +19,7 @@
   --accent-light: #F3EFF8;
 
   --on-accent: #ffffff;
+  --link-underline: color-mix(in srgb, var(--ink) 35%, transparent);
 
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI",
           Roboto, Helvetica, Arial, sans-serif;
@@ -306,8 +307,17 @@ main.home { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 3.5rem; }
 .item:last-child { border-bottom: none; }
 .item .posted { font-size: 0.8rem; color: var(--muted); margin: 0 0 0.35rem; }
 .item h3 { font-size: 1.08rem; font-weight: 600; line-height: 1.35; letter-spacing: -0.02em; margin: 0 0 0.2rem; max-width: 64ch; }
-.item h3 a { color: var(--ink); }
-.item h3 a:hover { color: var(--accent); text-decoration: none; }
+.item h3 a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 4px;
+}
+.item h3 a:hover, .item h3 a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
 .item .org { font-size: 0.92rem; color: var(--soft); line-height: 1.5; }
 .item .meta { font-size: 0.85rem; color: var(--muted); line-height: 1.6; margin: 0.15rem 0 0; max-width: 72ch; }
 
@@ -326,6 +336,18 @@ main.home { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 3.5rem; }
 }
 /* "PhD" stays "PhD" inside an uppercase badge. */
 .badge .keepcase { text-transform: none; }
+
+/* A card ends with one quiet way in: plain accent text, no border, no fill. */
+.viewrole {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+}
+.viewrole:hover, .viewrole:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.viewrole .arrow { font-size: 1em; margin-left: 0.1rem; }
 .badge.open { color: var(--ink); font-weight: 600; }
 .badge.closing { color: var(--accent); border-color: var(--accent); }
 .badge.closed, .badge.await { color: var(--muted); }
