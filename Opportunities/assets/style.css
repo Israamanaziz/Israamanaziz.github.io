@@ -538,5 +538,34 @@ table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: upper
   text-underline-offset: 2px;
   cursor: pointer;
 }
-.prefbar .preffield { display: inline-flex; align-items: center; gap: .35rem; }
-.prefbar .preffield + .preffield { margin-left: .25rem; }
+.prefbar .prefgrid {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .95rem;
+  margin: .1rem 0 .15rem;
+}
+.prefbar .prefbox {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  font-size: .9rem;
+  color: var(--soft);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.prefbar .prefbox input {
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.prefbar .prefbox.off { opacity: .4; cursor: default; }
+.prefbar .prefbox.off input { cursor: default; }
+.prefbar .prefrow {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem .6rem;
+}
+.prefbar .prefgo:disabled { opacity: .5; cursor: default; }

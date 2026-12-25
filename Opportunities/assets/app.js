@@ -523,82 +523,85 @@
         return bar;
       }
 
-      function fieldSelect(value, onPick, onRemove) {
-        var wrap = el("span", "preffield");
-        var sel = el("select", null, null);
-        sel.setAttribute("aria-label", "A field you want");
-        var none = el("option", null, "Choose a field");
-        none.value = "";
-        sel.appendChild(none);
+      function checkboxGrid(chosen, onChange) {
+        var grid = el("div", "prefgrid");
+        var boxes = [];
         DISCIPLINES.forEach(function (d) {
-          var o = el("option", null, d);
-          o.value = d;
-          if (d === value) o.selected = true;
-          sel.appendChild(o);
+          var lab = el("label", "prefbox");
+          var cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.value = d;
+          cb.checked = chosen.indexOf(d) !== -1;
+          cb.addEventListener("change", function () {
+            var at = chosen.indexOf(d);
+            if (cb.checked) {
+              if (at === -1) {
+                if (chosen.length >= 4) { cb.checked = false; return; }
+                chosen.push(d);
+              }
+            } else if (at !== -1) {
+              chosen.splice(at, 1);
+            }
+            onChange();
+          });
+          lab.appendChild(cb);
+          lab.appendChild(el("span", null, d));
+          grid.appendChild(lab);
+          boxes.push({ box: cb, label: lab });
         });
-        sel.addEventListener("change", function () { onPick(sel.value); });
-        wrap.appendChild(sel);
-        if (onRemove) {
-          var x = el("button", "preflink", "Remove");
-          x.type = "button";
-          x.addEventListener("click", onRemove);
-          wrap.appendChild(x);
+        function sync() {
+          var full = chosen.length >= 4;
+          boxes.forEach(function (b) {
+            b.box.disabled = full && !b.box.checked;
+            b.label.className = b.box.disabled ? "prefbox off" : "prefbox";
+          });
         }
-        return wrap;
+        return { grid: grid, sync: sync };
       }
 
       function picker(host, fields, level, onSave, onCancel) {
-        var chosen = fields.slice();
-        if (!chosen.length) chosen = [""];
+        var chosen = fields.slice(0, 4);
+        var built = checkboxGrid(chosen, function () { sync(); });
+        host.appendChild(built.grid);
 
-        function redraw() {
-          host.innerHTML = "";
-          chosen.forEach(function (v, i) {
-            host.appendChild(fieldSelect(v, function (picked) {
-              chosen[i] = picked;
-              redraw();
-            }, chosen.length > 1 ? function () {
-              chosen.splice(i, 1);
-              redraw();
-            } : null));
-          });
-          if (chosen.length < 4) {
-            var more = el("button", "preflink", "Add another field");
-            more.type = "button";
-            more.addEventListener("click", function () {
-              chosen.push("");
-              redraw();
-            });
-            host.appendChild(more);
-          }
-          var l = el("select", null, null);
-          l.setAttribute("aria-label", "Your level");
-          LEVELS.forEach(function (pair) {
-            var o = el("option", null, pair[1]);
-            o.value = pair[0];
-            if (pair[0] === level) o.selected = true;
-            l.appendChild(o);
-          });
-          host.appendChild(l);
+        var row = el("div", "prefrow");
+        var hint = el("span", "preftext", "");
+        row.appendChild(hint);
 
-          var save = el("button", "prefgo", "Save");
-          save.type = "button";
-          save.addEventListener("click", function () {
-            var list = chosen.filter(function (f, i) {
-              return f && chosen.indexOf(f) === i;
-            }).slice(0, 4);
-            if (!list.length) return;
-            onSave(list, l.value);
-          });
-          host.appendChild(save);
-          if (onCancel) {
-            var cancel = el("button", "preflink", "Cancel");
-            cancel.type = "button";
-            cancel.addEventListener("click", onCancel);
-            host.appendChild(cancel);
-          }
+        var l = el("select", null, null);
+        l.setAttribute("aria-label", "Your level");
+        LEVELS.forEach(function (pair) {
+          var o = el("option", null, pair[1]);
+          o.value = pair[0];
+          if (pair[0] === level) o.selected = true;
+          l.appendChild(o);
+        });
+        row.appendChild(l);
+
+        var save = el("button", "prefgo", "Save");
+        save.type = "button";
+        save.addEventListener("click", function () {
+          var list = chosen.filter(function (f, i) {
+            return f && chosen.indexOf(f) === i;
+          }).slice(0, 4);
+          if (!list.length) return;
+          onSave(list, l.value);
+        });
+        row.appendChild(save);
+        if (onCancel) {
+          var cancel = el("button", "preflink", "Cancel");
+          cancel.type = "button";
+          cancel.addEventListener("click", onCancel);
+          row.appendChild(cancel);
         }
-        redraw();
+        host.appendChild(row);
+
+        function sync() {
+          built.sync();
+          save.disabled = !chosen.length;
+          hint.textContent = chosen.length >= 4 ? "Four is the limit" : "Pick up to four";
+        }
+        sync();
       }
 
       function drawBar() {
@@ -606,7 +609,7 @@
         if (!host) return;
         host.innerHTML = "";
         if (!pref) {
-          host.appendChild(el("span", "preftext", "Show posts for your field:"));
+          host.appendChild(el("span", "preftext", "Show posts for your field"));
           picker(host, [], "", function (fields, level) {
             setPref({ fields: fields, level: level });
           });
