@@ -538,3 +538,5 @@ table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: upper
   text-underline-offset: 2px;
   cursor: pointer;
 }
+.prefbar .preffield { display: inline-flex; align-items: center; gap: .35rem; }
+.prefbar .preffield + .preffield { margin-left: .25rem; }

@@ -401,8 +401,14 @@
       var raw = window.localStorage.getItem(PREF_KEY);
       if (!raw) return null;
       var p = JSON.parse(raw);
-      if (!p || !p.field) return null;
-      return { field: String(p.field), level: String(p.level || "") };
+      if (!p) return null;
+      // Older visits saved one field as "field"; read that as a one-item list.
+      var fields = Array.isArray(p.fields) ? p.fields : (p.field ? [p.field] : []);
+      fields = fields.filter(function (f, i) {
+        return DISCIPLINES.indexOf(f) !== -1 && fields.indexOf(f) === i;
+      }).slice(0, 4);
+      if (!fields.length) return null;
+      return { fields: fields, level: String(p.level || "") };
     } catch (e) {
       return null;
     }
@@ -478,9 +484,15 @@
 
       function prefKeeps(item) {
         if (!pref || showEverything) return true;
-        if (disciplinesOf(item).indexOf(pref.field) === -1) return false;
+        var tags = disciplinesOf(item);
+        var hit = pref.fields.some(function (f) { return tags.indexOf(f) !== -1; });
+        if (!hit) return false;
         if (pref.level && levelApplies && levelOf(item) !== pref.level) return false;
         return true;
+      }
+
+      function prefLabel() {
+        return pref.fields.join(", ");
       }
 
       function setPref(next) {
@@ -511,35 +523,82 @@
         return bar;
       }
 
-      function picker(host, field, level, onSave, onCancel) {
-        var f = el("select", null, null);
-        f.setAttribute("aria-label", "Your field");
+      function fieldSelect(value, onPick, onRemove) {
+        var wrap = el("span", "preffield");
+        var sel = el("select", null, null);
+        sel.setAttribute("aria-label", "A field you want");
+        var none = el("option", null, "Choose a field");
+        none.value = "";
+        sel.appendChild(none);
         DISCIPLINES.forEach(function (d) {
           var o = el("option", null, d);
           o.value = d;
-          if (d === field) o.selected = true;
-          f.appendChild(o);
+          if (d === value) o.selected = true;
+          sel.appendChild(o);
         });
-        var l = el("select", null, null);
-        l.setAttribute("aria-label", "Your level");
-        LEVELS.forEach(function (pair) {
-          var o = el("option", null, pair[1]);
-          o.value = pair[0];
-          if (pair[0] === level) o.selected = true;
-          l.appendChild(o);
-        });
-        var save = el("button", "prefgo", "Save");
-        save.type = "button";
-        save.addEventListener("click", function () { onSave(f.value, l.value); });
-        host.appendChild(f);
-        host.appendChild(l);
-        host.appendChild(save);
-        if (onCancel) {
-          var cancel = el("button", "preflink", "Cancel");
-          cancel.type = "button";
-          cancel.addEventListener("click", onCancel);
-          host.appendChild(cancel);
+        sel.addEventListener("change", function () { onPick(sel.value); });
+        wrap.appendChild(sel);
+        if (onRemove) {
+          var x = el("button", "preflink", "Remove");
+          x.type = "button";
+          x.addEventListener("click", onRemove);
+          wrap.appendChild(x);
         }
+        return wrap;
+      }
+
+      function picker(host, fields, level, onSave, onCancel) {
+        var chosen = fields.slice();
+        if (!chosen.length) chosen = [""];
+
+        function redraw() {
+          host.innerHTML = "";
+          chosen.forEach(function (v, i) {
+            host.appendChild(fieldSelect(v, function (picked) {
+              chosen[i] = picked;
+              redraw();
+            }, chosen.length > 1 ? function () {
+              chosen.splice(i, 1);
+              redraw();
+            } : null));
+          });
+          if (chosen.length < 4) {
+            var more = el("button", "preflink", "Add another field");
+            more.type = "button";
+            more.addEventListener("click", function () {
+              chosen.push("");
+              redraw();
+            });
+            host.appendChild(more);
+          }
+          var l = el("select", null, null);
+          l.setAttribute("aria-label", "Your level");
+          LEVELS.forEach(function (pair) {
+            var o = el("option", null, pair[1]);
+            o.value = pair[0];
+            if (pair[0] === level) o.selected = true;
+            l.appendChild(o);
+          });
+          host.appendChild(l);
+
+          var save = el("button", "prefgo", "Save");
+          save.type = "button";
+          save.addEventListener("click", function () {
+            var list = chosen.filter(function (f, i) {
+              return f && chosen.indexOf(f) === i;
+            }).slice(0, 4);
+            if (!list.length) return;
+            onSave(list, l.value);
+          });
+          host.appendChild(save);
+          if (onCancel) {
+            var cancel = el("button", "preflink", "Cancel");
+            cancel.type = "button";
+            cancel.addEventListener("click", onCancel);
+            host.appendChild(cancel);
+          }
+        }
+        redraw();
       }
 
       function drawBar() {
@@ -548,12 +607,12 @@
         host.innerHTML = "";
         if (!pref) {
           host.appendChild(el("span", "preftext", "Show posts for your field:"));
-          picker(host, "", "", function (field, level) {
-            setPref({ field: field, level: level });
+          picker(host, [], "", function (fields, level) {
+            setPref({ fields: fields, level: level });
           });
           return;
         }
-        var label = pref.field + (pref.level ? " \u00b7 " + levelLabel(pref.level) : "");
+        var label = prefLabel() + (pref.level ? " \u00b7 " + levelLabel(pref.level) : "");
         if (showEverything) {
           host.appendChild(el("span", "preftext", "Showing every field and level."));
         } else if (pref.level && !levelApplies) {
@@ -567,8 +626,8 @@
         change.type = "button";
         change.addEventListener("click", function () {
           host.innerHTML = "";
-          picker(host, pref.field, pref.level, function (field, level) {
-            setPref({ field: field, level: level });
+          picker(host, pref.fields, pref.level, function (fields, level) {
+            setPref({ fields: fields, level: level });
           }, drawBar);
         });
         host.appendChild(change);
