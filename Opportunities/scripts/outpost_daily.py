@@ -3,7 +3,10 @@
 
 What this does, honestly:
   1. Re-reads every listing's own source page and records the date it was read.
-  2. Recomputes status from the deadline (open / closing soon / closed).
+  2. Recomputes status from the deadline (open / closing soon / closed). A
+     listing with no deadline gets one from the advert's own application
+     window when the page or the PDF states it, so a call that has closed
+     drops itself off the board instead of sitting there dead.
   3. Moves listings past their deadline to data/archive.json, keeping every field.
   4. Finds candidates from these places and publishes nothing until the post
      is confirmed on the organisation's own site:
@@ -41,7 +44,7 @@ What it does not do: it cannot judge eligibility or whether an advert is genuine
 A listing whose page could not be read is marked awaiting verification rather
 than published as open.
 """
-import json, os, re, html, hashlib, datetime, unicodedata, urllib.request, urllib.parse
+import json, os, re, html, hashlib, datetime, unicodedata, subprocess, zlib, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -180,6 +183,132 @@ def strip(s):
     s = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", s, flags=re.S | re.I)
     s = re.sub(r"<[^>]+>", " ", s)
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+
+# An advert that states its own application window sets the listing's deadline.
+# A hand-added post with a blank deadline used to sit on the board for ever once
+# its window shut; that is how one closed Kuwaiti campaign stayed up.
+MONTH_NUM = {m: i + 1 for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+WINDOW_HINT = re.compile(
+    r"closing\s*date|application\s*deadline|deadline\s*for\s*(?:applications|submissions)|"
+    r"apply\s*(?:by|before)|last\s*date\s*(?:to\s*apply|for\s*applications)|"
+    r"advert\s*closes|vacanc(?:y|ies)\s*closes|post\s*closes|submission\s*deadline|"
+    r"applications?\s*must\s*be\s*(?:received|submitted)\s*by|applications?\s*(?:close|closes|closing)|"
+    r"application\s*(?:submission\s*)?(?:period|window)", re.I)
+
+
+def _iso(y, m, d):
+    try:
+        return datetime.date(int(y), int(m), int(d)).isoformat()
+    except (TypeError, ValueError):
+        return ""
+
+
+def dates_in(text):
+    """Every full date in a short string, as ISO dates, in the order written."""
+    found = []
+    for m in re.finditer(r"\b(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})\b", text):
+        found.append((m.start(), _iso(*m.groups())))
+    for m in re.finditer(r"\b(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})\b", text):
+        d, mo, y = m.groups()
+        # Day first, the way adverts in the Gulf, India and the UK write dates.
+        found.append((m.start(), _iso(y, mo, d) or _iso(y, d, mo)))
+    for m in re.finditer(r"\b(\d{1,2})(?:st|nd|rd|th)?\s*([A-Za-z]{3,9})\.?,?\s*(\d{4})\b", text):
+        d, mon, y = m.groups()
+        found.append((m.start(), _iso(y, MONTH_NUM.get(mon[:3].lower(), 0), d)))
+    for m in re.finditer(r"\b([A-Za-z]{3,9})\.?\s*(\d{1,2})(?:st|nd|rd|th)?,?\s*(\d{4})\b", text):
+        mon, d, y = m.groups()
+        found.append((m.start(), _iso(y, MONTH_NUM.get(mon[:3].lower(), 0), d)))
+    return [d for _, d in sorted(found) if d]
+
+
+def window_deadline(text):
+    """The date an advert's own application window ends, as ISO, or ''.
+
+    Reads only a closing phrase, and only the date that follows it in the same
+    sentence, so a programme's own dates ("the course runs until 5 August")
+    are not mistaken for the closing date. A period ("from 26/10/2026 until
+    15/11/2026") gives its last date.
+    """
+    text = text or ""
+    # The second pass reads the same text with every space removed, because a
+    # PDF that places each glyph separately comes out as "P e r i o d".
+    for source in (text, re.sub(r"\s+", "", text)):
+        for m in WINDOW_HINT.finditer(source):
+            tail = source[m.end():m.end() + 120]
+            tail = re.split(r"(?<=[.;])\s?", tail)[0]
+            found = dates_in(tail)
+            if not found:
+                continue
+            phrase = m.group(0).lower()
+            if "period" in phrase or "window" in phrase:
+                return max(found)
+            return found[0]
+    return ""
+
+
+def pdf_strings(raw):
+    """The text runs of one PDF content stream, literal and hex strings alike."""
+    out = []
+    for m in re.finditer(rb"\((?:\\.|[^\\()])*\)|<[0-9A-Fa-f\s]+>", raw):
+        tok = m.group(0)
+        if tok.startswith(b"("):
+            run = tok[1:-1]
+            run = re.sub(rb"\\([()\\])", rb"\1", run)
+            run = re.sub(rb"\\[nrt]", b" ", run)
+            out.append(run.decode("latin-1", "ignore"))
+            continue
+        hexes = re.sub(rb"\s+", b"", tok[1:-1])
+        if not hexes or len(hexes) % 2:
+            hexes += b"0"
+        try:
+            data = bytes.fromhex(hexes.decode("ascii"))
+        except ValueError:
+            continue
+        # Font subsets write text as hex: UTF-16BE when the bytes are half nulls,
+        # single-byte otherwise.
+        if data.count(b"\x00") > len(data) // 3:
+            out.append(data.decode("utf-16-be", "ignore"))
+        else:
+            out.append(data.decode("latin-1", "ignore"))
+    return out
+
+
+def pdf_text(blob):
+    """Text of a PDF advert: pdftotext when it is there, a crude reader otherwise.
+
+    Adverts are often a PDF on the institute's own site. pdftotext is on the
+    runner; the fallback below only reads literal and hex text runs, which is
+    enough for most notices but not for a PDF that draws its dates through a
+    subset font.
+    """
+    if isinstance(blob, str):
+        blob = blob.encode("latin-1", "ignore")
+    try:
+        done = subprocess.run(["pdftotext", "-q", "-layout", "-", "-"], input=blob,
+                              capture_output=True, timeout=60)
+        if done.returncode == 0 and done.stdout.strip():
+            return re.sub(r"\s+", " ", done.stdout.decode("utf-8", "ignore")).strip()
+    except Exception:
+        pass
+    runs = []
+    for m in re.finditer(rb"stream\r?\n(.*?)endstream", blob, re.S):
+        raw = m.group(1)
+        try:
+            raw = zlib.decompress(raw)
+        except Exception:
+            continue
+        if b"Tj" not in raw and b"TJ" not in raw:
+            continue
+        runs += pdf_strings(raw)
+    return re.sub(r"\s+", " ", " ".join(runs)).strip()
+
+
+def get_bytes(url, headers=None):
+    req = urllib.request.Request(url, headers=headers or UA)
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        return r.read()
 
 
 def check_contact(item):
@@ -861,15 +990,33 @@ def main():
             state = json.load(f)
     pending = []
 
-    def check(item):
+    def check(name, item):
         url = item.get("source_url")
         if not url:
             return
         try:
-            get(url)
+            if url.lower().split("?")[0].endswith(".pdf"):
+                text = pdf_text(get_bytes(url))
+            else:
+                text = strip(get(url))
             item["last_verified"] = stamp
             item["verification"] = "verified"
             report["verified"] += 1
+            stated = window_deadline(text)
+            stored = item.get("deadline") or ""
+            if not stored and stated:
+                item["deadline"] = stated
+                item["status_note"] = "Deadline read from the advert's own application window (%s)." % stated
+                report["updated"].append({"id": item.get("id"), "file": name, "title": item.get("title"),
+                                          "organisation": item.get("organisation"), "fields": ["deadline"]})
+            elif not stored and WINDOW_HINT.search(text):
+                item["status_note"] = ("The advert states an application period this checker could not "
+                                       "read; check the closing date by hand.")
+                report["watch_changes"].append({"url": url, "note": "Application period stated but not readable; "
+                                                                   "check the closing date by hand."})
+            elif stored and stated and stated != stored and stated < stamp <= stored:
+                item["status_note"] = ("Advert says the application window closed on %s while the stored "
+                                       "deadline is %s; left in place for a human to check." % (stated, stored))
         except Exception as e:
             if item.get("curated"):
                 item["status_note"] = "Source page could not be read on %s (%s); kept because this listing was added by hand." % (stamp, type(e).__name__)
@@ -879,9 +1026,9 @@ def main():
             item["status_note"] = "Source page could not be read on %s (%s)." % (stamp, type(e).__name__)
             report["failed"].append({"id": item.get("id"), "url": url, "error": str(e)[:120]})
 
-    todo = [i for n in LIVE_FILES for i in docs[n]["items"]]
+    todo = [(n, i) for n in LIVE_FILES for i in docs[n]["items"]]
     with ThreadPoolExecutor(6) as ex:
-        list(ex.map(check, todo))
+        list(ex.map(lambda pair: check(*pair), todo))
 
     unv_path = os.path.join(DATA, "_unverified.json")
     unv = {"updated": stamp, "items": []}
