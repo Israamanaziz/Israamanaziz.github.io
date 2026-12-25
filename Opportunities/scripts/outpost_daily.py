@@ -995,12 +995,19 @@ def main():
         if not url:
             return
         try:
-            if url.lower().split("?")[0].endswith(".pdf"):
-                text = pdf_text(get_bytes(url))
-            else:
-                text = strip(get(url))
+            for attempt in (1, 2):
+                try:
+                    if url.lower().split("?")[0].endswith(".pdf"):
+                        text = pdf_text(get_bytes(url))
+                    else:
+                        text = strip(get(url))
+                    break
+                except Exception:
+                    if attempt == 2:
+                        raise
             item["last_verified"] = stamp
             item["verification"] = "verified"
+            item.pop("unread_count", None)
             report["verified"] += 1
             stated = window_deadline(text)
             stored = item.get("deadline") or ""
@@ -1018,8 +1025,14 @@ def main():
                 item["status_note"] = ("Advert says the application window closed on %s while the stored "
                                        "deadline is %s; left in place for a human to check." % (stated, stored))
         except Exception as e:
-            if item.get("curated"):
-                item["status_note"] = "Source page could not be read on %s (%s); kept because this listing was added by hand." % (stamp, type(e).__name__)
+            # One timeout is not a dead advert. A listing that has been read
+            # before stays on the board until three runs in a row fail on it.
+            item["unread_count"] = int(item.get("unread_count") or 0) + 1
+            if item.get("curated") or item["unread_count"] < 3:
+                item["status_note"] = ("Source page could not be read on %s (%s); kept because %s."
+                                       % (stamp, type(e).__name__,
+                                          "this listing was added by hand" if item.get("curated")
+                                          else "it was read on an earlier run"))
                 report["failed"].append({"id": item.get("id"), "url": url, "error": str(e)[:120]})
                 return
             item["_unreadable"] = True
