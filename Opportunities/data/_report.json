@@ -1,21 +1,6 @@
 {
  "date": "2026-12-25",
- "new": [
-  {
-   "title": "Postdoc: How Plant RLCKs Translate Effector Recognition into Resistance",
-   "organisation": "Wageningen University & Research",
-   "deadline": "2026-12-25",
-   "file": "postdocs.json",
-   "source": "EURAXESS - confirmed on the organisation's own page"
-  },
-  {
-   "title": "PhD-candidate in Translational Prostate Cancer Biology",
-   "organisation": "Maastro",
-   "deadline": "2027-02-22",
-   "file": "phd.json",
-   "source": "EURAXESS - confirmed on the organisation's own page"
-  }
- ],
+ "new": [],
  "updated": [
   {
    "id": "hy-1378063457",
@@ -667,21 +652,9 @@
   {
    "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
    "deadline": "2026-12-31"
-  },
-  {
-   "title": "Postdoc: How Plant RLCKs Translate Effector Recognition into Resistance",
-   "deadline": "2026-12-25"
   }
  ],
  "watch_changes": [
-  {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
   {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
@@ -697,10 +670,10 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 10,
-   "fresh": 10,
-   "leads": 2,
-   "published": 2,
+   "scanned": 0,
+   "fresh": 0,
+   "leads": 0,
+   "published": 0,
    "queued": 0
   },
   {
