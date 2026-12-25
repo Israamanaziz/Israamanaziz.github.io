@@ -29,6 +29,10 @@
     "Genetics and genomics",
     "Biochemistry",
     "Gut microbiome",
+    "Ecology",
+    "Entomology",
+    "Physiology",
+    "Marine biology",
     "Healthcare and clinical",
     "Wet lab",
     "Life sciences"
