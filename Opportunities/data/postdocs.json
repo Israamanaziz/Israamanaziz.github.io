@@ -33,7 +33,7 @@
    "source_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190477",
    "application_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190477",
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190477",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": ""
   },
@@ -69,7 +69,7 @@
    "source_url": "https://jobs.reading.ac.uk/ce1169li_webrecruitment/wrd/run/etrec179gf.open?WVID=9493791XsD&LANG=USA&VACANCY_ID=750349Yfq5",
    "application_url": "https://jobs.reading.ac.uk/ce1169li_webrecruitment/wrd/run/etrec179gf.open?WVID=9493791XsD&LANG=USA&VACANCY_ID=750349Yfq5",
    "employer_url": "https://jobs.reading.ac.uk/ce1169li_webrecruitment/wrd/run/etrec179gf.open?WVID=9493791XsD&LANG=USA&VACANCY_ID=750349Yfq5",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": ""
   },
@@ -104,7 +104,7 @@
    "source_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=189539",
    "application_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=189539",
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=189539",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": ""
   },
@@ -139,7 +139,7 @@
    "source_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=190544",
    "application_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=190544",
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=190544",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": ""
   },
@@ -173,7 +173,7 @@
    "source_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190307",
    "application_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190307",
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190307",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": ""
   },
@@ -208,7 +208,7 @@
    "source_url": "https://www.kcl.ac.uk/jobs/165045-postdoctoral-research-associate-in-psychiatric-genetics",
    "application_url": "https://www.kcl.ac.uk/jobs/165045-postdoctoral-research-associate-in-psychiatric-genetics",
    "employer_url": "https://www.kcl.ac.uk/jobs/165045-postdoctoral-research-associate-in-psychiatric-genetics",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": ""
   },
@@ -245,7 +245,7 @@
    "source_url": "https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/",
    "application_url": "https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/",
    "employer_url": "https://www.cruk.manchester.ac.uk/career/mi-26-55-postdoctoral-scientist-machine-learning/",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": ""
   },
@@ -436,6 +436,40 @@
    "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": "Reference 2601848. Scientific leadership on the Reynolds MBIE Endeavour Programme."
+  },
+  {
+   "id": "eu-490443",
+   "title": "Postdoc: How Plant RLCKs Translate Effector Recognition into Resistance",
+   "organisation": "Wageningen University & Research",
+   "department": "Agricultural sciences » Phytotechny",
+   "city": "Wageningen",
+   "country": "Netherlands",
+   "type": "Full-time",
+   "contract": "Temporary",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [
+    "Agricultural sciences » Phytotechny"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-25",
+   "posted": "",
+   "added": "2026-12-25",
+   "status": "open",
+   "source": "EURAXESS - confirmed on the organisation's own page",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490443",
+   "application_url": "https://www.academictransfer.com/en/jobs/366808/postdoc-how-plant-rlcks-translate-effector-recognition-into-resistance/apply/",
+   "employer_url": "https://www.academictransfer.com/en/jobs/366808/postdoc-how-plant-rlcks-translate-effector-recognition-into-resistance/apply/",
+   "last_verified": "2026-12-25",
+   "verification": "verified",
+   "notes": "Found on EURAXESS (offer 490443) and confirmed on the organisation's own page https://www.academictransfer.com/en/jobs/366808/postdoc-how-plant-rlcks-translate-effector-recognition-into-resistance/apply/ on 2026-12-25.",
+   "disciplines": [
+    "Neuroscience",
+    "Plant biology"
+   ]
   }
  ]
 }

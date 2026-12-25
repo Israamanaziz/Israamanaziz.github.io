@@ -1,6 +1,21 @@
 {
- "date": "2026-12-24",
- "new": [],
+ "date": "2026-12-25",
+ "new": [
+  {
+   "title": "Postdoc: How Plant RLCKs Translate Effector Recognition into Resistance",
+   "organisation": "Wageningen University & Research",
+   "deadline": "2026-12-25",
+   "file": "postdocs.json",
+   "source": "EURAXESS - confirmed on the organisation's own page"
+  },
+  {
+   "title": "PhD-candidate in Translational Prostate Cancer Biology",
+   "organisation": "Maastro",
+   "deadline": "2027-02-22",
+   "file": "phd.json",
+   "source": "EURAXESS - confirmed on the organisation's own page"
+  }
+ ],
  "updated": [
   {
    "id": "hy-1378063457",
@@ -60,7 +75,7 @@
   }
  ],
  "merged": [],
- "verified": 87,
+ "verified": 111,
  "failed": [
   {
    "source": "jobs.ac.uk discovery only",
@@ -144,7 +159,7 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB475/research-associate-bornelv-group-fixed-term",
+   "url": "https://www.jobs.ac.uk/job/DTZ426/british-skin-foundation-bsf-phd-studentship-uncovering-hypoxia-driven-mechanisms-of-tumour-aggressiveness-in-cutaneous-squamous-cell-carcinoma",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -154,12 +169,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTZ426/british-skin-foundation-bsf-phd-studentship-uncovering-hypoxia-driven-mechanisms-of-tumour-aggressiveness-in-cutaneous-squamous-cell-carcinoma",
+   "url": "https://www.jobs.ac.uk/job/DUB367/phd-studentship-primed-for-symbiosis-how-nitrogen-shapes-root-cell-competence-for-nodulation-in-legumes",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB367/phd-studentship-primed-for-symbiosis-how-nitrogen-shapes-root-cell-competence-for-nodulation-in-legumes",
+   "url": "https://www.jobs.ac.uk/job/DUB475/research-associate-bornelv-group-fixed-term",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -174,12 +189,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUA465/research-assistant-in-advanced-t-cell-therapeutics",
+   "url": "https://www.jobs.ac.uk/job/DUA452/research-assistant-in-advanced-t-cell-therapeutics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUA452/research-assistant-in-advanced-t-cell-therapeutics",
+   "url": "https://www.jobs.ac.uk/job/DUA465/research-assistant-in-advanced-t-cell-therapeutics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -304,7 +319,7 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB461/postdoctoral-fellow",
+   "url": "https://www.jobs.ac.uk/job/DTW831/epsrc-dla-studentship-ai-driven-design-of-robust-genetic-circuits",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -349,12 +364,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
+   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
+   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -369,12 +384,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
+   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
+   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -549,12 +564,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB464/research-assistant-research-associate-fixed-term",
+   "url": "https://www.jobs.ac.uk/job/DUB238/research-assistant-associate-in-geospatial-foundation-modelling",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB238/research-assistant-associate-in-geospatial-foundation-modelling",
+   "url": "https://www.jobs.ac.uk/job/DUB464/research-assistant-research-associate-fixed-term",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -594,11 +609,6 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTY263/microbiology-scientist",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTV311/graduate-research-assistant",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
@@ -621,6 +631,15 @@
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTS628/post-doctoral-research-fellow",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTX426/senior-technician",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "error": "HTTP Error 403: Forbidden"
   }
  ],
  "archived": [],
@@ -644,9 +663,21 @@
   {
    "title": "Doctoral Researcher, tree ecophysiology",
    "deadline": "2026-12-31"
+  },
+  {
+   "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
+   "deadline": "2026-12-31"
+  },
+  {
+   "title": "Postdoc: How Plant RLCKs Translate Effector Recognition into Resistance",
+   "deadline": "2026-12-25"
   }
  ],
  "watch_changes": [
+  {
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
   {
    "url": "https://www.jncasr.ac.in/fandeprogrammes",
    "note": "Page content changed since the last check - read it for new postings."
@@ -666,10 +697,10 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 5,
-   "fresh": 5,
-   "leads": 0,
-   "published": 0,
+   "scanned": 10,
+   "fresh": 10,
+   "leads": 2,
+   "published": 2,
    "queued": 0
   },
   {
