@@ -1574,6 +1574,44 @@
       "verification": "verified",
       "curated": true,
       "notes": "The official 2027 call lists seven open projects. Apply online only via gradschool.mpipz.mpg.de by 5 January 2027 at 23:59 CET. Two referees must submit their letters by 19 January 2027. Applicants can indicate preferences among the advertised projects."
+    },
+    {
+      "id": "ja-fdf620",
+      "title": "PhD project: reengineering a mitochondrial peptide to rescue diabetic heart dysfunction",
+      "organisation": "The University of Auckland",
+      "department": "Auckland Bioengineering Institute",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "type": "PhD position",
+      "contract": "Full-time doctoral study",
+      "sector": "Academic / university",
+      "experience": "Not specified",
+      "qualification": "Degree (see advert)",
+      "research_areas": [
+        "Mitochondrial biology",
+        "Type 2 diabetes",
+        "Heart failure",
+        "Peptide engineering"
+      ],
+      "disciplines": [
+        "Biochemistry",
+        "Life sciences",
+        "Wet lab"
+      ],
+      "salary": "",
+      "funding": "Eligible for funded doctoral study (see advert)",
+      "visa": "Not specified",
+      "deadline": "",
+      "posted": "2026-12-25",
+      "added": "2026-12-25",
+      "status": "open",
+      "source": "The University of Auckland - official PhD project listing",
+      "source_url": "https://www.auckland.ac.nz/en/abi/study-with-us/study-options/find-a-project/phd-projects/abi-phd-project-49.html",
+      "application_url": "https://www.auckland.ac.nz/en/abi/study-with-us/study-options/find-a-project/phd-projects/abi-phd-project-49.html",
+      "employer_url": "https://www.auckland.ac.nz/",
+      "last_verified": "2026-12-25",
+      "verification": "verified",
+      "notes": "Project listed as eligible for funding; supervisors and desired skills are on the project page."
     }
   ]
 }

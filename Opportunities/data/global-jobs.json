@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
   {
    "id": "ja-dtz830",
@@ -983,6 +983,154 @@
     "Neuroscience",
     "Developmental biology"
    ]
+  },
+  {
+   "id": "ja-a43ede",
+   "title": "Computational Associate I (Early Career Researcher)",
+   "organisation": "Broad Institute of MIT and Harvard",
+   "department": "Center for Human Brain Variation",
+   "city": "Cambridge",
+   "country": "United States",
+   "type": "Full-time",
+   "contract": "Rolling recruitment, two-year commitment",
+   "sector": "Research institute",
+   "experience": "Recent graduate",
+   "qualification": "Bachelor's degree, graduating by summer 2027",
+   "research_areas": [
+    "Computational biology",
+    "Bioinformatics",
+    "Single-cell genomics",
+    "Statistical modelling"
+   ],
+   "disciplines": [
+    "Bioinformatics",
+    "AI and ML in biology"
+   ],
+   "salary": "",
+   "funding": "",
+   "visa": "Sponsorship/visa mentioned - check advert",
+   "deadline": "",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "open",
+   "source": "Broad Institute - official careers page",
+   "source_url": "https://brain.broadinstitute.org/jobs/ca_1.44952/",
+   "application_url": "https://brain.broadinstitute.org/jobs/ca_1.44952/",
+   "employer_url": "https://www.broadinstitute.org/",
+   "last_verified": "2026-12-25",
+   "verification": "verified",
+   "notes": "Entry-level roles filled year round. The advert says the role accepts Optional Training (OPT); pay range is on the full posting."
+  },
+  {
+   "id": "ja-38b1b8",
+   "title": "Data Management Specialist II",
+   "organisation": "Broad Institute of MIT and Harvard",
+   "department": "Center for Human Brain Variation",
+   "city": "Cambridge",
+   "country": "United States",
+   "type": "Full-time",
+   "contract": "Full-time",
+   "sector": "Research institute",
+   "experience": "Not specified",
+   "qualification": "Degree (see advert)",
+   "research_areas": [
+    "Single-cell genomics",
+    "Spatial transcriptomics",
+    "Data management",
+    "Data sharing"
+   ],
+   "disciplines": [
+    "Bioinformatics",
+    "Genetics and genomics"
+   ],
+   "salary": "",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "open",
+   "source": "Broad Institute - official careers page",
+   "source_url": "https://brain.broadinstitute.org/jobs/dms_2.45155/",
+   "application_url": "https://brain.broadinstitute.org/jobs/dms_2.45155/",
+   "employer_url": "https://www.broadinstitute.org/",
+   "last_verified": "2026-12-25",
+   "verification": "verified",
+   "notes": "Data management for a single-cell brain atlas consortium; includes data release work with NeMO and NDA."
+  },
+  {
+   "id": "ja-9733a4",
+   "title": "Research Associate (Level A) - Molecular Diagnostics and Biosensing",
+   "organisation": "UNSW Sydney",
+   "department": "School of Biomedical Engineering, Faculty of Engineering",
+   "city": "Sydney",
+   "country": "Australia",
+   "type": "Full-time",
+   "contract": "Fixed term, 12 months with the possibility of extension",
+   "sector": "Academic / university",
+   "experience": "Not specified",
+   "qualification": "Degree (see advert)",
+   "research_areas": [
+    "CRISPR diagnostics",
+    "Biosensing",
+    "Molecular diagnostics",
+    "Point-of-care testing"
+   ],
+   "disciplines": [
+    "Genetics and genomics",
+    "Biochemistry",
+    "Wet lab"
+   ],
+   "salary": "AU$114,344 to AU$126,711 per annum plus 17% superannuation and leave loading",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-24",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "open",
+   "source": "UNSW Sydney - official careers site",
+   "source_url": "https://external-careers.jobs.unsw.edu.au/jobs/research-associate-level-a-molecular-diagnostics-biosensing-applications-sydney-nsw-nsw-australia",
+   "application_url": "https://external-careers.jobs.unsw.edu.au/jobs/research-associate-level-a-molecular-diagnostics-biosensing-applications-sydney-nsw-nsw-australia",
+   "employer_url": "https://www.unsw.edu.au/",
+   "last_verified": "2026-12-25",
+   "verification": "verified",
+   "notes": "Project with Biopoint Pty Ltd, reported to Professor Ewa Goldys; position number 544945."
+  },
+  {
+   "id": "ja-609ab9",
+   "title": "Research Assistant - School of Biological Sciences",
+   "organisation": "The University of Auckland",
+   "department": "School of Biological Sciences, Faculty of Science",
+   "city": "Auckland",
+   "country": "New Zealand",
+   "type": "Full-time",
+   "contract": "Fixed term until September 2027",
+   "sector": "Academic / university",
+   "experience": "Not specified",
+   "qualification": "See advert",
+   "research_areas": [
+    "Animal care and welfare",
+    "Research support",
+    "Biological sciences"
+   ],
+   "disciplines": [
+    "Zoology",
+    "Life sciences"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "",
+   "posted": "2026-12-16",
+   "added": "2026-12-25",
+   "status": "open",
+   "source": "The University of Auckland - official job board",
+   "source_url": "https://jobs.smartrecruiters.com/TheUniversityOfAuckland/744000167516695-research-assistant-fixed-term-until-september-2027-te-kura-matauranga-koiora-school-of-biological-sciences",
+   "application_url": "https://jobs.smartrecruiters.com/TheUniversityOfAuckland/744000167516695-research-assistant-fixed-term-until-september-2027-te-kura-matauranga-koiora-school-of-biological-sciences",
+   "employer_url": "https://www.auckland.ac.nz/",
+   "last_verified": "2026-12-25",
+   "verification": "verified",
+   "notes": "Supports research animal care and compliance in the School of Biological Sciences."
   }
  ]
 }
