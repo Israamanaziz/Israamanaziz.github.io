@@ -152,9 +152,9 @@ main.home { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 3.5rem; }
 }
 .home-sections {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0.7rem;
-  max-width: 620px;
+  max-width: 800px;
   margin-top: 2.4rem;
 }
 .home-sections a {
@@ -190,7 +190,7 @@ main.home { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 3.5rem; }
   transform: translateX(3px);
   opacity: 1;
 }
-@media (max-width: 580px) {
+@media (max-width: 860px) {
   .home-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
