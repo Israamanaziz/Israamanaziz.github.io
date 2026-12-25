@@ -27,6 +27,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Make sure pdftotext is there for PDF adverts
+        run: command -v pdftotext >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils; }
+
       - name: Re-read sources, recompute deadlines, move closed listings to the archive
         run: python3 Opportunities/scripts/outpost_daily.py
 
