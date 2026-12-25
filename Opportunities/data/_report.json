@@ -60,8 +60,13 @@
   }
  ],
  "merged": [],
- "verified": 115,
+ "verified": 113,
  "failed": [
+  {
+   "id": "hku-summer-research-2027",
+   "url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2027",
+   "error": "<urlopen error timed out>"
+  },
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX953/teaching-associate-in-genomics-bioinformatics",
@@ -621,6 +626,10 @@
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX426/senior-technician",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "error": "<urlopen error timed out>"
   }
  ],
  "archived": [],
