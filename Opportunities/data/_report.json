@@ -60,7 +60,7 @@
   }
  ],
  "merged": [],
- "verified": 111,
+ "verified": 115,
  "failed": [
   {
    "source": "jobs.ac.uk discovery only",
@@ -623,8 +623,8 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "HTTP Error 403: Forbidden"
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
+   "error": "The read operation timed out"
   }
  ],
  "archived": [],
@@ -642,6 +642,10 @@
    "deadline": "2026-12-25"
   },
   {
+   "title": "Research Scientist - Environmental Health in Arid Regions",
+   "deadline": "2027-01-01"
+  },
+  {
    "title": "Doctoral Researcher in Molecular Biology of Transcription",
    "deadline": "2026-12-27"
   },
@@ -651,6 +655,14 @@
   },
   {
    "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
+   "deadline": "2026-12-31"
+  },
+  {
+   "title": "Postdoctoral Fellow - acetylcholine signalling in tomato under combined salinity and drought stress",
+   "deadline": "2026-12-31"
+  },
+  {
+   "title": "Post Doc. Fellow / Research Associate / Research Assistant - Pharmacotherapy",
    "deadline": "2026-12-31"
   }
  ],
