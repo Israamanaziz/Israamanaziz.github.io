@@ -33,6 +33,32 @@
     "Wet lab",
     "Life sciences"
   ];
+  // Country short forms, so a search for "UK" finds "United Kingdom". Keys are
+  // matched against the whole query or against one word of it, already lowered
+  // and stripped of punctuation.
+  var COUNTRY_ALIASES = {
+    "uk": "United Kingdom",
+    "gb": "United Kingdom",
+    "gbr": "United Kingdom",
+    "britain": "United Kingdom",
+    "great britain": "United Kingdom",
+    "england": "United Kingdom",
+    "scotland": "United Kingdom",
+    "wales": "United Kingdom",
+    "northern ireland": "United Kingdom",
+    "us": "United States",
+    "usa": "United States",
+    "america": "United States",
+    "united states of america": "United States",
+    "uae": "United Arab Emirates",
+    "holland": "Netherlands"
+  };
+  // Regions that are no country on any listing: "EU" or "Europe" finds every
+  // European country the board carries.
+  var EUROPE = ["United Kingdom", "Ireland", "Finland", "Italy", "Germany", "France",
+    "Spain", "Norway", "Denmark", "Sweden", "Croatia", "Netherlands", "Belgium",
+    "Austria", "Switzerland", "Portugal", "Poland", "Czechia", "Iceland"];
+  var REGIONS = { "eu": EUROPE, "europe": EUROPE, "european union": EUROPE };
   var cache = {};
 
   function getJSON(path) {
@@ -172,7 +198,18 @@
     return wrap;
   }
 
-  function renderItem(item, archived, sectionLabel) {
+  // A badge, with "PhD" kept in its own case inside an otherwise uppercase label.
+  function badge(label, cls) {
+    var b = el("span", "badge" + (cls ? " " + cls : ""));
+    String(label).split(/(PhD)/).forEach(function (part) {
+      if (!part) return;
+      if (part === "PhD") b.appendChild(el("span", "keepcase", part));
+      else b.appendChild(document.createTextNode(part));
+    });
+    return b;
+  }
+
+  function renderItem(item, archived) {
     var art = el("article", "item");
     if (postedKey(item)) art.appendChild(el("div", "posted", "Posted " + fmtDate(postedKey(item))));
     var link = item.application_url || item.source_url || "";
@@ -192,23 +229,16 @@
     var meta = [bits, item.department].filter(Boolean).join(" · ");
     if (meta) art.appendChild(el("div", "meta", meta));
 
+    // Four badges at most: field, status, type, sector. Research areas and the
+    // rest of the discipline tags stay in Details.
+    function useful(v) { return v && v !== "Not specified"; }
     var badges = el("div", "badges");
     var st = archived ? { key: "closed", label: "Closed" } : statusOf(item);
-    if (sectionLabel) badges.appendChild(el("span", "badge area", sectionLabel));
     var tags = disciplinesOf(item);
-    if (tags.length) badges.appendChild(el("span", "badge field", tags[0]));
-    tags.slice(1).forEach(function (d) {
-      badges.appendChild(el("span", "badge area", d));
-    });
-    badges.appendChild(el("span", "badge " + st.key, st.label));
-    function useful(v) { return v && v !== "Not specified"; }
-    if (useful(item.type)) badges.appendChild(el("span", "badge", item.type));
-    if (useful(item.sector)) badges.appendChild(el("span", "badge", item.sector));
-    if (useful(item.experience)) badges.appendChild(el("span", "badge", item.experience));
-    (item.research_areas || []).slice(0, 3).forEach(function (r) {
-      if (tags.indexOf(r) !== -1) return;
-      badges.appendChild(el("span", "badge area", r));
-    });
+    if (tags.length) badges.appendChild(badge(tags[0], "field"));
+    badges.appendChild(badge(st.label, st.key));
+    if (useful(item.type)) badges.appendChild(badge(item.type));
+    if (useful(item.sector)) badges.appendChild(badge(item.sector));
     art.appendChild(badges);
 
     art.appendChild(el("div", "deadline", "Deadline: " + fmtDate(item.deadline)));
@@ -231,6 +261,15 @@
       dd.appendChild(mail);
       if (item.contact_name) dd.appendChild(document.createTextNode(" \u00b7 " + item.contact_name));
       list.appendChild(dd);
+    }
+    if (item.apply_url && item.apply_url !== (item.application_url || "")) {
+      list.appendChild(el("dt", null, "Apply at"));
+      var app = el("dd");
+      var appLink = el("a", null, "Application portal");
+      appLink.href = item.apply_url;
+      appLink.rel = "noopener";
+      app.appendChild(appLink);
+      list.appendChild(app);
     }
     det.appendChild(list);
     if (item.employer_url && item.employer_url !== item.application_url) {
@@ -256,16 +295,39 @@
   // Everything the card and its Details show: title, who and where it is, and
   // the type, sector, experience and qualification labels, so a search for
   // "phd" finds a listing badged "PhD position" and "academic" finds one
-  // badged "Academic / university". Matching is case-insensitive.
+  // badged "Academic / university". Matching is case-insensitive, word by
+  // word: a word matches when it starts with what was typed, so "bioinfo"
+  // finds "bioinformatics" but "uk" no longer finds "mmu.ac.uk".
+  function words(s) {
+    return norm(s).split(/[^a-z0-9]+/).filter(Boolean);
+  }
+
   function matches(item, q) {
     if (!q) return true;
-    var hay = norm([item.title, item.organisation, item.department, item.city, item.country,
+    var query = norm(q).replace(/\s+/g, " ").trim();
+    if (!query) return true;
+    var country = String(item.country || "").trim();
+    if (COUNTRY_ALIASES[query]) return country === COUNTRY_ALIASES[query];
+    if (REGIONS[query]) return REGIONS[query].indexOf(country) !== -1;
+
+    var hay = words([item.title, item.organisation, item.department, item.city, item.country,
       item.type, item.sector, item.experience, item.qualification,
       (item.research_areas || []).join(" "), disciplinesOf(item).join(" "), item.notes].join(" "));
-    return norm(q).split(/\s+/).filter(Boolean).every(function (w) {
-      if (hay.indexOf(w) !== -1) return true;
+
+    return query.split(" ").every(function (w) {
+      if (COUNTRY_ALIASES[w]) return country === COUNTRY_ALIASES[w];
+      if (REGIONS[w]) return REGIONS[w].indexOf(country) !== -1;
+      for (var i = 0; i < hay.length; i++) {
+        if (hay[i].indexOf(w) === 0) return true;
+      }
       // A plain plural finds its singular: "postdocs" finds "postdoctoral".
-      return w.length > 3 && w.charAt(w.length - 1) === "s" && hay.indexOf(w.slice(0, -1)) !== -1;
+      if (w.length > 3 && w.charAt(w.length - 1) === "s") {
+        var stem = w.slice(0, -1);
+        for (var j = 0; j < hay.length; j++) {
+          if (hay[j].indexOf(stem) === 0) return true;
+        }
+      }
+      return false;
     });
   }
 
@@ -358,7 +420,11 @@
 
       function draw() {
         var q = qEl ? qEl.value : "";
+        var showClosed = opts.dataset.dataset === "archive";
         var shown = items.filter(function (i) {
+          // A closed post never sits on an open page, whatever the data says
+          // and whether or not today's run has archived it yet.
+          if (!showClosed && statusOf(i).key === "closed") return false;
           if (!matches(i, q)) return false;
           for (var k in sel) {
             if (!sel[k] || !sel[k].value) continue;
@@ -379,7 +445,7 @@
           if (sel.country && sel.country.value) said.push("in " + sel.country.value);
           listEl.appendChild(el("p", "empty", said.length ? "Nothing matches " + said.join(" ") + "." : "Nothing matches those filters."));
         } else {
-          shown.forEach(function (i) { listEl.appendChild(renderItem(i, opts.dataset.dataset === "archive")); });
+          shown.forEach(function (i) { listEl.appendChild(renderItem(i, showClosed)); });
         }
         if (countEl) countEl.textContent = shown.length + (shown.length === 1 ? " listing" : " listings");
       }

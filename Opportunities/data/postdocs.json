@@ -279,12 +279,13 @@
    "status": "open",
    "source": "Department of Science and Technology - official scheme page",
    "source_url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
-   "application_url": "https://upms.meity.gov.in",
+   "application_url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
    "employer_url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
    "last_verified": "2026-12-25",
    "verification": "verified",
    "curated": true,
-   "notes": "Proposals go in through the UPMS portal, no hard copies. Permanent employees are not eligible. Shortlisted applicants present to an expert committee. Queries: Dr. Vandana Singh, CSRI Division, vandana.singh@nic.in."
+   "notes": "Proposals go in through the UPMS portal, no hard copies. Permanent employees are not eligible. Shortlisted applicants present to an expert committee. Queries: Dr. Vandana Singh, CSRI Division, vandana.singh@nic.in.",
+   "apply_url": "https://upms.meity.gov.in"
   }
  ]
 }

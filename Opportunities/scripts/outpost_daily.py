@@ -11,7 +11,7 @@ What this does, honestly:
          employer's own site, so what it lists is published as found.
        - EURAXESS, the EU research-jobs portal. Every offer is only a lead: the
          post is published when the employer's own page carries it, and the
-         rest are queued in data/unverified.json instead.
+         rest are queued in data/_unverified.json instead.
        - jobs.ac.uk searches, which stay discovery-only for the same reason.
        - India's life-science companies, read from the company's own careers
          page or the applicant system it runs its own postings through. An
@@ -22,7 +22,7 @@ What this does, honestly:
      them for a human to read. It does not guess what changed. DAAD is on that
      list: its scholarship database has been offline since the cyber attack of
      17 December 2026, and the watch reports the day it returns.
-  6. Writes data/report.json and reports/YYYY-MM-DD.md.
+  6. Writes data/_report.json and _reports/YYYY-MM-DD.md.
   7. Keeps one entry per position: a listing that turns up again (from a
      search, or added by hand) updates the entry already there instead of
      adding a second card. The same pass runs over every list at the start
@@ -46,7 +46,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-REPORTS = os.path.join(ROOT, "reports")
+REPORTS = os.path.join(ROOT, "_reports")
 UA = {"User-Agent": "OUTPOST-listing-check/1.0 (+https://github.com/Israamanaziz/outpost)"}
 # EURAXESS answers 403 to the plain checker user-agent and serves the page to a
 # browser one. These are public listing pages, read a few dozen times a day.
@@ -537,7 +537,7 @@ def helsinki_leads(stamp, report, docs, seen_urls):
 # Discovery only. The offer page is the EU portal, not the employer, so a post
 # found here is published only after the same vacancy is found on a page that
 # belongs to the employer (their own site or their own recruitment system).
-# Everything else waits in data/unverified.json.
+# Everything else waits in data/_unverified.json.
 
 def offer_fields(page):
     out = {}
@@ -853,7 +853,7 @@ def main():
     docs = {n: load(n) for n in FILES}
     dedupe_all(docs, report)
     seen_urls = {i.get("source_url") for d in docs.values() for i in d["items"] if i.get("source_url")}
-    state_path = os.path.join(DATA, "source-state.json")
+    state_path = os.path.join(DATA, "_source-state.json")
     state = {}
     if os.path.exists(state_path):
         with open(state_path) as f:
@@ -882,7 +882,7 @@ def main():
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(check, todo))
 
-    unv_path = os.path.join(DATA, "unverified.json")
+    unv_path = os.path.join(DATA, "_unverified.json")
     unv = {"updated": stamp, "items": []}
     if os.path.exists(unv_path):
         with open(unv_path) as f:
@@ -1001,7 +1001,7 @@ def main():
         save(n, docs[n])
 
     os.makedirs(REPORTS, exist_ok=True)
-    with open(os.path.join(DATA, "report.json"), "w") as f:
+    with open(os.path.join(DATA, "_report.json"), "w") as f:
         json.dump(report, f, indent=1, ensure_ascii=False)
     lines = ["# OUTPOST daily check - %s" % stamp, "",
              "New listings added: **%d**. Existing listings updated: **%d**. Duplicates folded together: **%d**. Listings re-read: **%d**. Moved to archive: **%d**. Source checks that failed: **%d**." % (

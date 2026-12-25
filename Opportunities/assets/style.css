@@ -45,6 +45,19 @@
   }
 }
 
+/* Text for screen readers only: labels, headings that keep the outline right. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 /* ---- Base ---- */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 96px; }
@@ -66,6 +79,7 @@ a:hover { text-decoration: underline; }
 /* ---- Page shell: OUTPOST structure, site colours ---- */
 .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
 header.site {
+  padding-top: 12px;
   border-bottom: 1px solid var(--border);
   background: var(--surface);
   position: sticky;
@@ -73,7 +87,7 @@ header.site {
   z-index: 5;
   box-shadow: 0 10px 26px -24px rgba(20, 17, 25, 0.55);
 }
-.site-inner { display: flex; align-items: stretch; justify-content: space-between; gap: 1.5rem; min-height: 62px; }
+.site-inner { display: flex; align-items: stretch; justify-content: space-between; gap: 1.5rem; min-height: 66px; }
 .brand {
   display: flex;
   align-items: center;
@@ -131,7 +145,7 @@ main.home { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 3.5rem; }
 }
 .home-copy + .home-copy { margin-top: 1em; }
 /* The opening line is the page's lead: serif, larger, full ink. */
-.home-copy:first-of-type {
+.home-copy.lead {
   font-family: var(--serif);
   font-size: clamp(1.55rem, 2.6vw, 1.95rem);
   line-height: 1.32;
@@ -142,7 +156,7 @@ main.home { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 3.5rem; }
   text-wrap: pretty;
 }
 /* One editorial mark: a short rule that starts the page. */
-.home-copy:first-of-type::before {
+.home-copy.lead::before {
   content: "";
   display: block;
   width: 38px;
@@ -310,6 +324,8 @@ main.home { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 3.5rem; }
   text-transform: uppercase;
   line-height: 1.6;
 }
+/* "PhD" stays "PhD" inside an uppercase badge. */
+.badge .keepcase { text-transform: none; }
 .badge.open { color: var(--ink); font-weight: 600; }
 .badge.closing { color: var(--accent); border-color: var(--accent); }
 .badge.closed, .badge.await { color: var(--muted); }
@@ -347,7 +363,9 @@ footer.site p::before {
 
 /* ---- Small blocks ---- */
 .note { border-left: 3px solid var(--accent); background: var(--surface2); padding: 0.9rem 1.1rem; font-size: 0.9rem; color: var(--soft); margin: 1.2rem 0; }
-.prose { max-width: 70ch; }
+.prose { max-width: none; }
+/* Prose stays readable; a table inside it runs the full width of the cards. */
+.prose > *:not(.win) { max-width: 70ch; }
 .prose h2 { font-size: 1.35rem; margin: 2rem 0 0.6rem; }
 .prose h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
 .prose ul { padding-left: 1.3rem; }
@@ -365,7 +383,9 @@ table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: upper
 /* ---- Mobile menu ---- */
 @media (max-width: 860px) {
   header.site { overflow: visible; }
-  .site-inner { position: relative; display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 10px 18px; min-height: 0; }
+  header.site { padding-top: 6px; }
+  /* Named with the header so the phone padding wins over the generic .wrap rule. */
+  header.site .site-inner { position: relative; display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 10px 18px 14px; min-height: 0; }
   .brand { font-size: 1.05rem; }
   .nav-toggle {
     display: block;
