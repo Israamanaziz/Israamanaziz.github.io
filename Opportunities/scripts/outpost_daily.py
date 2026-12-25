@@ -145,6 +145,7 @@ EURAXESS_MAX_MISSES = 10     # stop walking after this many ids that are not off
 EURAXESS_MAX_CHECKS = 30     # employer pages fetched in one run
 EXCLUDE_EURAXESS = re.compile(EXCLUDE.pattern + r"|Group Leader|Starting Grant|Head of Department|Chancellor|Specialist|Technician", re.I)
 AGGREGATOR = ("euraxess.ec.europa.eu", "jobs.ac.uk", "linkedin.", "findaphd", "phdportal",
+              "academictransfer",
               "academicpositions", "eurosciencejobs", "jobrxiv", "nature.com", "indeed.",
               "glassdoor", "universitypositions", "timeshighereducation", "europass",
               "europa.eu", "facebook.", "twitter.", "x.com", "youtube.", "google.", "w3.org",
