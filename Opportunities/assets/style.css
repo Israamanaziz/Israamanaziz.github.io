@@ -559,8 +559,6 @@ table.win th { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: upper
   accent-color: var(--accent);
   cursor: pointer;
 }
-.prefbar .prefbox.off { opacity: .4; cursor: default; }
-.prefbar .prefbox.off input { cursor: default; }
 .prefbar .prefrow {
   flex: 1 1 100%;
   display: flex;

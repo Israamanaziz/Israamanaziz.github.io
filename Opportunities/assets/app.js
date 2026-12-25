@@ -406,7 +406,7 @@
       var fields = Array.isArray(p.fields) ? p.fields : (p.field ? [p.field] : []);
       fields = fields.filter(function (f, i) {
         return DISCIPLINES.indexOf(f) !== -1 && fields.indexOf(f) === i;
-      }).slice(0, 4);
+      });
       if (!fields.length) return null;
       return { fields: fields, level: String(p.level || "") };
     } catch (e) {
@@ -492,7 +492,9 @@
       }
 
       function prefLabel() {
-        return pref.fields.join(", ");
+        var shown = pref.fields.slice(0, 4).join(", ");
+        var rest = pref.fields.length - 4;
+        return rest > 0 ? shown + " and " + rest + " more" : shown;
       }
 
       function setPref(next) {
@@ -525,7 +527,6 @@
 
       function checkboxGrid(chosen, onChange) {
         var grid = el("div", "prefgrid");
-        var boxes = [];
         DISCIPLINES.forEach(function (d) {
           var lab = el("label", "prefbox");
           var cb = document.createElement("input");
@@ -535,10 +536,7 @@
           cb.addEventListener("change", function () {
             var at = chosen.indexOf(d);
             if (cb.checked) {
-              if (at === -1) {
-                if (chosen.length >= 4) { cb.checked = false; return; }
-                chosen.push(d);
-              }
+              if (at === -1) chosen.push(d);
             } else if (at !== -1) {
               chosen.splice(at, 1);
             }
@@ -547,25 +545,16 @@
           lab.appendChild(cb);
           lab.appendChild(el("span", null, d));
           grid.appendChild(lab);
-          boxes.push({ box: cb, label: lab });
         });
-        function sync() {
-          var full = chosen.length >= 4;
-          boxes.forEach(function (b) {
-            b.box.disabled = full && !b.box.checked;
-            b.label.className = b.box.disabled ? "prefbox off" : "prefbox";
-          });
-        }
-        return { grid: grid, sync: sync };
+        return grid;
       }
 
       function picker(host, fields, level, onSave, onCancel) {
-        var chosen = fields.slice(0, 4);
-        var built = checkboxGrid(chosen, function () { sync(); });
-        host.appendChild(built.grid);
+        var chosen = fields.slice();
+        host.appendChild(checkboxGrid(chosen, function () { sync(); }));
 
         var row = el("div", "prefrow");
-        var hint = el("span", "preftext", "");
+        var hint = el("span", "preftext", "Tick as many as you like");
         row.appendChild(hint);
 
         var l = el("select", null, null);
@@ -583,7 +572,7 @@
         save.addEventListener("click", function () {
           var list = chosen.filter(function (f, i) {
             return f && chosen.indexOf(f) === i;
-          }).slice(0, 4);
+          });
           if (!list.length) return;
           onSave(list, l.value);
         });
@@ -597,9 +586,7 @@
         host.appendChild(row);
 
         function sync() {
-          built.sync();
           save.disabled = !chosen.length;
-          hint.textContent = chosen.length >= 4 ? "Four is the limit" : "Pick up to four";
         }
         sync();
       }
