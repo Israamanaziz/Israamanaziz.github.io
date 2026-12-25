@@ -586,8 +586,8 @@
    "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": "Biosensor and lab-on-a-chip development for biomedical, environmental and food applications; the advert asks for a CV in English and a cover letter.",
-   "unread_count": 1,
-   "status_note": "Source page could not be read on 2026-12-25 (HTTPError); kept because it was read on an earlier run.",
+   "unread_count": 2,
+   "status_note": "Source page could not be read on 2026-12-25 (HTTPError); kept because this listing was added by hand.",
    "curated": true
   },
   {
@@ -699,7 +699,9 @@
    "employer_url": "https://www.umu.se/en/",
    "last_verified": "2026-12-25",
    "verification": "verified",
-   "notes": "Joint Nordic EMBL Partnership postdoc between Umeå and the van Aalten lab at DANDRITE; applications close 31 January 2027."
+   "notes": "Joint Nordic EMBL Partnership postdoc between Umeå and the van Aalten lab at DANDRITE; applications close 31 January 2027.",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-25 (URLError); kept because it was read on an earlier run."
   },
   {
    "id": "freiburg-flag-postdoc-2027",

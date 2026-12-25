@@ -3,15 +3,6 @@
  "new": [],
  "updated": [
   {
-   "id": "ja-609ab9",
-   "file": "global-jobs.json",
-   "title": "Research Assistant - School of Biological Sciences",
-   "organisation": "The University of Auckland",
-   "fields": [
-    "deadline"
-   ]
-  },
-  {
    "id": "hy-1378063457",
    "file": "phd.json",
    "title": "Doctoral Researcher in Molecular Biology of Transcription",
@@ -69,12 +60,22 @@
   }
  ],
  "merged": [],
- "verified": 116,
+ "verified": 118,
  "failed": [
+  {
+   "id": "umu-norpod-fungal-pathogenicity-2027",
+   "url": "https://pprod-dxp.www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
+   "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
   {
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
    "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "id": "neuromagic-dc06",
+   "url": "https://www.karriere.uk-erlangen.de/job/phd-position-m-f-d-dc6-functional-validation-of-samn-based-neural-stimulation-mechanisms-compatible-with-mri-environments-in-human-brain-tissue-14295/",
+   "error": "<urlopen error timed out>"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -637,10 +638,6 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
-   "url": "https://surge.iitk.ac.in/",
-   "error": "<urlopen error timed out>"
-  },
-  {
    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
    "error": "HTTP Error 403: Forbidden"
   }
@@ -688,6 +685,10 @@
   {
    "url": "https://admissions.kaust.edu.sa/study/internships",
    "note": "Application period stated but not readable; check the closing date by hand."
+  },
+  {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
   },
   {
    "url": "https://www.nbri.res.in/",
