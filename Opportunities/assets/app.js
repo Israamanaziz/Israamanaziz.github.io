@@ -296,9 +296,11 @@
   }
 
   function norm(s) {
-    // Lowercase, drop dots and apostrophes, turn dashes and slashes into spaces,
-    // and drop zero-width characters a phone keyboard can leave behind.
+    // Lowercase, strip accents so "umea" finds "Umeå" and "zurich" finds
+    // "Zürich", drop dots and apostrophes, turn dashes and slashes into
+    // spaces, and drop zero-width characters a phone keyboard can leave behind.
     return String(s || "").toLowerCase()
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
       .replace(/[\u200b-\u200d\ufeff]/g, "")
       .replace(/[.\u2019']/g, "")
       .replace(/[-_\/]+/g, " ");
@@ -441,8 +443,9 @@
           for (var k in sel) {
             if (!sel[k] || !sel[k].value) continue;
             if (k === "country") {
-              if (countryOf(i) !== sel[k].value) return false;
-            } else if (String(i[k === "area" ? "research_areas" : k] || "").indexOf(sel[k].value) === -1) {
+              if (countryOf(i).toLowerCase() !== String(sel[k].value).toLowerCase()) return false;
+            } else if (String(i[k === "area" ? "research_areas" : k] || "").toLowerCase()
+                       .indexOf(String(sel[k].value).toLowerCase()) === -1) {
               return false;
             }
           }
