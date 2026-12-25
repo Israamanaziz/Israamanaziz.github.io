@@ -289,7 +289,9 @@
    "employer_url": "http://www.jobs.cam.ac.uk/job/58102",
    "last_verified": "2026-12-25",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-25 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "ja-dts151",

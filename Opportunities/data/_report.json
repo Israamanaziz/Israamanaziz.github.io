@@ -63,6 +63,11 @@
  "verified": 118,
  "failed": [
   {
+   "id": "ja-dty218",
+   "url": "http://www.jobs.cam.ac.uk/job/58102",
+   "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
    "id": "umu-norpod-fungal-pathogenicity-2027",
    "url": "https://pprod-dxp.www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
    "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -71,11 +76,6 @@
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
    "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "id": "neuromagic-dc06",
-   "url": "https://www.karriere.uk-erlangen.de/job/phd-position-m-f-d-dc6-functional-validation-of-samn-based-neural-stimulation-mechanisms-compatible-with-mri-environments-in-human-brain-tissue-14295/",
-   "error": "<urlopen error timed out>"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -636,10 +636,6 @@
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX426/senior-technician",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "HTTP Error 403: Forbidden"
   }
  ],
  "archived": [],
