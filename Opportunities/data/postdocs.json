@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
   {
    "id": "ja-dtz130",
@@ -248,6 +248,43 @@
    "last_verified": "2026-12-24",
    "verification": "verified",
    "notes": ""
+  },
+  {
+   "id": "dst-csri-post-doctoral-fellowship-2026",
+   "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
+   "organisation": "Department of Science and Technology (DST), Government of India",
+   "department": "CSRI Division - cognitive science",
+   "city": "New Delhi",
+   "country": "India",
+   "type": "Postdoctoral fellowship",
+   "contract": "Two years",
+   "sector": "Government fellowship",
+   "experience": "Postdoctoral candidate",
+   "qualification": "PhD in science, engineering or an allied area of cognitive science; a submitted thesis also counts. Age limit 40.",
+   "research_areas": [
+    "Cognitive science",
+    "Neuroscience",
+    "AI/ML"
+   ],
+   "disciplines": [
+    "Neuroscience",
+    "Life sciences"
+   ],
+   "salary": "Rs 67,000 a month plus HRA, and Rs 2 lakh a year for research costs",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-31",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "open",
+   "source": "Department of Science and Technology - official scheme page",
+   "source_url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
+   "application_url": "https://upms.meity.gov.in",
+   "employer_url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
+   "last_verified": "2026-12-25",
+   "verification": "verified",
+   "curated": true,
+   "notes": "Proposals go in through the UPMS portal, no hard copies. Permanent employees are not eligible. Shortlisted applicants present to an expert committee. Queries: Dr. Vandana Singh, CSRI Division, vandana.singh@nic.in."
   }
  ]
 }
