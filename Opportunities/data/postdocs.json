@@ -588,7 +588,8 @@
    "notes": "Biosensor and lab-on-a-chip development for biomedical, environmental and food applications; the advert asks for a CV in English and a cover letter.",
    "unread_count": 3,
    "status_note": "Source page could not be read on 2026-12-25 (HTTPError); kept because this listing was added by hand.",
-   "curated": true
+   "curated": true,
+   "card_note": "Alfaisal's careers site is on a holding page while it is upgraded, so the advert cannot be opened right now. Check the role is still open before applying."
   },
   {
    "id": "mpi-ab-nematode-sociality-2027",
@@ -694,14 +695,13 @@
    "added": "2026-12-25",
    "status": "open",
    "source": "Umeå University - own open positions page",
-   "source_url": "https://pprod-dxp.www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
-   "application_url": "https://pprod-dxp.www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
+   "source_url": "https://www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
+   "application_url": "https://www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
    "employer_url": "https://www.umu.se/en/",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "verification": "verified",
    "notes": "Joint Nordic EMBL Partnership postdoc between Umeå and the van Aalten lab at DANDRITE; applications close 31 January 2027.",
-   "unread_count": 2,
-   "status_note": "Source page could not be read on 2026-12-25 (URLError); kept because it was read on an earlier run."
+   "unread_count": 0
   },
   {
    "id": "freiburg-flag-postdoc-2027",

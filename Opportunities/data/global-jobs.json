@@ -291,7 +291,8 @@
    "verification": "verified",
    "notes": "",
    "unread_count": 1,
-   "status_note": "Source page could not be read on 2026-12-25 (HTTPError); kept because it was read on an earlier run."
+   "status_note": "The whole jobs.cam.ac.uk host is down on 2026-12-25 and 2026-12-26; kept, the URL is not at fault.",
+   "curated": true
   },
   {
    "id": "ja-dts151",
