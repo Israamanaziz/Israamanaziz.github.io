@@ -36,7 +36,9 @@
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190527",
    "last_verified": "2026-12-26",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "ja-dua235",
@@ -254,8 +256,8 @@
    "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": "",
-   "unread_count": 1,
-   "status_note": "Source page could not be read on 2026-12-26 (TimeoutError); kept because it was read on an earlier run."
+   "unread_count": 2,
+   "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "ja-dty218",
@@ -292,7 +294,7 @@
    "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": "",
-   "unread_count": 2,
+   "unread_count": 3,
    "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because this listing was added by hand.",
    "curated": true
   },
@@ -434,7 +436,9 @@
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=189246",
    "last_verified": "2026-12-26",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "ja-dtw716",
@@ -615,7 +619,7 @@
    "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": "",
-   "unread_count": 1,
+   "unread_count": 2,
    "status_note": "Source page could not be read on 2026-12-26 (TimeoutError); kept because it was read on an earlier run."
   },
   {

@@ -35,7 +35,9 @@
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190477",
    "last_verified": "2026-12-26",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "ja-dtz636",
@@ -106,7 +108,9 @@
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=189539",
    "last_verified": "2026-12-26",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "ja-dtz859",
@@ -141,7 +145,9 @@
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=190544",
    "last_verified": "2026-12-26",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "ja-dtx240",
@@ -175,7 +181,9 @@
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190307",
    "last_verified": "2026-12-26",
    "verification": "verified",
-   "notes": ""
+   "notes": "",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "ja-dtx387",
@@ -586,7 +594,7 @@
    "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": "Biosensor and lab-on-a-chip development for biomedical, environmental and food applications; the advert asks for a CV in English and a cover letter.",
-   "unread_count": 4,
+   "unread_count": 5,
    "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because this listing was added by hand.",
    "curated": true,
    "card_note": "Alfaisal's careers site is on a holding page while it is upgraded, so the advert cannot be opened right now. Check the role is still open before applying."
