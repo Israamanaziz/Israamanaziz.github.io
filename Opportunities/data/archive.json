@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "id": "csmcri-project-associate-i-mmp025302-2026",
@@ -183,6 +183,45 @@
    "verification": "verified",
    "notes": "",
    "status_note": "Deadline passed (2026-12-22); moved to the archive on 2026-12-23."
+  },
+  {
+   "id": "iisertvm-jrf-chromatin-heart-2026",
+   "title": "Junior Research Fellow - 3D chromatin structure and accessibility in heart disease",
+   "organisation": "IISER Thiruvananthapuram",
+   "department": "DBT-funded project on chromatin structure and accessibility in heart disease",
+   "city": "Thiruvananthapuram",
+   "country": "India",
+   "type": "Project position",
+   "contract": "One year, extendable by one more year",
+   "sector": "Institute of national importance",
+   "experience": "2 years research experience (as prescribed by DBT)",
+   "qualification": "M.Sc. in life sciences with two years of research experience, or MVSc / M.Pharm / M.Tech; research experience in bioinformatics (NGS and omic data analysis) or basic machine learning is desirable, and GATE / CSIR-UGC NET is an advantage",
+   "research_areas": [
+    "Chromatin biology",
+    "Genomics",
+    "Bioinformatics"
+   ],
+   "disciplines": [
+    "Genetics and genomics",
+    "Bioinformatics",
+    "Healthcare and clinical"
+   ],
+   "salary": "Rs 37,000 + HRA per month",
+   "funding": "",
+   "visa": "Not applicable - Indian nationals",
+   "deadline": "2026-12-25",
+   "posted": "2026-12-16",
+   "added": "2026-12-20",
+   "status": "closed",
+   "source": "IISER Thiruvananthapuram - openings page",
+   "source_url": "https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-post-of-jrf-on-an-externally-funded-project-three-dimensional-chromatin-structure-and-accessibility-in-heart-disease-insights-for-stratification-outcome-prediction-and-biomarker-discovery",
+   "application_url": "https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-post-of-jrf-on-an-externally-funded-project-three-dimensional-chromatin-structure-and-accessibility-in-heart-disease-insights-for-stratification-outcome-prediction-and-biomarker-discovery",
+   "employer_url": "https://www.iisertvm.ac.in/openings",
+   "last_verified": "2026-12-26",
+   "verification": "verified",
+   "notes": "Send one merged PDF (CV with two referees, statement of purpose under half a page, master's certificates with marks, proof of experience) to nishana@iisertvm.ac.in with the subject line JRF Position, naming the file JRF_DBT_name, by 25 December 2026. Upper age limit 35.",
+   "curated": true,
+   "status_note": "Deadline passed (2026-12-25); moved to the archive on 2026-12-26."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "id": "aganitha-scientist-bioinformatics-computational-biology-2026",
@@ -30,7 +30,7 @@
    "source_url": "https://www.aganitha.ai/careers/scientist-bioinformatics-computational-biology/",
    "application_url": "https://www.aganitha.ai/careers/scientist-bioinformatics-computational-biology/",
    "employer_url": "https://www.aganitha.ai/careers/",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "verification": "verified",
    "notes": "Industry role at a Hyderabad in-silico biopharma company: AI and computational models for target discovery, antibody engineering, RNA design and viral-vector optimisation, working on single-cell multi-omics, whole-genome sequencing and proteogenomics data. The advert asks for PhD or postdoc candidates and gives no closing date; the Apply Here link on the page opens the application form.",
    "curated": true,
@@ -67,7 +67,7 @@
    "source_url": "https://jobs.smartrecruiters.com/Eurofins/744000111880313",
    "application_url": "https://jobs.smartrecruiters.com/Eurofins/744000111880313",
    "employer_url": "https://jobs.smartrecruiters.com/Eurofins",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "verification": "verified",
    "notes": "Mid-level bioinformatics role in Bengaluru: building and optimising workflows for Oxford Nanopore, NGS and Sanger sequencing data, quality control, alignment, variant calling and annotation, and technical support to customers. The advert asks for an MCA or a bachelor's in engineering or computer science or equivalent, and gives no closing date; the posting has been listed since 27 February 2026.",
    "disciplines": [
@@ -108,7 +108,7 @@
    "source_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/stemcell-16-12-26.pdf",
    "application_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/stemcell-16-12-26.pdf",
    "employer_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/stemcell-16-12-26.pdf",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "verification": "verified",
    "notes": "ICMR project on small extracellular vesicles as theranostic tools in Indian children aged 1.5-6 years with autism spectrum disorder. Principal investigator: Dr. Sujata Mohanty.",
    "curated": true
@@ -146,7 +146,7 @@
    "source_url": "https://uohyd.ac.in/careers-uoh/files/postings/12050.pdf",
    "application_url": "https://uohyd.ac.in/careers-uoh/files/postings/12050.pdf",
    "employer_url": "https://uohyd.ac.in/careers-uoh/files/postings/12050.pdf",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "verification": "verified",
    "notes": "Work is data analysis, computational modelling and programming (R/Python/Matlab) on clinical data for type 2 diabetes. Advert states 1-2 years of experience and an age limit under 30. Applications by email plus hard copy to the address in the advert."
   },
@@ -186,7 +186,9 @@
    "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": "Walk-in interview on 29 December 2026, reporting 10:00 AM at K. N. Kaul Block, CSIR-NBRI, Rana Pratap Marg, Lucknow. The application form is given out at the venue or can be downloaded from nbri.res.in; bring originals and self-attested copies of every certificate from matriculation onwards. Upper age limit 35.",
-   "curated": true
+   "curated": true,
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-26 (TimeoutError); kept because this listing was added by hand."
   },
   {
    "id": "nbri-pa-i-molecular-biology-2026",
@@ -224,7 +226,9 @@
    "last_verified": "2026-12-25",
    "verification": "verified",
    "notes": "Walk-in interview on 4 January 2027, reporting 10:00 AM at K. N. Kaul Block, CSIR-NBRI, Lucknow. Project looks at the role of calcium/calmodulin-binding transcription activators (CAMTA), GAP-3540. Upper age limit 35.",
-   "curated": true
+   "curated": true,
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-26 (TimeoutError); kept because this listing was added by hand."
   },
   {
    "id": "sjri-pa-i-dbt-aisr-vst-2026",
@@ -258,47 +262,9 @@
    "source_url": "https://www.stjohns.in/research-institute/careers/project-associate-i-dbt-aisr-vst-project",
    "application_url": "https://www.stjohns.in/research-institute/careers/project-associate-i-dbt-aisr-vst-project",
    "employer_url": "https://www.stjohns.in/research-institute/careers/",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "verification": "verified",
    "notes": "Computational profiling and quality characterisation of virus-specific T-cell therapies, working on single-cell transcriptomic and immunophenotyping data. Email a cover letter and CV with three references to yashashwini@sjri.res.in and vasista.k@sjri.res.in, copied to hr@sjri.res.in, by 6 January 2027. Tentative joining 16 January 2027; Kannada and English preferred.",
-   "curated": true
-  },
-  {
-   "id": "iisertvm-jrf-chromatin-heart-2026",
-   "title": "Junior Research Fellow - 3D chromatin structure and accessibility in heart disease",
-   "organisation": "IISER Thiruvananthapuram",
-   "department": "DBT-funded project on chromatin structure and accessibility in heart disease",
-   "city": "Thiruvananthapuram",
-   "country": "India",
-   "type": "Project position",
-   "contract": "One year, extendable by one more year",
-   "sector": "Institute of national importance",
-   "experience": "2 years research experience (as prescribed by DBT)",
-   "qualification": "M.Sc. in life sciences with two years of research experience, or MVSc / M.Pharm / M.Tech; research experience in bioinformatics (NGS and omic data analysis) or basic machine learning is desirable, and GATE / CSIR-UGC NET is an advantage",
-   "research_areas": [
-    "Chromatin biology",
-    "Genomics",
-    "Bioinformatics"
-   ],
-   "disciplines": [
-    "Genetics and genomics",
-    "Bioinformatics",
-    "Healthcare and clinical"
-   ],
-   "salary": "Rs 37,000 + HRA per month",
-   "funding": "",
-   "visa": "Not applicable - Indian nationals",
-   "deadline": "2026-12-25",
-   "posted": "2026-12-16",
-   "added": "2026-12-20",
-   "status": "open",
-   "source": "IISER Thiruvananthapuram - openings page",
-   "source_url": "https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-post-of-jrf-on-an-externally-funded-project-three-dimensional-chromatin-structure-and-accessibility-in-heart-disease-insights-for-stratification-outcome-prediction-and-biomarker-discovery",
-   "application_url": "https://www.iisertvm.ac.in/openings/read/openings-recruitment-for-the-post-of-jrf-on-an-externally-funded-project-three-dimensional-chromatin-structure-and-accessibility-in-heart-disease-insights-for-stratification-outcome-prediction-and-biomarker-discovery",
-   "employer_url": "https://www.iisertvm.ac.in/openings",
-   "last_verified": "2026-12-25",
-   "verification": "verified",
-   "notes": "Send one merged PDF (CV with two referees, statement of purpose under half a page, master's certificates with marks, proof of experience) to nishana@iisertvm.ac.in with the subject line JRF Position, naming the file JRF_DBT_name, by 25 December 2026. Upper age limit 35.",
    "curated": true
   },
   {
@@ -332,7 +298,7 @@
    "source_url": "https://www.iitdh.ac.in/other-recruitments",
    "application_url": "https://www.iitdh.ac.in/other-recruitments",
    "employer_url": "https://www.iitdh.ac.in/other-recruitments",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "verification": "verified",
    "notes": "Rolling advertisement IITDH/PS/Rec/01/2026-2027: no last date, applications stay valid for 180 days and must be updated on the portal to stay in the pool. Posts are filled as projects need them; shortlisted candidates are called for an interview. The application form is linked from the institute's Other Recruitment page. Queries: recruit.rndprojectstaff@iitdh.ac.in. The same page currently carries a BSBE Project Assistant post under Dr Badri Nath Dubey (DBT-RRF), closing 25 December 2026.",
    "curated": true

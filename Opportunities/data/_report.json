@@ -1,6 +1,21 @@
 {
- "date": "2026-12-25",
- "new": [],
+ "date": "2026-12-26",
+ "new": [
+  {
+   "title": "Postdoctoral position in de novo antibody and protein binder design",
+   "organisation": "Lunds universitet",
+   "deadline": "2027-01-06",
+   "file": "postdocs.json",
+   "source": "EURAXESS - confirmed on the organisation's own page"
+  },
+  {
+   "title": "Postdoc (f/m/x) in Epigenetics",
+   "organisation": "Helmholtz Zentrum München - Deutsches Forschungszentrum für Gesundheit und Umwelt",
+   "deadline": "2027-02-28",
+   "file": "postdocs.json",
+   "source": "EURAXESS - confirmed on the organisation's own page"
+  }
+ ],
  "updated": [
   {
    "id": "hy-1378063457",
@@ -60,7 +75,7 @@
   }
  ],
  "merged": [],
- "verified": 118,
+ "verified": 114,
  "failed": [
   {
    "id": "ja-dty218",
@@ -68,14 +83,34 @@
    "error": "HTTP Error 500: Internal Server Error"
   },
   {
-   "id": "umu-norpod-fungal-pathogenicity-2027",
-   "url": "https://pprod-dxp.www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
-   "error": "<urlopen error [Errno -2] Name or service not known>"
+   "id": "nbri-pa-i-plant-genetic-resource-2026",
+   "url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
+   "error": "The read operation timed out"
+  },
+  {
+   "id": "nbri-pa-i-molecular-biology-2026",
+   "url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
+   "error": "The read operation timed out"
+  },
+  {
+   "id": "ja-dtw275",
+   "url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=120513",
+   "error": "The read operation timed out"
   },
   {
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
    "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "id": "ja-dty849",
+   "url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=121333",
+   "error": "The read operation timed out"
+  },
+  {
+   "id": "csir-nbri-pg-training",
+   "url": "https://www.nbri.res.in/en/38/100/P-G-Training",
+   "error": "The read operation timed out"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -364,12 +399,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
+   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
+   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -384,12 +419,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
+   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
+   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -414,17 +449,17 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTX387/postdoctoral-research-associate-in-psychiatric-genetics",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTL154/phd-studentship-functional-genomic-characterisation-of-genetic-risk-for-diabetic-neuropathy-using-human-stem-cell-models",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTX387/postdoctoral-research-associate-in-psychiatric-genetics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -636,9 +671,22 @@
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX426/senior-technician",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "url": "https://www.nbri.res.in/",
+   "error": "The read operation timed out"
+  },
+  {
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "error": "<urlopen error timed out>"
   }
  ],
- "archived": [],
+ "archived": [
+  {
+   "title": "Junior Research Fellow - 3D chromatin structure and accessibility in heart disease",
+   "deadline": "2026-12-25"
+  }
+ ],
  "closing_soon": [
   {
    "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
@@ -647,10 +695,6 @@
   {
    "title": "Project Associate-I - plant genetic resources and improvement",
    "deadline": "2026-12-29"
-  },
-  {
-   "title": "Junior Research Fellow - 3D chromatin structure and accessibility in heart disease",
-   "deadline": "2026-12-25"
   },
   {
    "title": "Research Scientist - Environmental Health in Arid Regions",
@@ -679,15 +723,11 @@
  ],
  "watch_changes": [
   {
-   "url": "https://admissions.kaust.edu.sa/study/internships",
-   "note": "Application period stated but not readable; check the closing date by hand."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
    "note": "Page content changed since the last check - read it for new postings."
   },
   {
-   "url": "https://www.nbri.res.in/",
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
    "note": "Page content changed since the last check - read it for new postings."
   }
  ],
@@ -701,10 +741,10 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 0,
-   "fresh": 0,
-   "leads": 0,
-   "published": 0,
+   "scanned": 19,
+   "fresh": 19,
+   "leads": 2,
+   "published": 2,
    "queued": 0
   },
   {
