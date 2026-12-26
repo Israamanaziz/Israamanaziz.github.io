@@ -60,57 +60,17 @@
   }
  ],
  "merged": [],
- "verified": 112,
+ "verified": 121,
  "failed": [
-  {
-   "id": "ja-dtz132",
-   "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=189246",
-   "error": "HTTP Error 403: Forbidden"
-  },
   {
    "id": "ja-dty218",
    "url": "http://www.jobs.cam.ac.uk/job/58102",
    "error": "HTTP Error 500: Internal Server Error"
   },
   {
-   "id": "ja-dtz830",
-   "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190527",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "id": "ja-dtw275",
-   "url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=120513",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "id": "ja-dty849",
-   "url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=121333",
-   "error": "The read operation timed out"
-  },
-  {
-   "id": "ja-dtu013",
-   "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=189539",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "id": "ja-dtz859",
-   "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=190544",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "id": "ja-dtx240",
-   "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190307",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
    "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "id": "ja-dtz130",
-   "url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190477",
-   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -673,7 +633,7 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "url": "https://surge.iitk.ac.in/",
    "error": "<urlopen error timed out>"
   }
  ],
@@ -684,8 +644,8 @@
    "deadline": "2026-12-30"
   },
   {
-   "title": "Project Associate-I - plant genetic resources and improvement",
-   "deadline": "2026-12-29"
+   "title": "Project Associate-I - plant survey and ethnobotany (12 posts)",
+   "deadline": "2026-12-28"
   },
   {
    "title": "Research Scientist - Environmental Health in Arid Regions",
