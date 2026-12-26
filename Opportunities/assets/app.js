@@ -246,6 +246,8 @@
     art.appendChild(badges);
 
     art.appendChild(el("div", "deadline", "Deadline: " + fmtDate(item.deadline)));
+    // A short line for a listing whose own advert cannot be opened right now.
+    if (item.card_note) art.appendChild(el("div", "cardnote", item.card_note));
 
     var det = el("details", "details");
     det.appendChild(el("summary", null, "Details"));
@@ -330,7 +332,8 @@
 
     var hay = words([item.title, item.organisation, item.department, item.city, item.country,
       item.type, item.sector, item.experience, item.qualification,
-      (item.research_areas || []).join(" "), disciplinesOf(item).join(" "), item.notes].join(" "));
+      (item.research_areas || []).join(" "), disciplinesOf(item).join(" "), item.notes,
+      item.card_note].join(" "));
 
     return query.split(" ").every(function (w) {
       if (COUNTRY_ALIASES[w]) return country === COUNTRY_ALIASES[w];

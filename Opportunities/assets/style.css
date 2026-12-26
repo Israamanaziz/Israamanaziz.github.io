@@ -361,6 +361,7 @@ main.home { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 3.5rem; }
 
 /* ---- Deadline and details ---- */
 .deadline { font-size: 0.88rem; color: var(--soft); }
+.item .cardnote { font-size: 0.85rem; color: var(--muted); margin: 0.35rem 0 0; max-width: 62ch; }
 .deadline strong { color: var(--ink); font-weight: 650; }
 .details { margin-top: 0.5rem; font-size: 0.88rem; color: var(--muted); }
 .details summary { cursor: pointer; color: var(--accent); font-size: 0.85rem; padding: 0.15rem 0; }
