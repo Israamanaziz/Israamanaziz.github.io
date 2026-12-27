@@ -631,14 +631,6 @@
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTU019/microstructural-statistics-for-green-steel-efficient-predictions-under-compositional-uncertainty",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "url": "https://surge.iitk.ac.in/",
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "HTTP Error 403: Forbidden"
   }
  ],
  "archived": [],
