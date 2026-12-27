@@ -60,12 +60,17 @@
   }
  ],
  "merged": [],
- "verified": 122,
+ "verified": 121,
  "failed": [
   {
    "id": "ja-dty218",
    "url": "http://www.jobs.cam.ac.uk/job/58102",
    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+   "id": "alfaisal-postdoc-biosensors",
+   "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
+   "error": "<urlopen error timed out>"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -630,6 +635,10 @@
   {
    "url": "https://surge.iitk.ac.in/",
    "error": "<urlopen error timed out>"
+  },
+  {
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "error": "HTTP Error 403: Forbidden"
   }
  ],
  "archived": [],
@@ -687,14 +696,6 @@
   {
    "url": "https://admissions.kaust.edu.sa/study/internships",
    "note": "Application period stated but not readable; check the closing date by hand."
-  },
-  {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
   },
   {
    "url": "https://www.nbri.res.in/",

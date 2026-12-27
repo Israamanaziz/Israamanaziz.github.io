@@ -590,9 +590,10 @@
    "last_verified": "2026-12-27",
    "verification": "verified",
    "notes": "Biosensor and lab-on-a-chip development for biomedical, environmental and food applications; the advert asks for a CV in English and a cover letter.",
-   "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because this listing was added by hand.",
+   "status_note": "Source page could not be read on 2026-12-27 (URLError); kept because this listing was added by hand.",
    "curated": true,
-   "card_note": "Alfaisal's careers site is on a holding page while it is upgraded, so the advert cannot be opened right now. Check the role is still open before applying."
+   "card_note": "Alfaisal's careers site is on a holding page while it is upgraded, so the advert cannot be opened right now. Check the role is still open before applying.",
+   "unread_count": 1
   },
   {
    "id": "mpi-ab-nematode-sociality-2027",
