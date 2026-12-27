@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "new": [],
  "updated": [
   {
@@ -60,17 +60,12 @@
   }
  ],
  "merged": [],
- "verified": 121,
+ "verified": 122,
  "failed": [
   {
    "id": "ja-dty218",
    "url": "http://www.jobs.cam.ac.uk/job/58102",
    "error": "HTTP Error 500: Internal Server Error"
-  },
-  {
-   "id": "alfaisal-postdoc-biosensors",
-   "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
-   "error": "HTTP Error 404: Not Found"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -164,12 +159,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB367/phd-studentship-primed-for-symbiosis-how-nitrogen-shapes-root-cell-competence-for-nodulation-in-legumes",
+   "url": "https://www.jobs.ac.uk/job/DUB475/research-associate-bornelv-group-fixed-term",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB475/research-associate-bornelv-group-fixed-term",
+   "url": "https://www.jobs.ac.uk/job/DUB367/phd-studentship-primed-for-symbiosis-how-nitrogen-shapes-root-cell-competence-for-nodulation-in-legumes",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -249,12 +244,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTY295/senior-research-fellow-in-functional-genomics-and-sepsis-biology",
+   "url": "https://www.jobs.ac.uk/job/DTZ468/phd-studentship-amorphous-computation-for-bioprogrammable-materials",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTZ468/phd-studentship-amorphous-computation-for-bioprogrammable-materials",
+   "url": "https://www.jobs.ac.uk/job/DTY295/senior-research-fellow-in-functional-genomics-and-sepsis-biology",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -304,17 +299,17 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTU755/tenure-track-assistant-professor-in-chemistry",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX828/postdoctoral-fellow-bull-lab",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTW831/epsrc-dla-studentship-ai-driven-design-of-robust-genetic-circuits",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DUB461/postdoctoral-fellow",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -364,12 +359,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
+   "url": "https://www.jobs.ac.uk/job/DTW170/research-assistant-rare-disease-functional-genomics-temporary-22-months",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTW170/research-assistant-rare-disease-functional-genomics-temporary-22-months",
+   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -629,7 +624,7 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTX426/senior-technician",
+   "url": "https://www.jobs.ac.uk/job/DTU019/microstructural-statistics-for-green-steel-efficient-predictions-under-compositional-uncertainty",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -646,6 +641,22 @@
   {
    "title": "Project Associate-I - plant survey and ethnobotany (12 posts)",
    "deadline": "2026-12-28"
+  },
+  {
+   "title": "Research Fellow - Immunology and Immunotherapy",
+   "deadline": "2027-01-03"
+  },
+  {
+   "title": "Research Assistant in Functional Genomics (Candida auris)",
+   "deadline": "2027-01-03"
+  },
+  {
+   "title": "Research Assistant/Associate",
+   "deadline": "2027-01-03"
+  },
+  {
+   "title": "Research Associate (Commercialisation of Vaccines for Plants)",
+   "deadline": "2027-01-03"
   },
   {
    "title": "Research Scientist - Environmental Health in Arid Regions",
@@ -676,6 +687,14 @@
   {
    "url": "https://admissions.kaust.edu.sa/study/internships",
    "note": "Application period stated but not readable; check the closing date by hand."
+  },
+  {
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
   },
   {
    "url": "https://www.nbri.res.in/",
