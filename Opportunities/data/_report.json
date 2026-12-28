@@ -707,10 +707,6 @@
  ],
  "watch_changes": [
   {
-   "url": "https://admissions.kaust.edu.sa/study/internships",
-   "note": "Application period stated but not readable; check the closing date by hand."
-  },
-  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
