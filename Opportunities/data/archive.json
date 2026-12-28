@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "id": "csmcri-project-associate-i-mmp025302-2026",
@@ -222,6 +222,41 @@
    "notes": "Send one merged PDF (CV with two referees, statement of purpose under half a page, master's certificates with marks, proof of experience) to nishana@iisertvm.ac.in with the subject line JRF Position, naming the file JRF_DBT_name, by 25 December 2026. Upper age limit 35.",
    "curated": true,
    "status_note": "Deadline passed (2026-12-25); moved to the archive on 2026-12-26."
+  },
+  {
+   "id": "hy-1378063457",
+   "title": "Doctoral Researcher in Molecular Biology of Transcription",
+   "organisation": "University of Helsinki",
+   "department": "Faculty of Medicine",
+   "city": "Helsinki",
+   "country": "Finland",
+   "type": "PhD position",
+   "contract": "Fixed term",
+   "sector": "Academic / university",
+   "experience": "PhD applicant",
+   "qualification": "See advert",
+   "research_areas": [
+    "Molecular biology"
+   ],
+   "disciplines": [
+    "Genetics and genomics",
+    "Biochemistry"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-27",
+   "posted": "",
+   "added": "2026-12-23",
+   "status": "closed",
+   "source": "University of Helsinki - official open positions",
+   "source_url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-in-Molecular-Biology-of-Transcription/1378063457/",
+   "application_url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-in-Molecular-Biology-of-Transcription/1378063457/",
+   "employer_url": "https://www.helsinki.fi/en/about-us/careers/open-positions",
+   "last_verified": "2026-12-28",
+   "verification": "verified",
+   "notes": "",
+   "status_note": "Deadline passed (2026-12-27); moved to the archive on 2026-12-28."
   }
  ]
 }

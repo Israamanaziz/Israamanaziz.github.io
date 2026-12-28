@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "id": "ja-dtu736",
@@ -347,6 +347,39 @@
    "verification": "verified",
    "notes": "Applications open on 4 January 2027 at 10:00 Hong Kong time and close on 3 February 2027 at 17:00, with a HK$300 application fee. The programme runs from 31 May to 6 August 2027, and the first two weeks can be done online.",
    "status_note": "Not shown: source page could not be read on 2026-12-25."
+  },
+  {
+   "id": "eu-490496",
+   "title": "Dean of the Faculty of Pharmacy from the Wroclaw Medical University on December 28, 2026 announces a competition for the position of the head in the Division of Pharmaceutical Biotechnology",
+   "organisation": "Faculty of Pharmacy of Wroclaw Medical University",
+   "department": "Pharmacological sciences » Pharmacy",
+   "city": "Wroclaw",
+   "country": "Poland",
+   "type": "Full-time",
+   "contract": "Permanent",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [
+    "Pharmacological sciences » Pharmacy"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-27",
+   "posted": "",
+   "added": "2026-12-28",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490496",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490496",
+   "employer_url": "",
+   "last_verified": "2026-12-28",
+   "verification": "awaiting verification",
+   "notes": "Found on EURAXESS (offer 490496); not yet confirmed on the organisation's own website, so not shown on the board.",
+   "disciplines": [
+    "Life sciences"
+   ]
   }
  ]
 }

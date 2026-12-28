@@ -1,14 +1,15 @@
 {
- "date": "2026-12-27",
- "new": [],
- "updated": [
+ "date": "2026-12-28",
+ "new": [
   {
-   "id": "hy-1378063457",
+   "title": "PhD Position in Liver Regeneration",
+   "organisation": "VIB",
+   "deadline": "2027-03-15",
    "file": "phd.json",
-   "title": "Doctoral Researcher in Molecular Biology of Transcription",
-   "organisation": "University of Helsinki",
-   "fields": []
-  },
+   "source": "EURAXESS - confirmed on the organisation's own page"
+  }
+ ],
+ "updated": [
   {
    "id": "hy-1378045257",
    "file": "phd.json",
@@ -164,12 +165,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB475/research-associate-bornelv-group-fixed-term",
+   "url": "https://www.jobs.ac.uk/job/DUB367/phd-studentship-primed-for-symbiosis-how-nitrogen-shapes-root-cell-competence-for-nodulation-in-legumes",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB367/phd-studentship-primed-for-symbiosis-how-nitrogen-shapes-root-cell-competence-for-nodulation-in-legumes",
+   "url": "https://www.jobs.ac.uk/job/DUB475/research-associate-bornelv-group-fixed-term",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -359,6 +360,11 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
@@ -369,22 +375,17 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTN274/phd-studentship-historical-genomics-of-the-declining-red-squirrel-in-britain",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
+   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
+   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -439,7 +440,7 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB464/research-assistant-research-associate-fixed-term",
+   "url": "https://www.jobs.ac.uk/job/DTL151/phd-studentship-dissecting-metabolic-heterogeneity-in-severe-mental-illness-through-genetic-clustering-and-single-cell-functional-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -539,12 +540,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB709/phd-studentship-underpinning-knowledge-to-test-and-inform-bracken-control-strategies",
+   "url": "https://www.jobs.ac.uk/job/DUB367/phd-studentship-primed-for-symbiosis-how-nitrogen-shapes-root-cell-competence-for-nodulation-in-legumes",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB367/phd-studentship-primed-for-symbiosis-how-nitrogen-shapes-root-cell-competence-for-nodulation-in-legumes",
+   "url": "https://www.jobs.ac.uk/job/DUB709/phd-studentship-underpinning-knowledge-to-test-and-inform-bracken-control-strategies",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -633,7 +634,12 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   }
  ],
- "archived": [],
+ "archived": [
+  {
+   "title": "Doctoral Researcher in Molecular Biology of Transcription",
+   "deadline": "2026-12-27"
+  }
+ ],
  "closing_soon": [
   {
    "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
@@ -644,8 +650,32 @@
    "deadline": "2026-12-28"
   },
   {
+   "title": "Project Associate-I - plant genetic resources and improvement",
+   "deadline": "2027-01-04"
+  },
+  {
+   "title": "Project Associate-I - molecular biology and biotechnology (CAMTA transcription factors)",
+   "deadline": "2027-01-04"
+  },
+  {
+   "title": "Research Associate – BBSRC DrEAMTiME (865184)",
+   "deadline": "2027-01-04"
+  },
+  {
    "title": "Research Fellow - Immunology and Immunotherapy",
    "deadline": "2027-01-03"
+  },
+  {
+   "title": "Research Fellow - Cancer and Genomics",
+   "deadline": "2027-01-04"
+  },
+  {
+   "title": "Computational Biology Research Software Engineer",
+   "deadline": "2027-01-04"
+  },
+  {
+   "title": "Research Assistant in Cancer Vaccine Epitope Discovery & Future mRNA Manufacturing",
+   "deadline": "2027-01-04"
   },
   {
    "title": "Research Assistant in Functional Genomics (Candida auris)",
@@ -664,12 +694,16 @@
    "deadline": "2027-01-01"
   },
   {
-   "title": "Doctoral Researcher in Molecular Biology of Transcription",
-   "deadline": "2026-12-27"
-  },
-  {
    "title": "Doctoral Researcher, tree ecophysiology",
    "deadline": "2026-12-31"
+  },
+  {
+   "title": "Postdoctoral Research Associate",
+   "deadline": "2027-01-04"
+  },
+  {
+   "title": "Postdoctoral Scientist (Machine Learning)",
+   "deadline": "2027-01-04"
   },
   {
    "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
@@ -690,25 +724,44 @@
    "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://uohyd.ac.in/careers-uoh/",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
  ],
- "leads": [],
+ "leads": [
+  {
+   "title": "Dean of the Faculty of Pharmacy from the Wroclaw Medical University on December 28, 2026 announces a competition for the position of the head in the Division of Pharmaceutical Biotechnology",
+   "organisation": "Faculty of Pharmacy of Wroclaw Medical University",
+   "deadline": "2027-01-27",
+   "url": "https://euraxess.ec.europa.eu/jobs/490496"
+  }
+ ],
  "sources": [
   {
    "source": "University of Helsinki open positions",
-   "scanned": 23,
-   "leads": 8,
+   "scanned": 22,
+   "leads": 7,
    "published": 0
   },
   {
    "source": "EURAXESS",
-   "scanned": 0,
-   "fresh": 0,
-   "leads": 0,
-   "published": 0,
-   "queued": 0
+   "scanned": 49,
+   "fresh": 49,
+   "leads": 2,
+   "published": 1,
+   "queued": 1
   },
   {
    "source": "Eurofins (India, industry)",
