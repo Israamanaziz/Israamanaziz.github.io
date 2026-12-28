@@ -1,14 +1,6 @@
 {
  "date": "2026-12-28",
- "new": [
-  {
-   "title": "PhD Position in Liver Regeneration",
-   "organisation": "VIB",
-   "deadline": "2027-03-15",
-   "file": "phd.json",
-   "source": "EURAXESS - confirmed on the organisation's own page"
-  }
- ],
+ "new": [],
  "updated": [
   {
    "id": "hy-1378045257",
@@ -634,12 +626,7 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   }
  ],
- "archived": [
-  {
-   "title": "Doctoral Researcher in Molecular Biology of Transcription",
-   "deadline": "2026-12-27"
-  }
- ],
+ "archived": [],
  "closing_soon": [
   {
    "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
@@ -724,30 +711,11 @@
    "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://uohyd.ac.in/careers-uoh/",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
  ],
- "leads": [
-  {
-   "title": "Dean of the Faculty of Pharmacy from the Wroclaw Medical University on December 28, 2026 announces a competition for the position of the head in the Division of Pharmaceutical Biotechnology",
-   "organisation": "Faculty of Pharmacy of Wroclaw Medical University",
-   "deadline": "2027-01-27",
-   "url": "https://euraxess.ec.europa.eu/jobs/490496"
-  }
- ],
+ "leads": [],
  "sources": [
   {
    "source": "University of Helsinki open positions",
@@ -757,11 +725,11 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 49,
-   "fresh": 49,
-   "leads": 2,
-   "published": 1,
-   "queued": 1
+   "scanned": 0,
+   "fresh": 0,
+   "leads": 0,
+   "published": 0,
+   "queued": 0
   },
   {
    "source": "Eurofins (India, industry)",
