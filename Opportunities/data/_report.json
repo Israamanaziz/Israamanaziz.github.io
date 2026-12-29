@@ -53,21 +53,11 @@
   }
  ],
  "merged": [],
- "verified": 119,
+ "verified": 121,
  "failed": [
   {
    "id": "eu-490447",
    "url": "https://euraxess.ec.europa.eu/jobs/490447",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "eu-490450",
-   "url": "https://euraxess.ec.europa.eu/jobs/490450",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "eu-490605",
-   "url": "https://euraxess.ec.europa.eu/jobs/490605",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -774,8 +764,8 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 3,
-   "fresh": 3,
+   "scanned": 0,
+   "fresh": 0,
    "leads": 0,
    "published": 0,
    "queued": 0
