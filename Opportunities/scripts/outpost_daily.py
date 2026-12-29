@@ -729,6 +729,42 @@ def confirm_on_employer_site(title, page):
     return ""
 
 
+# EURAXESS lists a "Research Field" taxonomy string, sometimes several of them
+# run together ("Biological sciences Technology » Biotechnology Chemistry » ...").
+# That is not a department, so it is never written into the card's department or
+# research areas. It is mapped onto the board's own field labels instead.
+EU_FIELD_LABELS = (
+    ("bioinformat", "Bioinformatics"),
+    ("computational biolog", "Bioinformatics"),
+    ("machine learning", "AI and ML in biology"),
+    ("microbiolog", "Microbiology"),
+    ("microbiome", "Gut microbiome"),
+    ("botan", "Botany"),
+    ("plant", "Plant biology"),
+    ("zoolog", "Zoology"),
+    ("neuroscien", "Neuroscience"),
+    ("developmental biolog", "Developmental biology"),
+    ("genetic", "Genetics and genomics"),
+    ("genomic", "Genetics and genomics"),
+    ("biochem", "Biochemistry"),
+    ("ecolog", "Ecology"),
+    ("entomolog", "Entomology"),
+    ("physiolog", "Physiology"),
+    ("marine", "Marine biology"),
+    ("medical", "Healthcare and clinical"),
+    ("clinical", "Healthcare and clinical"),
+)
+
+
+def euraxess_disciplines(field):
+    low = (field or "").lower()
+    out = []
+    for key, label in EU_FIELD_LABELS:
+        if key in low and label not in out:
+            out.append(label)
+    return out[:3] or ["Life sciences"]
+
+
 def euraxess_leads(state, stamp, report, docs, seen_urls, pending):
     try:
         listing = get(EURAXESS_SEARCH, BROWSER_UA)
@@ -782,7 +818,7 @@ def euraxess_leads(state, stamp, report, docs, seen_urls, pending):
             "id": "eu-%d" % oid,
             "title": title,
             "organisation": f.get("Organisation/Company") or "Not specified",
-            "department": f.get("Research Field", ""),
+            "department": "",
             "city": f.get("City", ""),
             "country": f.get("Country", ""),
             "type": "PhD position" if doctoral else "Full-time",
@@ -790,7 +826,7 @@ def euraxess_leads(state, stamp, report, docs, seen_urls, pending):
             "sector": "Academic / university",
             "experience": "PhD applicant" if doctoral else "Postdoc",
             "qualification": "See advert",
-            "research_areas": [f.get("Research Field") or "Life sciences"],
+            "research_areas": [],
             "salary": "Not specified",
             "funding": "",
             "visa": "Not specified",
@@ -804,6 +840,7 @@ def euraxess_leads(state, stamp, report, docs, seen_urls, pending):
             "employer_url": employer,
             "last_verified": stamp,
             "verification": "awaiting verification",
+            "disciplines": euraxess_disciplines(f.get("Research Field", "")),
             "notes": "Found on EURAXESS (offer %d); not yet confirmed on the organisation's own website, so not shown on the board." % oid,
         }
         if employer:
