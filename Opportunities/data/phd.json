@@ -1559,16 +1559,18 @@
    "id": "eu-490509",
    "title": "PhD Position in Liver Regeneration",
    "organisation": "VIB",
-   "department": "Biological sciences Technology » Biotechnology Chemistry » Biochemistry Medical sciences",
+   "department": "VIB-UGent Center for Inflammation Research",
    "city": "Gent (Zwijnaarde)",
    "country": "Belgium",
    "type": "PhD position",
    "contract": "Temporary",
    "sector": "Academic / university",
    "experience": "PhD applicant",
-   "qualification": "See advert",
+   "qualification": "Master's degree (or expected) in biomedical sciences, biology, biochemistry, biotechnology, immunology or a related discipline",
    "research_areas": [
-    "Biological sciences Technology » Biotechnology Chemistry » Biochemistry Medical sciences"
+    "Liver regeneration",
+    "Macrophage biology",
+    "Immunology"
    ],
    "salary": "Not specified",
    "funding": "",
@@ -1585,7 +1587,9 @@
    "verification": "verified",
    "notes": "Found on EURAXESS (offer 490509) and confirmed on the organisation's own page https://jobs.vib.be/apply/138876 on 2026-12-28.",
    "disciplines": [
-    "Biochemistry"
+    "Physiology",
+    "Wet lab",
+    "Life sciences"
    ]
   }
  ]
