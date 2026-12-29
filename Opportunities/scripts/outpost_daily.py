@@ -717,6 +717,11 @@ def confirm_on_employer_site(title, page):
     for url in offer_candidates(page)[:4]:
         if not urllib.parse.urlsplit(url).path.strip("/") or url.lower().split("?")[0].endswith(".pdf"):
             continue
+        # A front page or a section landing page can carry a vacancy's headline
+        # without being the advert, so it never counts as the employer's page.
+        last = [x for x in urllib.parse.urlsplit(url).path.split("/") if x][-1]
+        if re.fullmatch(r"(index|default|home|jobs|careers|en|de|fr|it)\.(html?|php|aspx)", last, re.I):
+            continue
         try:
             body = get(url, BROWSER_UA)
         except Exception:
