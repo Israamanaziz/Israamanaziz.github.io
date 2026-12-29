@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "id": "ja-dtu736",
@@ -380,6 +380,68 @@
    "disciplines": [
     "Life sciences"
    ]
+  },
+  {
+   "id": "eu-490647",
+   "title": "Call for a postdoctoral research grant, with one position(s), under the project PRR_ERC_Careers_LP_17966, title ERC_CAREERS_RETAIN_LP(L1249601)",
+   "organisation": "Universidade de Coimbra",
+   "department": "",
+   "city": "Coimbra",
+   "country": "Portugal",
+   "type": "PhD position",
+   "contract": "Temporary",
+   "sector": "Academic / university",
+   "experience": "PhD applicant",
+   "qualification": "See advert",
+   "research_areas": [],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-02-14",
+   "posted": "",
+   "added": "2026-12-29",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490647",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490647",
+   "employer_url": "",
+   "last_verified": "2026-12-29",
+   "verification": "awaiting verification",
+   "disciplines": [
+    "Neuroscience"
+   ],
+   "notes": "Found on EURAXESS (offer 490647); not yet confirmed on the organisation's own website, so not shown on the board."
+  },
+  {
+   "id": "eu-490611",
+   "title": "Design, integration, and validation of components for the evolution of an Internal Developer Platform",
+   "organisation": "ALMA MATER STUDIORUM - UNIVERSITA' DI BOLOGNA - - CENTRO INTERDIP. CIRI ICT",
+   "department": "",
+   "city": "Bologna",
+   "country": "Italy",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-14",
+   "posted": "",
+   "added": "2026-12-29",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490611",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490611",
+   "employer_url": "",
+   "last_verified": "2026-12-29",
+   "verification": "awaiting verification",
+   "disciplines": [
+    "Life sciences"
+   ],
+   "notes": "Found on EURAXESS (offer 490611); not yet confirmed on the organisation's own website, so not shown on the board."
   }
  ]
 }

@@ -1,6 +1,14 @@
 {
- "date": "2026-12-28",
- "new": [],
+ "date": "2026-12-29",
+ "new": [
+  {
+   "title": "Postdoc position in mountain plant ecology",
+   "organisation": "University of Basel",
+   "deadline": "2027-01-21",
+   "file": "postdocs.json",
+   "source": "EURAXESS - confirmed on the organisation's own page"
+  }
+ ],
  "updated": [
   {
    "id": "hy-1378045257",
@@ -53,13 +61,8 @@
   }
  ],
  "merged": [],
- "verified": 121,
+ "verified": 122,
  "failed": [
-  {
-   "id": "ja-dty218",
-   "url": "http://www.jobs.cam.ac.uk/job/58102",
-   "error": "HTTP Error 500: Internal Server Error"
-  },
   {
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
@@ -147,12 +150,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTZ426/british-skin-foundation-bsf-phd-studentship-uncovering-hypoxia-driven-mechanisms-of-tumour-aggressiveness-in-cutaneous-squamous-cell-carcinoma",
+   "url": "https://www.jobs.ac.uk/job/DTL174/phd-studentship-mapping-and-functional-interrogation-of-mitochondrial-dna-modifications-in-parkinsons-disease",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL174/phd-studentship-mapping-and-functional-interrogation-of-mitochondrial-dna-modifications-in-parkinsons-disease",
+   "url": "https://www.jobs.ac.uk/job/DTZ426/british-skin-foundation-bsf-phd-studentship-uncovering-hypoxia-driven-mechanisms-of-tumour-aggressiveness-in-cutaneous-squamous-cell-carcinoma",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -357,12 +360,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
+   "url": "https://www.jobs.ac.uk/job/DTW170/research-assistant-rare-disease-functional-genomics-temporary-22-months",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTW170/research-assistant-rare-disease-functional-genomics-temporary-22-months",
+   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -372,12 +375,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
+   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
+   "url": "https://www.jobs.ac.uk/job/DTL158/phd-studentship-rare-variant-functional-genomics-for-better-understanding-prevention-and-treatment-of-musculoskeletal-disorders",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -432,7 +435,7 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL151/phd-studentship-dissecting-metabolic-heterogeneity-in-severe-mental-illness-through-genetic-clustering-and-single-cell-functional-genomics",
+   "url": "https://www.jobs.ac.uk/job/DUB464/research-assistant-research-associate-fixed-term",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -483,11 +486,6 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTU064/senior-postdoctoral-research-scientist",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -624,17 +622,22 @@
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTU019/microstructural-statistics-for-green-steel-efficient-predictions-under-compositional-uncertainty",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "url": "https://careers.mapmygenome.in/",
+   "error": "HTTP Error 500: Internal Server Error"
   }
  ],
- "archived": [],
+ "archived": [
+  {
+   "title": "Project Associate-I - plant survey and ethnobotany (12 posts)",
+   "deadline": "2026-12-28"
+  }
+ ],
  "closing_soon": [
   {
    "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
    "deadline": "2026-12-30"
-  },
-  {
-   "title": "Project Associate-I - plant survey and ethnobotany (12 posts)",
-   "deadline": "2026-12-28"
   },
   {
    "title": "Project Associate-I - plant genetic resources and improvement",
@@ -643,6 +646,10 @@
   {
    "title": "Project Associate-I - molecular biology and biotechnology (CAMTA transcription factors)",
    "deadline": "2027-01-04"
+  },
+  {
+   "title": "Project staff (rolling) - all departments, incl. Bioscience and Bioengineering",
+   "deadline": "2027-01-05"
   },
   {
    "title": "Research Associate – BBSRC DrEAMTiME (865184)",
@@ -669,6 +676,10 @@
    "deadline": "2027-01-03"
   },
   {
+   "title": "Research Assistant - Rare Disease Functional Genomics - Temporary: 22 months",
+   "deadline": "2027-01-05"
+  },
+  {
    "title": "Research Assistant/Associate",
    "deadline": "2027-01-03"
   },
@@ -677,16 +688,52 @@
    "deadline": "2027-01-03"
   },
   {
+   "title": "Research Assistant - School of Biological Sciences",
+   "deadline": "2027-01-05"
+  },
+  {
    "title": "Research Scientist - Environmental Health in Arid Regions",
    "deadline": "2027-01-01"
+  },
+  {
+   "title": "PhD Studentship: Functional genomic approaches to convergent mechanisms in chromatinopathies",
+   "deadline": "2027-01-05"
+  },
+  {
+   "title": "PhD Studentship: Functional genomics of health and unhealthy fat distribution",
+   "deadline": "2027-01-05"
+  },
+  {
+   "title": "PhD Studentship: Decoding the rules of human gene interaction networks using combinatorial functional genomics",
+   "deadline": "2027-01-05"
+  },
+  {
+   "title": "PhD Studentship: Developing a variant effect predictor for multiple missense variants in the same protein molecule to aid clinical interpretation",
+   "deadline": "2027-01-05"
+  },
+  {
+   "title": "PhD Studentship: Functional genomic characterisation of genetic risk for diabetic neuropathy using human stem cell models",
+   "deadline": "2027-01-05"
+  },
+  {
+   "title": "PhD Studentship: Functional interpretation of human NF1 genetic variation using precision genome editing and in vivo phenotyping",
+   "deadline": "2027-01-05"
   },
   {
    "title": "Doctoral Researcher, tree ecophysiology",
    "deadline": "2026-12-31"
   },
   {
+   "title": "7 fully funded PhD student positions in the computational & experimental plant sciences",
+   "deadline": "2027-01-05"
+  },
+  {
    "title": "Postdoctoral Research Associate",
    "deadline": "2027-01-04"
+  },
+  {
+   "title": "Postdoctoral Research Scientist in Molecular Biology and T-cell Engineering",
+   "deadline": "2027-01-05"
   },
   {
    "title": "Postdoctoral Scientist (Machine Learning)",
@@ -707,11 +754,32 @@
  ],
  "watch_changes": [
   {
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
  ],
- "leads": [],
+ "leads": [
+  {
+   "title": "Call for a postdoctoral research grant, with one position(s), under the project PRR_ERC_Careers_LP_17966, title ERC_CAREERS_RETAIN_LP(L1249601)",
+   "organisation": "Universidade de Coimbra",
+   "deadline": "2027-02-14",
+   "url": "https://euraxess.ec.europa.eu/jobs/490647"
+  },
+  {
+   "title": "Design, integration, and validation of components for the evolution of an Internal Developer Platform",
+   "organisation": "ALMA MATER STUDIORUM - UNIVERSITA' DI BOLOGNA - - CENTRO INTERDIP. CIRI ICT",
+   "deadline": "2027-01-14",
+   "url": "https://euraxess.ec.europa.eu/jobs/490611"
+  }
+ ],
  "sources": [
   {
    "source": "University of Helsinki open positions",
@@ -721,11 +789,11 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 0,
-   "fresh": 0,
-   "leads": 0,
-   "published": 0,
-   "queued": 0
+   "scanned": 54,
+   "fresh": 54,
+   "leads": 3,
+   "published": 1,
+   "queued": 2
   },
   {
    "source": "Eurofins (India, industry)",
