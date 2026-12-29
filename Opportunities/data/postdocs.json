@@ -823,15 +823,19 @@
    "id": "eu-490605",
    "title": "Postdoc position in mountain plant ecology",
    "organisation": "University of Basel",
-   "department": "",
+   "department": "Department of Environmental Sciences, University of Basel",
    "city": "Basel",
    "country": "Switzerland",
    "type": "Full-time",
    "contract": "Temporary",
    "sector": "Academic / university",
    "experience": "Postdoc",
-   "qualification": "See advert",
-   "research_areas": [],
+   "qualification": "PhD, with a research background in mountain plant ecology and several years of research experience",
+   "research_areas": [
+    "Mountain plant ecology",
+    "Ecology",
+    "Environmental science"
+   ],
    "salary": "Not specified",
    "funding": "",
    "visa": "Not specified",
@@ -840,18 +844,17 @@
    "added": "2026-12-29",
    "status": "open",
    "source": "EURAXESS - confirmed on the organisation's own page",
-   "source_url": "https://euraxess.ec.europa.eu/jobs/490605",
-   "application_url": "https://www.unibas.ch/en.html",
-   "employer_url": "https://www.unibas.ch/en.html",
+   "source_url": "https://jobs.unibas.ch/offene-stellen/postdoc-position-in-mountain-plant-ecology/1aff49bb-5b65-4088-a550-564f8347c5f2",
+   "application_url": "https://jobs.unibas.ch/offene-stellen/postdoc-position-in-mountain-plant-ecology/1aff49bb-5b65-4088-a550-564f8347c5f2",
+   "employer_url": "https://jobs.unibas.ch/offene-stellen/postdoc-position-in-mountain-plant-ecology/1aff49bb-5b65-4088-a550-564f8347c5f2",
    "last_verified": "2026-12-29",
    "verification": "verified",
    "disciplines": [
     "Botany",
     "Ecology"
    ],
-   "notes": "Found on EURAXESS (offer 490605) and confirmed on the organisation's own page https://www.unibas.ch/en.html on 2026-12-29.",
-   "unread_count": 1,
-   "status_note": "Source page could not be read on 2026-12-29 (HTTPError); kept because it was read on an earlier run."
+   "notes": "Found on EURAXESS (offer 490605); the advert is on the university's own job portal, which is where applications go. Start April 2027, 100%.",
+   "unread_count": 0
   }
  ]
 }
