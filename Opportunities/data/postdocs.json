@@ -593,7 +593,7 @@
    "status_note": "Source page could not be read on 2026-12-29 (URLError); kept because this listing was added by hand.",
    "curated": true,
    "card_note": "Alfaisal's careers site is on a holding page while it is upgraded, so the advert cannot be opened right now. Check the role is still open before applying.",
-   "unread_count": 6
+   "unread_count": 7
   },
   {
    "id": "mpi-ab-nematode-sociality-2027",
@@ -777,7 +777,9 @@
    "disciplines": [
     "Biochemistry",
     "Wet lab"
-   ]
+   ],
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-29 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "eu-490447",
@@ -813,7 +815,9 @@
    "disciplines": [
     "Genetics and genomics",
     "Wet lab"
-   ]
+   ],
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-29 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "eu-490605",
@@ -845,7 +849,9 @@
     "Botany",
     "Ecology"
    ],
-   "notes": "Found on EURAXESS (offer 490605) and confirmed on the organisation's own page https://www.unibas.ch/en.html on 2026-12-29."
+   "notes": "Found on EURAXESS (offer 490605) and confirmed on the organisation's own page https://www.unibas.ch/en.html on 2026-12-29.",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-29 (HTTPError); kept because it was read on an earlier run."
   }
  ]
 }

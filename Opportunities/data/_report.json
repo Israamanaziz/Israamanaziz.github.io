@@ -1,14 +1,6 @@
 {
  "date": "2026-12-29",
- "new": [
-  {
-   "title": "Postdoc position in mountain plant ecology",
-   "organisation": "University of Basel",
-   "deadline": "2027-01-21",
-   "file": "postdocs.json",
-   "source": "EURAXESS - confirmed on the organisation's own page"
-  }
- ],
+ "new": [],
  "updated": [
   {
    "id": "hy-1378045257",
@@ -61,8 +53,23 @@
   }
  ],
  "merged": [],
- "verified": 122,
+ "verified": 119,
  "failed": [
+  {
+   "id": "eu-490447",
+   "url": "https://euraxess.ec.europa.eu/jobs/490447",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "eu-490450",
+   "url": "https://euraxess.ec.europa.eu/jobs/490450",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "eu-490605",
+   "url": "https://euraxess.ec.europa.eu/jobs/490605",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   {
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
@@ -628,12 +635,7 @@
    "error": "HTTP Error 500: Internal Server Error"
   }
  ],
- "archived": [
-  {
-   "title": "Project Associate-I - plant survey and ethnobotany (12 posts)",
-   "deadline": "2026-12-28"
-  }
- ],
+ "archived": [],
  "closing_soon": [
   {
    "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
@@ -754,32 +756,15 @@
  ],
  "watch_changes": [
   {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
+   "url": "https://admissions.kaust.edu.sa/study/internships",
+   "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
  ],
- "leads": [
-  {
-   "title": "Call for a postdoctoral research grant, with one position(s), under the project PRR_ERC_Careers_LP_17966, title ERC_CAREERS_RETAIN_LP(L1249601)",
-   "organisation": "Universidade de Coimbra",
-   "deadline": "2027-02-14",
-   "url": "https://euraxess.ec.europa.eu/jobs/490647"
-  },
-  {
-   "title": "Design, integration, and validation of components for the evolution of an Internal Developer Platform",
-   "organisation": "ALMA MATER STUDIORUM - UNIVERSITA' DI BOLOGNA - - CENTRO INTERDIP. CIRI ICT",
-   "deadline": "2027-01-14",
-   "url": "https://euraxess.ec.europa.eu/jobs/490611"
-  }
- ],
+ "leads": [],
  "sources": [
   {
    "source": "University of Helsinki open positions",
@@ -789,11 +774,11 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 54,
-   "fresh": 54,
-   "leads": 3,
-   "published": 1,
-   "queued": 2
+   "scanned": 3,
+   "fresh": 3,
+   "leads": 0,
+   "published": 0,
+   "queued": 0
   },
   {
    "source": "Eurofins (India, industry)",
