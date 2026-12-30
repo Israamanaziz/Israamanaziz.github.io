@@ -53,26 +53,11 @@
   }
  ],
  "merged": [],
- "verified": 121,
+ "verified": 124,
  "failed": [
-  {
-   "id": "eu-490707",
-   "url": "https://euraxess.ec.europa.eu/jobs/490707",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "eu-490509",
-   "url": "https://euraxess.ec.europa.eu/jobs/490509",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   {
    "id": "eu-490709",
    "url": "https://euraxess.ec.europa.eu/jobs/490709",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "eu-490447",
-   "url": "https://euraxess.ec.europa.eu/jobs/490447",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -631,10 +616,6 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "<urlopen error timed out>"
-  },
-  {
    "url": "https://careers.mapmygenome.in/",
    "error": "HTTP Error 500: Internal Server Error"
   }
@@ -802,8 +783,8 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 2,
-   "fresh": 2,
+   "scanned": 0,
+   "fresh": 0,
    "leads": 0,
    "published": 0,
    "queued": 0
