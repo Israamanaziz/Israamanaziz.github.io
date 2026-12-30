@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "ja-dtu736",
@@ -442,6 +442,99 @@
     "Life sciences"
    ],
    "notes": "Found on EURAXESS (offer 490611); not yet confirmed on the organisation's own website, so not shown on the board."
+  },
+  {
+   "id": "eu-490730",
+   "title": "Agricultural Sciences",
+   "organisation": "Università degli Studi di Sassari",
+   "department": "",
+   "city": "Sassari",
+   "country": "Italy",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "added": "2026-12-30",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490730",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490730",
+   "employer_url": "",
+   "last_verified": "2026-12-30",
+   "verification": "awaiting verification",
+   "disciplines": [
+    "Botany"
+   ],
+   "notes": "Found on EURAXESS (offer 490730); not yet confirmed on the organisation's own website, so not shown on the board."
+  },
+  {
+   "id": "eu-490729",
+   "title": "Life Sciences and Biotechnologies",
+   "organisation": "Università degli Studi di Sassari",
+   "department": "",
+   "city": "Sassari",
+   "country": "Italy",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-29",
+   "posted": "",
+   "added": "2026-12-30",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490729",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490729",
+   "employer_url": "",
+   "last_verified": "2026-12-30",
+   "verification": "awaiting verification",
+   "disciplines": [
+    "Life sciences"
+   ],
+   "notes": "Found on EURAXESS (offer 490729); not yet confirmed on the organisation's own website, so not shown on the board."
+  },
+  {
+   "id": "eu-490710",
+   "title": "Cognitive Training and Behavioral Flexibility in Alzheimer's Disease",
+   "organisation": "European Commission",
+   "department": "",
+   "city": "-",
+   "country": "Belgium",
+   "type": "Full-time",
+   "contract": "To be defined",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-13",
+   "posted": "",
+   "added": "2026-12-30",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490710",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490710",
+   "employer_url": "",
+   "last_verified": "2026-12-30",
+   "verification": "awaiting verification",
+   "disciplines": [
+    "Neuroscience"
+   ],
+   "notes": "Found on EURAXESS (offer 490710); not yet confirmed on the organisation's own website, so not shown on the board."
   }
  ]
 }
