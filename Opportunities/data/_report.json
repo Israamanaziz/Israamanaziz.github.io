@@ -1,28 +1,6 @@
 {
  "date": "2026-12-30",
- "new": [
-  {
-   "title": "PHD-AI (DOCTORATE NATIONAL) HEALTH AND LIFE SCIENCE AREA - 42nd CYCLE - ACADEMIC YEAR 2026/2027 - 2nd Session",
-   "organisation": "Università Campus Bio-Medico di Roma",
-   "deadline": "2027-01-28",
-   "file": "phd.json",
-   "source": "EURAXESS - confirmed on the organisation's own page"
-  },
-  {
-   "title": "Research Engineer in Advanced Cancer Research",
-   "organisation": "Lunds universitet",
-   "deadline": "2027-01-11",
-   "file": "global-jobs.json",
-   "source": "EURAXESS - confirmed on the organisation's own page"
-  },
-  {
-   "title": "Postdoctoral Researcher in Explainable AI for 3D Histopathology in Colon Cancer",
-   "organisation": "Deutsches Krebsforschungszentrum",
-   "deadline": "2027-01-26",
-   "file": "postdocs.json",
-   "source": "EURAXESS - confirmed on the organisation's own page"
-  }
- ],
+ "new": [],
  "updated": [
   {
    "id": "hy-1378045257",
@@ -75,8 +53,28 @@
   }
  ],
  "merged": [],
- "verified": 122,
+ "verified": 121,
  "failed": [
+  {
+   "id": "eu-490707",
+   "url": "https://euraxess.ec.europa.eu/jobs/490707",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "eu-490509",
+   "url": "https://euraxess.ec.europa.eu/jobs/490509",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "eu-490709",
+   "url": "https://euraxess.ec.europa.eu/jobs/490709",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "eu-490447",
+   "url": "https://euraxess.ec.europa.eu/jobs/490447",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   {
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
@@ -634,7 +632,7 @@
   },
   {
    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "<urlopen error timed out>"
   },
   {
    "url": "https://careers.mapmygenome.in/",
@@ -790,42 +788,11 @@
    "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://uohyd.ac.in/careers-uoh/",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
  ],
- "leads": [
-  {
-   "title": "Agricultural Sciences",
-   "organisation": "Università degli Studi di Sassari",
-   "deadline": "2027-01-29",
-   "url": "https://euraxess.ec.europa.eu/jobs/490730"
-  },
-  {
-   "title": "Life Sciences and Biotechnologies",
-   "organisation": "Università degli Studi di Sassari",
-   "deadline": "2027-01-29",
-   "url": "https://euraxess.ec.europa.eu/jobs/490729"
-  },
-  {
-   "title": "Cognitive Training and Behavioral Flexibility in Alzheimer's Disease",
-   "organisation": "European Commission",
-   "deadline": "2027-01-13",
-   "url": "https://euraxess.ec.europa.eu/jobs/490710"
-  }
- ],
+ "leads": [],
  "sources": [
   {
    "source": "University of Helsinki open positions",
@@ -835,11 +802,11 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 60,
-   "fresh": 60,
-   "leads": 6,
-   "published": 3,
-   "queued": 3
+   "scanned": 2,
+   "fresh": 2,
+   "leads": 0,
+   "published": 0,
+   "queued": 0
   },
   {
    "source": "Eurofins (India, industry)",

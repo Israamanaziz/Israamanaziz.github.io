@@ -1590,7 +1590,9 @@
     "Physiology",
     "Wet lab",
     "Life sciences"
-   ]
+   ],
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-30 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "eu-490709",
@@ -1621,7 +1623,9 @@
    "disciplines": [
     "Healthcare and clinical"
    ],
-   "notes": "Found on EURAXESS (offer 490709) and confirmed on the organisation's own page https://www.unicampus.it/bando/bando-dottorato-di-ricerca-in-intelligenza-artificiale-dottorato-nazionale-area-salute-e-scienze-della-vita-xlii-ciclo/ on 2026-12-30."
+   "notes": "Found on EURAXESS (offer 490709) and confirmed on the organisation's own page https://www.unicampus.it/bando/bando-dottorato-di-ricerca-in-intelligenza-artificiale-dottorato-nazionale-area-salute-e-scienze-della-vita-xlii-ciclo/ on 2026-12-30.",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-30 (HTTPError); kept because it was read on an earlier run."
   }
  ]
 }

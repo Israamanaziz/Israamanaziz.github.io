@@ -593,7 +593,7 @@
    "status_note": "Source page could not be read on 2026-12-30 (URLError); kept because this listing was added by hand.",
    "curated": true,
    "card_note": "Alfaisal's careers site is on a holding page while it is upgraded, so the advert cannot be opened right now. Check the role is still open before applying.",
-   "unread_count": 9
+   "unread_count": 10
   },
   {
    "id": "mpi-ab-nematode-sociality-2027",
@@ -815,7 +815,8 @@
     "Genetics and genomics",
     "Wet lab"
    ],
-   "status_note": "Source page could not be read on 2026-12-29 (HTTPError); kept because it was read on an earlier run."
+   "status_note": "Source page could not be read on 2026-12-30 (HTTPError); kept because it was read on an earlier run.",
+   "unread_count": 1
   },
   {
    "id": "eu-490605",

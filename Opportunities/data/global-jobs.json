@@ -1175,7 +1175,9 @@
    "disciplines": [
     "Healthcare and clinical"
    ],
-   "notes": "Found on EURAXESS (offer 490707) and confirmed on the organisation's own page https://lu.varbi.com/en/what:job/jobID:1006479/type:job/where:39/apply:1 on 2026-12-30."
+   "notes": "Found on EURAXESS (offer 490707) and confirmed on the organisation's own page https://lu.varbi.com/en/what:job/jobID:1006479/type:job/where:39/apply:1 on 2026-12-30.",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2026-12-30 (HTTPError); kept because it was read on an earlier run."
   }
  ]
 }
