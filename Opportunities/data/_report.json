@@ -52,9 +52,38 @@
    "fields": []
   }
  ],
- "merged": [],
- "verified": 123,
+ "merged": [
+  {
+   "kept": "uoh-jrf-pa-systems-computational-biology-2026",
+   "kept_file": "india-jobs.json",
+   "dropped": "uoh-jrf-pa-systems-computational-biology-2026",
+   "dropped_file": "archive.json",
+   "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
+   "fields": []
+  }
+ ],
+ "verified": 133,
  "failed": [
+  {
+   "id": "ntu-ra-bioinformatics-ai-2027",
+   "url": "https://ntu.wd3.myworkdayjobs.com/en-US/Careers/job/Research-Assistant--Bioinformatics-and-AI-_R00026629",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "eu-490509",
+   "url": "https://euraxess.ec.europa.eu/jobs/490509",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "eu-490450",
+   "url": "https://euraxess.ec.europa.eu/jobs/490450",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "eu-490447",
+   "url": "https://euraxess.ec.europa.eu/jobs/490447",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   {
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
@@ -611,16 +640,21 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
    "url": "https://careers.mapmygenome.in/",
    "error": "HTTP Error 500: Internal Server Error"
   }
  ],
- "archived": [],
+ "archived": [
+  {
+   "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
+   "deadline": "2026-12-30"
+  }
+ ],
  "closing_soon": [
+  {
+   "title": "CSIR-CCMB: project posts in muscle mRNA biology and TB immunology (notification 1226/A)",
+   "deadline": "2027-01-04"
+  },
   {
    "title": "Project Associate-I - plant genetic resources and improvement",
    "deadline": "2027-01-04"
@@ -680,6 +714,14 @@
   {
    "title": "Research Scientist - Environmental Health in Arid Regions",
    "deadline": "2027-01-01"
+  },
+  {
+   "title": "PhD: how soil microbial composition shapes carbon cycle feedbacks",
+   "deadline": "2027-01-05"
+  },
+  {
+   "title": "Two PhD positions in quantitative genetics of infectious disease transmission",
+   "deadline": "2027-01-07"
   },
   {
    "title": "Doctoral Researcher (f/m/d), Generative AI in the Sciences (10 positions)",
@@ -744,6 +786,14 @@
   {
    "title": "7 fully funded PhD student positions in the computational & experimental plant sciences",
    "deadline": "2027-01-05"
+  },
+  {
+   "title": "Postdoctoral Researcher, Developmental Biology",
+   "deadline": "2027-01-04"
+  },
+  {
+   "title": "Postdoc in population genomics - adaptation in landrace rye",
+   "deadline": "2027-01-07"
   },
   {
    "title": "Senior Postdoctoral Research Assistant in Bioinformatics",
