@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "id": "ja-dtu736",
@@ -535,6 +535,37 @@
     "Neuroscience"
    ],
    "notes": "Found on EURAXESS (offer 490710); not yet confirmed on the organisation's own website, so not shown on the board."
+  },
+  {
+   "id": "eu-490788",
+   "title": "[AY26-27] Faculty of Health Sciences - Precision Medicine and Health Tech",
+   "organisation": "VIN UNIVERSITY",
+   "department": "",
+   "city": "",
+   "country": "Vietnam",
+   "type": "Full-time",
+   "contract": "Permanent",
+   "sector": "Academic / university",
+   "experience": "Postdoc",
+   "qualification": "See advert",
+   "research_areas": [],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-12-29",
+   "posted": "",
+   "added": "2026-12-31",
+   "status": "open",
+   "source": "EURAXESS",
+   "source_url": "https://euraxess.ec.europa.eu/jobs/490788",
+   "application_url": "https://euraxess.ec.europa.eu/jobs/490788",
+   "employer_url": "",
+   "last_verified": "2026-12-31",
+   "verification": "awaiting verification",
+   "disciplines": [
+    "Healthcare and clinical"
+   ],
+   "notes": "Found on EURAXESS (offer 490788); not yet confirmed on the organisation's own website, so not shown on the board."
   }
  ]
 }

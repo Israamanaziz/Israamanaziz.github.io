@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "id": "csmcri-project-associate-i-mmp025302-2026",
@@ -296,6 +296,44 @@
    "notes": "Twelve posts under GAP-3555 on tribal livelihoods. Desirable: plant and ethnobotanical survey, collection and documentation, taxonomy and identification of medicinal plants, herbarium techniques, and computational or data-management skills. Walk-in interview on 28 December 2026, reporting 10:00 AM at K. N. Kaul Block, CSIR-NBRI, Rana Pratap Marg, Lucknow. The application form is given out at the venue or can be downloaded from nbri.res.in; bring originals and self-attested copies of every certificate from matriculation onwards. Upper age limit 35.",
    "curated": true,
    "status_note": "Deadline passed (2026-12-28); moved to the archive on 2026-12-29."
+  },
+  {
+   "id": "uoh-jrf-pa-systems-computational-biology-2026",
+   "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
+   "organisation": "University of Hyderabad",
+   "department": "Department of Systems and Computational Biology, School of Life Sciences",
+   "city": "Hyderabad",
+   "country": "India",
+   "type": "Project position",
+   "contract": "Temporary, 2 years (extendable subject to review)",
+   "sector": "Central university",
+   "experience": "0-2 years",
+   "qualification": "M.Tech/M.Sc in Bioinformatics, Computational Biology, Systems Biology or Biotechnology, or M.Tech in Biomedical Engineering / AI and data science, with at least 55% marks and NET/GATE",
+   "research_areas": [
+    "Computational biology",
+    "Bioinformatics",
+    "Systems biology",
+    "Diabetes research"
+   ],
+   "disciplines": [
+    "Bioinformatics",
+    "Healthcare and clinical"
+   ],
+   "salary": "Rs 37,200 per month consolidated (including HRA)",
+   "funding": "",
+   "visa": "Not applicable - Indian nationals only",
+   "deadline": "2026-12-30",
+   "posted": "2026-12-15",
+   "added": "2026-12-18",
+   "status": "closed",
+   "source": "University of Hyderabad - official advertisement (PDF)",
+   "source_url": "https://uohyd.ac.in/careers-uoh/files/postings/12050.pdf",
+   "application_url": "https://uohyd.ac.in/careers-uoh/files/postings/12050.pdf",
+   "employer_url": "https://uohyd.ac.in/careers-uoh/files/postings/12050.pdf",
+   "last_verified": "2026-12-31",
+   "verification": "verified",
+   "notes": "Work is data analysis, computational modelling and programming (R/Python/Matlab) on clinical data for type 2 diabetes. Advert states 1-2 years of experience and an age limit under 30. Applications by email plus hard copy to the address in the advert.",
+   "status_note": "Deadline passed (2026-12-30); moved to the archive on 2026-12-31."
   }
  ]
 }
