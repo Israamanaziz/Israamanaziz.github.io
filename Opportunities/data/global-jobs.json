@@ -1145,43 +1145,6 @@
    "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "Supports data-driven reef fisheries research, working with ecological, social and economic datasets."
-  },
-  {
-   "id": "eu-490707",
-   "title": "Research Engineer in Advanced Cancer Research",
-   "organisation": "Lunds universitet",
-   "department": "Department of Experimental Medical Science, Lund University",
-   "city": "Lund",
-   "country": "Sweden",
-   "type": "Full-time",
-   "contract": "Not Applicable",
-   "sector": "Academic / university",
-   "experience": "Not specified",
-   "qualification": "Medical degree with board certification in pathology, plus documented histopathological diagnostic experience",
-   "research_areas": [
-    "Translational cancer research",
-    "Histopathology",
-    "Precision medicine"
-   ],
-   "salary": "Not specified",
-   "funding": "",
-   "visa": "Not specified",
-   "deadline": "2027-01-11",
-   "posted": "",
-   "added": "2026-12-30",
-   "status": "open",
-   "source": "EURAXESS - confirmed on the organisation's own page",
-   "source_url": "https://euraxess.ec.europa.eu/jobs/490707",
-   "application_url": "https://lu.varbi.com/en/what:job/jobID:1006479/type:job/where:39/apply:1",
-   "employer_url": "https://lu.varbi.com/en/what:job/jobID:1006479/type:job/where:39/apply:1",
-   "last_verified": "2026-12-30",
-   "verification": "verified",
-   "disciplines": [
-    "Healthcare and clinical",
-    "Wet lab"
-   ],
-   "notes": "Found on EURAXESS (offer 490707); the advert on Lund's own recruitment system asks for a medical degree with board certification in pathology. Fixed term of three months at 80%, starting 15 February 2027.",
-   "status_note": "Source page could not be read on 2026-12-30 (HTTPError); kept because it was read on an earlier run."
   }
  ]
 }
