@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-31",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "contract": "Full-time",
+   "sector": "Academic / university",
+   "experience": "Not specified",
+   "qualification": "Bachelor's degree in bioinformatics or a related field, with at least three years of relevant experience",
+   "research_areas": [
+    "Bioinformatics",
+    "Artificial intelligence"
+   ],
+   "disciplines": [
+    "Bioinformatics",
+    "AI and ML in biology"
+   ],
+   "salary": "See advert",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "",
+   "posted": "",
+   "added": "2026-12-31",
+   "status": "open",
+   "source": "Nanyang Technological University - official careers portal",
+   "source_url": "https://ntu.wd3.myworkdayjobs.com/en-US/Careers/job/Research-Assistant--Bioinformatics-and-AI-_R00026629",
+   "application_url": "https://ntu.wd3.myworkdayjobs.com/en-US/Careers/job/Research-Assistant--Bioinformatics-and-AI-_R00026629",
+   "employer_url": "https://www.ntu.edu.sg/",
+   "last_verified": "2026-12-31",
+   "verification": "verified",
+   "notes": "No closing date given; the advert also asks the post holder to help train students in the lab.",
+   "id": "ntu-ra-bioinformatics-ai-2027",
+   "title": "Research Assistant (Bioinformatics and AI)",
+   "organisation": "Nanyang Technological University (NTU)",
+   "department": "School of Biological Sciences",
+   "city": "Singapore",
+   "country": "Singapore",
+   "type": "Full-time"
+  },
+  {
+   "contract": "Permanent, full-time",
+   "sector": "Research institute",
+   "experience": "Not specified",
+   "qualification": "See advert: staff scientist level, combining biochemical engineering and data science",
+   "research_areas": [
+    "Generative genomics",
+    "Machine learning for DNA design",
+    "Synthetic biology"
+   ],
+   "disciplines": [
+    "AI and ML in biology",
+    "Genetics and genomics",
+    "Bioinformatics"
+   ],
+   "salary": "GBP 45,700 to 54,900",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-24",
+   "posted": "",
+   "added": "2026-12-31",
+   "status": "open",
+   "source": "Wellcome Sanger Institute - official recruitment portal",
+   "source_url": "https://sanger.wd103.myworkdayjobs.com/en-US/WellcomeSangerInstitute/job/Staff-Scientist---Generative-Genomics_JR104220",
+   "application_url": "https://sanger.wd103.myworkdayjobs.com/en-US/WellcomeSangerInstitute/job/Staff-Scientist---Generative-Genomics_JR104220",
+   "employer_url": "https://www.sanger.ac.uk/",
+   "last_verified": "2026-12-31",
+   "verification": "verified",
+   "notes": "Permanent post working on generative models for DNA, aimed at diagnostics, drug discovery and sustainable chemical manufacturing. Closing date 24 January 2027.",
+   "id": "sanger-generative-genomics-2027",
+   "title": "Staff Scientist - Generative Genomics",
+   "organisation": "Wellcome Sanger Institute",
+   "department": "Generative Genomics",
+   "city": "Hinxton",
+   "country": "United Kingdom",
+   "type": "Full-time"
+  },
+  {
+   "contract": "Full-time, hybrid",
+   "sector": "Research infrastructure",
+   "experience": "Not specified",
+   "qualification": "Bioinformatics experience building computational pipelines in Nextflow, Snakemake or similar, working with microbial genome data",
+   "research_areas": [
+    "Microbial genomics",
+    "Genome annotation",
+    "Computational pipelines"
+   ],
+   "disciplines": [
+    "Bioinformatics",
+    "Microbiology",
+    "Genetics and genomics"
+   ],
+   "salary": "EMBL grade (see advert)",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-11",
+   "posted": "",
+   "added": "2026-12-31",
+   "status": "open",
+   "source": "EMBL - official recruitment portal",
+   "source_url": "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Bioinformatician_JR4343",
+   "application_url": "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Bioinformatician_JR4343",
+   "employer_url": "https://www.ebi.ac.uk/",
+   "last_verified": "2026-12-31",
+   "verification": "verified",
+   "notes": "Bacterial, archaeal, fungal and protist genome resources, including pangenomes. Applications without a cover letter are not considered; closing date 11 January 2027.",
+   "id": "embl-ebi-ensembl-microbes-2027",
+   "title": "Ensembl Microbes Bioinformatician",
+   "organisation": "EMBL-European Bioinformatics Institute (EMBL-EBI)",
+   "department": "Ensembl Microbes team",
+   "city": "Hinxton",
+   "country": "United Kingdom",
+   "type": "Full-time"
+  },
   {
    "id": "ja-dtz830",
    "title": "Senior Bioinformatics Research Software Engineer",
@@ -34,7 +143,7 @@
    "source_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190527",
    "application_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190527",
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=190527",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "",
    "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
@@ -73,7 +182,7 @@
    "source_url": "https://strathvacancies.engageats.co.uk/Vacancies/I/5816/0/476984/15019/research-associate-bbsrc-dreamtime-865184",
    "application_url": "https://strathvacancies.engageats.co.uk/Vacancies/I/5816/0/476984/15019/research-associate-bbsrc-dreamtime-865184",
    "employer_url": "https://strathvacancies.engageats.co.uk/Vacancies/I/5816/0/476984/15019/research-associate-bbsrc-dreamtime-865184",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "",
    "status_note": "Advert says the application window closed on 2026-01-04 while the stored deadline is 2027-01-04; left in place for a human to check."
@@ -109,7 +218,7 @@
    "source_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10597/?utm_medium=jobshare&utm_source=External+Job+Share",
    "application_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10597/?utm_medium=jobshare&utm_source=External+Job+Share",
    "employer_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10597/?utm_medium=jobshare&utm_source=External+Job+Share",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -144,7 +253,7 @@
    "source_url": "https://jobs.soton.ac.uk/3340126AF",
    "application_url": "https://jobs.soton.ac.uk/3340126AF",
    "employer_url": "https://jobs.soton.ac.uk/3340126AF",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "",
    "status_note": "Advert says the application window closed on 2026-03-20 while the stored deadline is 2027-01-22; left in place for a human to check."
@@ -182,7 +291,7 @@
    "source_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/jobs/preview/10493/?keyword=108391&mode=location",
    "application_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/jobs/preview/10493/?keyword=108391&mode=location",
    "employer_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/jobs/preview/10493/?keyword=108391&mode=location",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -218,7 +327,7 @@
    "source_url": "https://www.jobs.gla.ac.uk/job/bioinformatician-6118880?source=bing.com",
    "application_url": "https://www.jobs.gla.ac.uk/job/bioinformatician-6118880?source=bing.com",
    "employer_url": "https://www.jobs.gla.ac.uk/job/bioinformatician-6118880?source=bing.com",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -252,7 +361,7 @@
    "source_url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=120513",
    "application_url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=120513",
    "employer_url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=120513",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "",
    "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
@@ -289,7 +398,7 @@
    "source_url": "http://www.jobs.cam.ac.uk/job/58102",
    "application_url": "http://www.jobs.cam.ac.uk/job/58102",
    "employer_url": "http://www.jobs.cam.ac.uk/job/58102",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "",
    "status_note": "Source page could not be read on 2026-12-28 (HTTPError); kept because this listing was added by hand.",
@@ -326,7 +435,7 @@
    "source_url": "https://jobs.sussex.ac.uk/job/01c5a61f-486c-47f8-8c80-c5246b657afe",
    "application_url": "https://jobs.sussex.ac.uk/job/01c5a61f-486c-47f8-8c80-c5246b657afe",
    "employer_url": "https://jobs.sussex.ac.uk/job/01c5a61f-486c-47f8-8c80-c5246b657afe",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -362,7 +471,7 @@
    "source_url": "https://www.kcl.ac.uk/jobs/165025-senior-research-fellow-in-functional-genomics-and-sepsis-biology",
    "application_url": "https://www.kcl.ac.uk/jobs/165025-senior-research-fellow-in-functional-genomics-and-sepsis-biology",
    "employer_url": "https://www.kcl.ac.uk/jobs/165025-senior-research-fellow-in-functional-genomics-and-sepsis-biology",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -396,7 +505,7 @@
    "source_url": "https://www.bristol.ac.uk/jobs/find/details/?jobId=392841&jobTitle=Research%20Associate%20%2F%20Senior%20Research%20Associate%20in%20Cell%20and%20Developmental%20Biology",
    "application_url": "https://www.bristol.ac.uk/jobs/find/details/?jobId=392841&jobTitle=Research%20Associate%20%2F%20Senior%20Research%20Associate%20in%20Cell%20and%20Developmental%20Biology",
    "employer_url": "https://www.bristol.ac.uk/jobs/find/details/?jobId=392841&jobTitle=Research%20Associate%20%2F%20Senior%20Research%20Associate%20in%20Cell%20and%20Developmental%20Biology",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -431,7 +540,7 @@
    "source_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=189246",
    "application_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=189246",
    "employer_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=189246",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "",
    "status_note": "Source page could not be read on 2026-12-26 (HTTPError); kept because it was read on an earlier run."
@@ -469,7 +578,7 @@
    "source_url": "https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?jobId=30292&jobTitle=Research+Assistant+in+Functional+Genomics+%28Candida+auris%29",
    "application_url": "https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?jobId=30292&jobTitle=Research+Assistant+in+Functional+Genomics+%28Candida+auris%29",
    "employer_url": "https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?jobId=30292&jobTitle=Research+Assistant+in+Functional+Genomics+%28Candida+auris%29",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -503,7 +612,7 @@
    "source_url": "https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?nPostingId=18799&nPostingTargetId=30461&id=PMMFK026203F3VBQB8NLOV4CQ&LG=UK&languageSelect=UK&mask=ext",
    "application_url": "https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?nPostingId=18799&nPostingTargetId=30461&id=PMMFK026203F3VBQB8NLOV4CQ&LG=UK&languageSelect=UK&mask=ext",
    "employer_url": "https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?nPostingId=18799&nPostingTargetId=30461&id=PMMFK026203F3VBQB8NLOV4CQ&LG=UK&languageSelect=UK&mask=ext",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -537,7 +646,7 @@
    "source_url": "https://my.corehr.com/pls/coreportal_ucdp/erq_jobspec_details_form.jobspec?p_id=020310",
    "application_url": "https://my.corehr.com/pls/coreportal_ucdp/erq_jobspec_details_form.jobspec?p_id=020310",
    "employer_url": "https://my.corehr.com/pls/coreportal_ucdp/erq_jobspec_details_form.jobspec?p_id=020310",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -574,7 +683,7 @@
    "source_url": "https://www.kcl.ac.uk/jobs/164925-senior-research-fellow-in-human-genetic-variation-in-infectious-diseases",
    "application_url": "https://www.kcl.ac.uk/jobs/164925-senior-research-fellow-in-human-genetic-variation-in-infectious-diseases",
    "employer_url": "https://www.kcl.ac.uk/jobs/164925-senior-research-fellow-in-human-genetic-variation-in-infectious-diseases",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -612,7 +721,7 @@
    "source_url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=121333",
    "application_url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=121333",
    "employer_url": "https://my.corehr.com/pls/ulivrecruit/erq_jobspec_version_4.display_form?p_company=1&p_internal_external=E&p_display_in_irish=N&p_process_type=&p_applicant_no=&p_form_profile_detail=&p_display_apply_ind=Y&p_refresh_search=Y&p_recruitment_id=121333",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "",
    "status_note": "Source page could not be read on 2026-12-26 (TimeoutError); kept because it was read on an earlier run."
@@ -648,7 +757,7 @@
    "source_url": "https://newcastle-university.contactrh.com/jobs/11046/44614471",
    "application_url": "https://newcastle-university.contactrh.com/jobs/11046/44614471",
    "employer_url": "https://newcastle-university.contactrh.com/jobs/11046/44614471",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -684,7 +793,7 @@
    "source_url": "https://jobs.cranfield.ac.uk/vacancy/research-fellow-in-plant-science-624808.html",
    "application_url": "https://jobs.cranfield.ac.uk/vacancy/research-fellow-in-plant-science-624808.html",
    "employer_url": "https://jobs.cranfield.ac.uk/vacancy/research-fellow-in-plant-science-624808.html",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -718,7 +827,7 @@
    "source_url": "https://university-of-sheffield.contactrh.com/jobs/11046/44618071",
    "application_url": "https://university-of-sheffield.contactrh.com/jobs/11046/44618071",
    "employer_url": "https://university-of-sheffield.contactrh.com/jobs/11046/44618071",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -752,7 +861,7 @@
    "source_url": "https://careers.exeter.ac.uk/vacancies/2222/graduate-research-assistant.html",
    "application_url": "https://careers.exeter.ac.uk/vacancies/2222/graduate-research-assistant.html",
    "employer_url": "https://careers.exeter.ac.uk/vacancies/2222/graduate-research-assistant.html",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -785,7 +894,7 @@
    "source_url": "https://hrservices.plymouth.ac.uk/tlive_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID=789450a1sE&WVID=1602750fTZ&LANG=USA",
    "application_url": "https://hrservices.plymouth.ac.uk/tlive_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID=789450a1sE&WVID=1602750fTZ&LANG=USA",
    "employer_url": "https://hrservices.plymouth.ac.uk/tlive_webrecruitment/wrd/run/ETREC107GF.open?VACANCY_ID=789450a1sE&WVID=1602750fTZ&LANG=USA",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -819,7 +928,7 @@
    "source_url": "https://jobs.helsinki.fi/job/Helsinki-Postdoctoral-Researcher-in-Functional-Cancer-Genomics/1379414757/",
    "application_url": "https://jobs.helsinki.fi/job/Helsinki-Postdoctoral-Researcher-in-Functional-Cancer-Genomics/1379414757/",
    "employer_url": "https://www.helsinki.fi/en/about-us/careers/open-positions",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -852,7 +961,7 @@
    "source_url": "https://jobs.helsinki.fi/job/H%C3%A4meenlinna-Postdoctoral-Researcher-in-Winter-Ecology-of-Arctic-Lakes/1379191857/",
    "application_url": "https://jobs.helsinki.fi/job/H%C3%A4meenlinna-Postdoctoral-Researcher-in-Winter-Ecology-of-Arctic-Lakes/1379191857/",
    "employer_url": "https://www.helsinki.fi/en/about-us/careers/open-positions",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -887,7 +996,7 @@
    "source_url": "https://jobs.helsinki.fi/job/Helsinki-Postdoctoral-and-doctoral-researchers-in-plant-developmental-biology/1379748757/",
    "application_url": "https://jobs.helsinki.fi/job/Helsinki-Postdoctoral-and-doctoral-researchers-in-plant-developmental-biology/1379748757/",
    "employer_url": "https://www.helsinki.fi/en/about-us/careers/open-positions",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -920,7 +1029,7 @@
    "source_url": "https://jobs.helsinki.fi/job/Helsinki-3-Postdoctoral-Researcher-positions-in-Biodiversity-Science-and-Statistical-Ecology/1379662657/",
    "application_url": "https://jobs.helsinki.fi/job/Helsinki-3-Postdoctoral-Researcher-positions-in-Biodiversity-Science-and-Statistical-Ecology/1379662657/",
    "employer_url": "https://www.helsinki.fi/en/about-us/careers/open-positions",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": ""
   },
@@ -952,7 +1061,7 @@
    "source_url": "https://euraxess.ec.europa.eu/jobs/490418",
    "application_url": "https://www.imtlucca.it/jobopportunity/procedura-valutazione-comparativa-conferimento-1-posizione-post-doctoral-fellow-17",
    "employer_url": "https://www.imtlucca.it/jobopportunity/procedura-valutazione-comparativa-conferimento-1-posizione-post-doctoral-fellow-17",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "Found on EURAXESS (offer 490418) and confirmed on the organisation's own page https://www.imtlucca.it/jobopportunity/procedura-valutazione-comparativa-conferimento-1-posizione-post-doctoral-fellow-17 on 2026-12-24.",
    "disciplines": [
@@ -993,7 +1102,7 @@
    "source_url": "https://brain.broadinstitute.org/jobs/dms_2.45155/",
    "application_url": "https://brain.broadinstitute.org/jobs/dms_2.45155/",
    "employer_url": "https://www.broadinstitute.org/",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "Data management for a single-cell brain atlas consortium; includes data release work with NeMO and NDA."
   },
@@ -1031,7 +1140,7 @@
    "source_url": "https://external-careers.jobs.unsw.edu.au/jobs/research-associate-level-a-molecular-diagnostics-biosensing-applications-sydney-nsw-nsw-australia",
    "application_url": "https://external-careers.jobs.unsw.edu.au/jobs/research-associate-level-a-molecular-diagnostics-biosensing-applications-sydney-nsw-nsw-australia",
    "employer_url": "https://www.unsw.edu.au/",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "Project with Biopoint Pty Ltd, reported to Professor Ewa Goldys; position number 544945."
   },
@@ -1067,7 +1176,7 @@
    "source_url": "https://jobs.smartrecruiters.com/TheUniversityOfAuckland/744000167516695-research-assistant-fixed-term-until-september-2027-te-kura-matauranga-koiora-school-of-biological-sciences",
    "application_url": "https://jobs.smartrecruiters.com/TheUniversityOfAuckland/744000167516695-research-assistant-fixed-term-until-september-2027-te-kura-matauranga-koiora-school-of-biological-sciences",
    "employer_url": "https://www.auckland.ac.nz/",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "Supports research animal care and compliance in the School of Biological Sciences.",
    "status_note": "Deadline read from the advert's own application window (2027-01-05)."
@@ -1105,7 +1214,7 @@
    "source_url": "https://www.hbku.edu.qa/en/careers/scientist-enviromental-health-in-arid-regions",
    "application_url": "https://www.hbku.edu.qa/en/careers/scientist-enviromental-health-in-arid-regions",
    "employer_url": "https://www.hbku.edu.qa/",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "Leads applied research on how air pollutants affect health in arid, urbanised environments; epidemiology and toxicology methods."
   },
@@ -1142,7 +1251,7 @@
    "source_url": "https://apply.interfolio.com/177004",
    "application_url": "https://apply.interfolio.com/177004",
    "employer_url": "https://www.kaust.edu.sa/",
-   "last_verified": "2026-12-31",
+   "last_verified": "2026-12-30",
    "verification": "verified",
    "notes": "Supports data-driven reef fisheries research, working with ecological, social and economic datasets."
   }
