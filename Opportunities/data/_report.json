@@ -53,23 +53,8 @@
   }
  ],
  "merged": [],
- "verified": 121,
+ "verified": 123,
  "failed": [
-  {
-   "id": "eu-490450",
-   "url": "https://euraxess.ec.europa.eu/jobs/490450",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "eu-490447",
-   "url": "https://euraxess.ec.europa.eu/jobs/490447",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "eu-490680",
-   "url": "https://euraxess.ec.europa.eu/jobs/490680",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   {
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
@@ -627,19 +612,14 @@
   },
   {
    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "<urlopen error timed out>"
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "url": "https://careers.mapmygenome.in/",
    "error": "HTTP Error 500: Internal Server Error"
   }
  ],
- "archived": [
-  {
-   "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
-   "deadline": "2026-12-30"
-  }
- ],
+ "archived": [],
  "closing_soon": [
   {
    "title": "Project Associate-I - plant genetic resources and improvement",
@@ -808,26 +788,11 @@
    "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
  ],
- "leads": [
-  {
-   "title": "[AY26-27] Faculty of Health Sciences - Precision Medicine and Health Tech",
-   "organisation": "VIN UNIVERSITY",
-   "deadline": "2027-12-29",
-   "url": "https://euraxess.ec.europa.eu/jobs/490788"
-  }
- ],
+ "leads": [],
  "sources": [
   {
    "source": "University of Helsinki open positions",
@@ -837,11 +802,11 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 59,
-   "fresh": 59,
-   "leads": 1,
+   "scanned": 0,
+   "fresh": 0,
+   "leads": 0,
    "published": 0,
-   "queued": 1
+   "queued": 0
   },
   {
    "source": "Eurofins (India, industry)",

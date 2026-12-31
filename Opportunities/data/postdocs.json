@@ -593,7 +593,7 @@
    "status_note": "Source page could not be read on 2026-12-31 (URLError); kept because this listing was added by hand.",
    "curated": true,
    "card_note": "Alfaisal's careers site is on a holding page while it is upgraded, so the advert cannot be opened right now. Check the role is still open before applying.",
-   "unread_count": 12
+   "unread_count": 13
   },
   {
    "id": "mpi-ab-nematode-sociality-2027",
@@ -771,15 +771,14 @@
    "source_url": "https://euraxess.ec.europa.eu/jobs/490450",
    "application_url": "https://lu.varbi.com/en/what:job/jobID:1004550/type:job/where:39/apply:1",
    "employer_url": "https://lu.varbi.com/en/what:job/jobID:1004550/type:job/where:39/apply:1",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "verification": "verified",
    "notes": "Found on EURAXESS (offer 490450) and confirmed on the organisation's own page https://lu.varbi.com/en/what:job/jobID:1004550/type:job/where:39/apply:1 on 2026-12-26.",
    "disciplines": [
     "Biochemistry",
     "Wet lab"
    ],
-   "status_note": "Source page could not be read on 2026-12-31 (HTTPError); kept because it was read on an earlier run.",
-   "unread_count": 1
+   "status_note": "Source page could not be read on 2026-12-31 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "eu-490447",
@@ -809,15 +808,14 @@
    "source_url": "https://euraxess.ec.europa.eu/jobs/490447",
    "application_url": "https://jobs.helmholtz-muenchen.de/jobposting/ba94065a5b6136f8d38cae4c5f290e645acbddc5?ref=helmholtz",
    "employer_url": "https://jobs.helmholtz-muenchen.de/jobposting/ba94065a5b6136f8d38cae4c5f290e645acbddc5?ref=helmholtz",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "verification": "verified",
    "notes": "Found on EURAXESS (offer 490447) and confirmed on the organisation's own page https://jobs.helmholtz-muenchen.de/jobposting/ba94065a5b6136f8d38cae4c5f290e645acbddc5?ref=helmholtz on 2026-12-26.",
    "disciplines": [
     "Genetics and genomics",
     "Wet lab"
    ],
-   "status_note": "Source page could not be read on 2026-12-31 (HTTPError); kept because it was read on an earlier run.",
-   "unread_count": 1
+   "status_note": "Source page could not be read on 2026-12-31 (HTTPError); kept because it was read on an earlier run."
   },
   {
    "id": "eu-490605",
@@ -883,7 +881,7 @@
    "source_url": "https://euraxess.ec.europa.eu/jobs/490680",
    "application_url": "https://jobs.dkfz.de/en/jobs/169053/postdoctoral-researcher-in-explainable-ai-for-3d-histopathology-in-colon-cancer?mtm_campaign=hgf&mtm_kwd=job-en",
    "employer_url": "https://jobs.dkfz.de/en/jobs/169053/postdoctoral-researcher-in-explainable-ai-for-3d-histopathology-in-colon-cancer?mtm_campaign=hgf&mtm_kwd=job-en",
-   "last_verified": "2026-12-30",
+   "last_verified": "2026-12-31",
    "verification": "verified",
    "disciplines": [
     "AI and ML in biology",
@@ -891,7 +889,6 @@
     "Bioinformatics"
    ],
    "notes": "Found on EURAXESS (offer 490680); the advert on DKFZ's own job site gives the closing date as 20 January 2027 and accepts a completed master's, with a PhD preferred. Two years, extendable.",
-   "unread_count": 1,
    "status_note": "Source page could not be read on 2026-12-31 (HTTPError); kept because it was read on an earlier run."
   }
  ]
