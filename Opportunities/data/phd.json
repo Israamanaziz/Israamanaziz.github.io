@@ -1597,15 +1597,17 @@
    "id": "eu-490709",
    "title": "PHD-AI (DOCTORATE NATIONAL) HEALTH AND LIFE SCIENCE AREA - 42nd CYCLE - ACADEMIC YEAR 2026/2027 - 2nd Session",
    "organisation": "Università Campus Bio-Medico di Roma",
-   "department": "",
+   "department": "PhD in Artificial Intelligence (National Doctorate), Health and Life Science Area, Università Campus Bio-Medico di Roma",
    "city": "Roma",
    "country": "Italy",
    "type": "PhD position",
    "contract": "To be defined",
    "sector": "Academic / university",
    "experience": "PhD applicant",
-   "qualification": "See advert",
-   "research_areas": [],
+   "qualification": "Master's degree; selection by qualifications and interview (see the call and its Annex A)",
+   "research_areas": [
+    "Artificial intelligence in health and life sciences"
+   ],
    "salary": "Not specified",
    "funding": "",
    "visa": "Not specified",
@@ -1620,6 +1622,7 @@
    "last_verified": "2026-12-30",
    "verification": "verified",
    "disciplines": [
+    "AI and ML in biology",
     "Healthcare and clinical"
    ],
    "notes": "Found on EURAXESS (offer 490709) and confirmed on the organisation's own page https://www.unicampus.it/bando/bando-dottorato-di-ricerca-in-intelligenza-artificiale-dottorato-nazionale-area-salute-e-scienze-della-vita-xlii-ciclo/ on 2026-12-30.",

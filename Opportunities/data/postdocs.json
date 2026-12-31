@@ -857,19 +857,23 @@
    "id": "eu-490680",
    "title": "Postdoctoral Researcher in Explainable AI for 3D Histopathology in Colon Cancer",
    "organisation": "Deutsches Krebsforschungszentrum",
-   "department": "",
+   "department": "Division of Digital Prevention, Diagnostics and Therapy Guidance, German Cancer Research Center (DKFZ)",
    "city": "Heidelberg",
    "country": "Germany",
-   "type": "PhD position",
+   "type": "Postdoctoral",
    "contract": "To be defined",
    "sector": "Academic / university",
-   "experience": "PhD applicant",
-   "qualification": "See advert",
-   "research_areas": [],
+   "experience": "Postdoctoral candidate",
+   "qualification": "Completed master's degree, preferably a PhD, in computer science, data science, biomedical engineering, physics, mathematics or a related field, with deep learning for image analysis",
+   "research_areas": [
+    "Explainable AI",
+    "Computational pathology",
+    "Deep learning for image analysis"
+   ],
    "salary": "Not specified",
    "funding": "",
    "visa": "Not specified",
-   "deadline": "2027-01-26",
+   "deadline": "2027-01-20",
    "posted": "",
    "added": "2026-12-30",
    "status": "open",
@@ -880,9 +884,11 @@
    "last_verified": "2026-12-30",
    "verification": "verified",
    "disciplines": [
-    "Healthcare and clinical"
+    "AI and ML in biology",
+    "Healthcare and clinical",
+    "Bioinformatics"
    ],
-   "notes": "Found on EURAXESS (offer 490680) and confirmed on the organisation's own page https://jobs.dkfz.de/en/jobs/169053/postdoctoral-researcher-in-explainable-ai-for-3d-histopathology-in-colon-cancer?mtm_campaign=hgf&mtm_kwd=job-en on 2026-12-30."
+   "notes": "Found on EURAXESS (offer 490680); the advert on DKFZ's own job site gives the closing date as 20 January 2027 and accepts a completed master's, with a PhD preferred. Two years, extendable."
   }
  ]
 }
