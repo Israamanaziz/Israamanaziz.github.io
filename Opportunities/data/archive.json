@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "id": "csmcri-project-associate-i-mmp025302-2026",
@@ -334,6 +334,158 @@
    "verification": "verified",
    "notes": "Work is data analysis, computational modelling and programming (R/Python/Matlab) on clinical data for type 2 diabetes. Advert states 1-2 years of experience and an age limit under 30. Applications by email plus hard copy to the address in the advert.",
    "status_note": "Deadline passed (2026-12-30); moved to the archive on 2026-12-31."
+  },
+  {
+   "id": "hy-1378045257",
+   "title": "Doctoral Researcher, tree ecophysiology",
+   "organisation": "University of Helsinki",
+   "department": "Faculty of Science",
+   "city": "Helsinki",
+   "country": "Finland",
+   "type": "PhD position",
+   "contract": "Fixed term",
+   "sector": "Academic / university",
+   "experience": "PhD applicant",
+   "qualification": "See advert",
+   "research_areas": [
+    "Plant biology"
+   ],
+   "disciplines": [
+    "Physiology",
+    "Botany",
+    "Plant biology"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-31",
+   "posted": "",
+   "added": "2026-12-23",
+   "status": "closed",
+   "source": "University of Helsinki - official open positions",
+   "source_url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher%2C-tree-ecophysiology/1378045257/",
+   "application_url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher%2C-tree-ecophysiology/1378045257/",
+   "employer_url": "https://www.helsinki.fi/en/about-us/careers/open-positions",
+   "last_verified": "2027-01-01",
+   "verification": "verified",
+   "notes": "",
+   "status_note": "Deadline passed (2026-12-31); moved to the archive on 2027-01-01."
+  },
+  {
+   "id": "dst-csri-post-doctoral-fellowship-2026",
+   "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
+   "organisation": "Department of Science and Technology (DST), Government of India",
+   "department": "CSRI Division - cognitive science",
+   "city": "New Delhi",
+   "country": "India",
+   "type": "Postdoctoral fellowship",
+   "contract": "Two years",
+   "sector": "Government fellowship",
+   "experience": "Postdoctoral candidate",
+   "qualification": "PhD in science, engineering or an allied area of cognitive science; a submitted thesis also counts. Age limit 40.",
+   "research_areas": [
+    "Cognitive science",
+    "Neuroscience",
+    "AI/ML"
+   ],
+   "disciplines": [
+    "Neuroscience",
+    "Life sciences"
+   ],
+   "salary": "Rs 67,000 a month plus HRA, and Rs 2 lakh a year for research costs",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-31",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "closed",
+   "source": "Department of Science and Technology - official scheme page",
+   "source_url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
+   "application_url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
+   "employer_url": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
+   "last_verified": "2027-01-01",
+   "verification": "verified",
+   "curated": true,
+   "notes": "Proposals go in through the UPMS portal, no hard copies. Permanent employees are not eligible. Shortlisted applicants present to an expert committee. Queries: Dr. Vandana Singh, CSRI Division, vandana.singh@nic.in.",
+   "apply_url": "https://upms.meity.gov.in",
+   "status_note": "Deadline passed (2026-12-31); moved to the archive on 2027-01-01."
+  },
+  {
+   "id": "ja-abc290",
+   "title": "Postdoctoral Fellow - acetylcholine signalling in tomato under combined salinity and drought stress",
+   "organisation": "United Arab Emirates University",
+   "department": "College of Science",
+   "city": "Al Ain",
+   "country": "United Arab Emirates",
+   "type": "Postdoctoral",
+   "contract": "Full-time",
+   "sector": "Academic / university",
+   "experience": "Postdoctoral candidate",
+   "qualification": "PhD in plant biology, plant molecular biology, plant physiology, plant biotechnology or biochemistry",
+   "research_areas": [
+    "Plant stress physiology",
+    "Salinity and drought stress",
+    "Acetylcholine signalling",
+    "Transcriptomics",
+    "Proteomics"
+   ],
+   "disciplines": [
+    "Physiology",
+    "Genetics and genomics",
+    "Plant biology"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-31",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "closed",
+   "source": "United Arab Emirates University - official jobs site",
+   "source_url": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5390",
+   "application_url": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5390",
+   "employer_url": "https://www.uaeu.ac.ae/en/",
+   "last_verified": "2027-01-01",
+   "verification": "verified",
+   "notes": "Studies how acetylcholine improves stress tolerance in tomato under combined salinity and drought, combining physiology, biochemistry, transcriptomics and proteomics.",
+   "status_note": "Deadline passed (2026-12-31); moved to the archive on 2027-01-01."
+  },
+  {
+   "id": "ja-48f5f4",
+   "title": "Post Doc. Fellow / Research Associate / Research Assistant - Pharmacotherapy",
+   "organisation": "United Arab Emirates University",
+   "department": "College of Medicine and Health Sciences",
+   "city": "Al Ain",
+   "country": "United Arab Emirates",
+   "type": "Postdoctoral",
+   "contract": "12 to 24 months, full-time",
+   "sector": "Academic / university",
+   "experience": "Postdoctoral candidate",
+   "qualification": "See advert",
+   "research_areas": [
+    "Pharmacotherapy",
+    "Clinical pharmacy",
+    "Medication management"
+   ],
+   "disciplines": [
+    "Healthcare and clinical",
+    "Life sciences"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2026-12-31",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "closed",
+   "source": "United Arab Emirates University - official jobs site",
+   "source_url": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5466",
+   "application_url": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5466",
+   "employer_url": "https://www.uaeu.ac.ae/en/",
+   "last_verified": "2027-01-01",
+   "verification": "verified",
+   "notes": "Postgraduate research training post in pharmacotherapy; the advert lists fellow, research associate and research assistant levels.",
+   "status_note": "Deadline passed (2026-12-31); moved to the archive on 2027-01-01."
   }
  ]
 }

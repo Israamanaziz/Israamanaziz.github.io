@@ -1,14 +1,7 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "new": [],
  "updated": [
-  {
-   "id": "hy-1378045257",
-   "file": "phd.json",
-   "title": "Doctoral Researcher, tree ecophysiology",
-   "organisation": "University of Helsinki",
-   "fields": []
-  },
   {
    "id": "hy-1379415357",
    "file": "phd.json",
@@ -52,17 +45,8 @@
    "fields": []
   }
  ],
- "merged": [
-  {
-   "kept": "uoh-jrf-pa-systems-computational-biology-2026",
-   "kept_file": "india-jobs.json",
-   "dropped": "uoh-jrf-pa-systems-computational-biology-2026",
-   "dropped_file": "archive.json",
-   "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
-   "fields": []
-  }
- ],
- "verified": 133,
+ "merged": [],
+ "verified": 134,
  "failed": [
   {
    "id": "ntu-ra-bioinformatics-ai-2027",
@@ -70,18 +54,8 @@
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "id": "eu-490509",
-   "url": "https://euraxess.ec.europa.eu/jobs/490509",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "eu-490450",
-   "url": "https://euraxess.ec.europa.eu/jobs/490450",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "id": "eu-490447",
-   "url": "https://euraxess.ec.europa.eu/jobs/490447",
+   "id": "embl-ebi-ensembl-microbes-2027",
+   "url": "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Bioinformatician_JR4343",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -126,12 +100,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
+   "url": "https://www.jobs.ac.uk/job/DTZ636/postdoctoral-research-fellow-in-cancer-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTZ636/postdoctoral-research-fellow-in-cancer-genomics",
+   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -151,17 +125,17 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTX452/research-fellow-cancer-and-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DUB380/phd-studentship-the-development-of-therapeutic-antibodies-to-diverse-equine-viruses",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -201,12 +175,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUA465/research-assistant-in-advanced-t-cell-therapeutics",
+   "url": "https://www.jobs.ac.uk/job/DUA452/research-assistant-in-advanced-t-cell-therapeutics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUA452/research-assistant-in-advanced-t-cell-therapeutics",
+   "url": "https://www.jobs.ac.uk/job/DUA465/research-assistant-in-advanced-t-cell-therapeutics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -371,17 +345,7 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTW170/research-assistant-rare-disease-functional-genomics-temporary-22-months",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -391,7 +355,17 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTN274/phd-studentship-historical-genomics-of-the-declining-red-squirrel-in-britain",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTZ189/research-fellow-in-genomic-data-science-and-genetic-epidemiology-3571126af",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -421,7 +395,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
+   "url": "https://www.jobs.ac.uk/job/DTY301/senior-research-fellow-in-human-genetic-variation-in-infectious-diseases",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTX387/postdoctoral-research-associate-in-psychiatric-genetics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -431,12 +410,7 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTY301/senior-research-fellow-in-human-genetic-variation-in-infectious-diseases",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTX387/postdoctoral-research-associate-in-psychiatric-genetics",
+   "url": "https://www.jobs.ac.uk/job/DUB649/two-post-doctoral-research-associate-positions-in-1-molecular-bacterial-pathogenesis-and-2-bacterial-pathogen-genomics-and-amr",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -456,7 +430,7 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL160/phd-studentship-functional-interpretation-of-human-nf1-genetic-variation-using-precision-genome-editing-and-in-vivo-phenotyping",
+   "url": "https://www.jobs.ac.uk/job/DUB464/research-assistant-research-associate-fixed-term",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -536,11 +510,6 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUB709/phd-studentship-underpinning-knowledge-to-test-and-inform-bracken-control-strategies",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTQ433/phd-studentship-future-proofing-ecosystem-restoration-in-the-tropics-through-understanding-if-manipulating-seed-sources-can-increase-climate-resilience",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
@@ -552,6 +521,11 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTQ482/university-assistant-professor-associate-professor",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DUB709/phd-studentship-underpinning-knowledge-to-test-and-inform-bracken-control-strategies",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -640,14 +614,30 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
    "url": "https://careers.mapmygenome.in/",
    "error": "HTTP Error 500: Internal Server Error"
   }
  ],
  "archived": [
   {
-   "title": "Junior Research Fellow / Project Associate - Systems and Computational Biology",
-   "deadline": "2026-12-30"
+   "title": "Doctoral Researcher, tree ecophysiology",
+   "deadline": "2026-12-31"
+  },
+  {
+   "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
+   "deadline": "2026-12-31"
+  },
+  {
+   "title": "Postdoctoral Fellow - acetylcholine signalling in tomato under combined salinity and drought stress",
+   "deadline": "2026-12-31"
+  },
+  {
+   "title": "Post Doc. Fellow / Research Associate / Research Assistant - Pharmacotherapy",
+   "deadline": "2026-12-31"
   }
  ],
  "closing_soon": [
@@ -688,6 +678,10 @@
    "deadline": "2027-01-04"
   },
   {
+   "title": "Research Fellow in Laboratory and Computational Systems Biology Cancer Research",
+   "deadline": "2027-01-08"
+  },
+  {
    "title": "Research Assistant in Cancer Vaccine Epitope Discovery & Future mRNA Manufacturing",
    "deadline": "2027-01-04"
   },
@@ -706,6 +700,10 @@
   {
    "title": "Research Associate (Commercialisation of Vaccines for Plants)",
    "deadline": "2027-01-03"
+  },
+  {
+   "title": "Developmental cognitive neuroscience: EEG and fNIRS",
+   "deadline": "2027-01-08"
   },
   {
    "title": "Research Assistant - School of Biological Sciences",
@@ -780,10 +778,6 @@
    "deadline": "2027-01-05"
   },
   {
-   "title": "Doctoral Researcher, tree ecophysiology",
-   "deadline": "2026-12-31"
-  },
-  {
    "title": "7 fully funded PhD student positions in the computational & experimental plant sciences",
    "deadline": "2027-01-05"
   },
@@ -794,6 +788,10 @@
   {
    "title": "Postdoc in population genomics - adaptation in landrace rye",
    "deadline": "2027-01-07"
+  },
+  {
+   "title": "Postdoctoral researcher in Molecular Plant Pathology",
+   "deadline": "2027-01-08"
   },
   {
    "title": "Senior Postdoctoral Research Assistant in Bioinformatics",
@@ -812,30 +810,34 @@
    "deadline": "2027-01-04"
   },
   {
-   "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
-   "deadline": "2026-12-31"
-  },
-  {
    "title": "Research Fellow - Preclinical Neuroscience and Research Leadership",
    "deadline": "2027-01-06"
   },
   {
-   "title": "Postdoctoral Fellow - acetylcholine signalling in tomato under combined salinity and drought stress",
-   "deadline": "2026-12-31"
-  },
-  {
-   "title": "Post Doc. Fellow / Research Associate / Research Assistant - Pharmacotherapy",
-   "deadline": "2026-12-31"
-  },
-  {
    "title": "Postdoctoral position in de novo antibody and protein binder design",
    "deadline": "2027-01-06"
+  },
+  {
+   "title": "Summer Program 2027 - Internship Course",
+   "deadline": "2027-01-08"
+  },
+  {
+   "title": "IRIS@NUS - Internship and Research Immersion in Singapore",
+   "deadline": "2027-01-08"
   }
  ],
  "watch_changes": [
   {
    "url": "https://admissions.kaust.edu.sa/study/internships",
    "note": "Application period stated but not readable; check the closing date by hand."
+  },
+  {
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
+   "note": "Page content changed since the last check - read it for new postings."
+  },
+  {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
   },
   {
    "url": "https://www.nbri.res.in/",
@@ -846,14 +848,14 @@
  "sources": [
   {
    "source": "University of Helsinki open positions",
-   "scanned": 22,
-   "leads": 7,
+   "scanned": 21,
+   "leads": 6,
    "published": 0
   },
   {
    "source": "EURAXESS",
-   "scanned": 0,
-   "fresh": 0,
+   "scanned": 10,
+   "fresh": 10,
    "leads": 0,
    "published": 0,
    "queued": 0
