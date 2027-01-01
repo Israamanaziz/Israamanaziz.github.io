@@ -49,11 +49,6 @@
  "verified": 129,
  "failed": [
   {
-   "id": "ntu-ra-bioinformatics-ai-2027",
-   "url": "https://ntu.wd3.myworkdayjobs.com/en-US/Careers/job/Research-Assistant--Bioinformatics-and-AI-_R00026629",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
    "id": "sanger-generative-genomics-2027",
    "url": "https://sanger.wd103.myworkdayjobs.com/en-US/WellcomeSangerInstitute/job/Staff-Scientist---Generative-Genomics_JR104220",
    "error": "HTTP Error 429: Too Many Requests"
@@ -818,6 +813,10 @@
   {
    "url": "https://admissions.kaust.edu.sa/study/internships",
    "note": "Application period stated but not readable; check the closing date by hand."
+  },
+  {
+   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "note": "Page content changed since the last check - read it for new postings."
   },
   {
    "url": "https://www.nbri.res.in/",
