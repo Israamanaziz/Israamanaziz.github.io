@@ -46,11 +46,16 @@
   }
  ],
  "merged": [],
- "verified": 134,
+ "verified": 129,
  "failed": [
   {
    "id": "ntu-ra-bioinformatics-ai-2027",
    "url": "https://ntu.wd3.myworkdayjobs.com/en-US/Careers/job/Research-Assistant--Bioinformatics-and-AI-_R00026629",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "sanger-generative-genomics-2027",
+   "url": "https://sanger.wd103.myworkdayjobs.com/en-US/WellcomeSangerInstitute/job/Staff-Scientist---Generative-Genomics_JR104220",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -622,24 +627,7 @@
    "error": "HTTP Error 500: Internal Server Error"
   }
  ],
- "archived": [
-  {
-   "title": "Doctoral Researcher, tree ecophysiology",
-   "deadline": "2026-12-31"
-  },
-  {
-   "title": "CSRI Post Doctoral Fellowship (CSRI-PDF)",
-   "deadline": "2026-12-31"
-  },
-  {
-   "title": "Postdoctoral Fellow - acetylcholine signalling in tomato under combined salinity and drought stress",
-   "deadline": "2026-12-31"
-  },
-  {
-   "title": "Post Doc. Fellow / Research Associate / Research Assistant - Pharmacotherapy",
-   "deadline": "2026-12-31"
-  }
- ],
+ "archived": [],
  "closing_soon": [
   {
    "title": "CSIR-CCMB: project posts in muscle mRNA biology and TB immunology (notification 1226/A)",
@@ -832,14 +820,6 @@
    "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
@@ -854,8 +834,8 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 10,
-   "fresh": 10,
+   "scanned": 0,
+   "fresh": 0,
    "leads": 0,
    "published": 0,
    "queued": 0
