@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "contract": "Temporary, 1.0 FTE, 38 hours",
@@ -55,7 +55,7 @@
    "salary": "EUR 3,204 gross per month in year one, rising to EUR 4,051 in year four (CAO-NU scale P)",
    "funding": "",
    "visa": "Not specified",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-06",
    "posted": "",
    "added": "2026-12-31",
    "status": "open",
@@ -63,9 +63,9 @@
    "source_url": "https://www.wur.nl/en/vacancy/two-phd-positions-quantitative-genetics-infectious-disease-transmission",
    "application_url": "https://www.wur.nl/en/vacancy/two-phd-positions-quantitative-genetics-infectious-disease-transmission",
    "employer_url": "https://www.wur.nl/",
-   "last_verified": "2027-01-01",
+   "last_verified": "2027-01-02",
    "verification": "verified",
-   "notes": "Two posts, one on PRRSV transmission in pigs with Topigs Norsvin, one on white spot virus in shrimp with Hendrix Genetics, alongside the Roslin Institute and INRAE. Apply before 7 January 2027.",
+   "notes": "Two posts, one on PRRSV transmission in pigs with Topigs Norsvin, one on white spot virus in shrimp with Hendrix Genetics, alongside the Roslin Institute and INRAE. Apply before 7 January 2027. The page summary says \"Apply before 7-1-2027\" but its text says \"apply up to and including 6 January 2027\", so the earlier date is used.",
    "id": "wur-quant-genetics-infectious-disease-2027",
    "title": "Two PhD positions in quantitative genetics of infectious disease transmission",
    "organisation": "Wageningen University & Research",
@@ -1702,6 +1702,43 @@
    ],
    "notes": "Found on EURAXESS (offer 490709) and confirmed on the organisation's own page https://www.unicampus.it/bando/bando-dottorato-di-ricerca-in-intelligenza-artificiale-dottorato-nazionale-area-salute-e-scienze-della-vita-xlii-ciclo/ on 2026-12-30.",
    "status_note": "Source page could not be read on 2026-12-30 (HTTPError); kept because it was read on an earlier run."
+  },
+  {
+   "contract": "Part-time 65%, limited to 36 months",
+   "sector": "University hospital",
+   "experience": "PhD applicant",
+   "qualification": "Master's degree in bioinformatics, medical informatics, biomedicine or a comparable field, with solid R and/or Python, statistics and multivariable modelling",
+   "research_areas": [
+    "Metabolomics and proteomics data processing",
+    "Paediatric risk models and machine learning",
+    "Single-cell and urine omics"
+   ],
+   "disciplines": [
+    "Bioinformatics",
+    "Biomedicine",
+    "Data science"
+   ],
+   "salary": "TV-L E13, usual for the role",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-18",
+   "posted": "",
+   "added": "2027-01-02",
+   "status": "open",
+   "source": "University Hospital Tübingen - official job portal",
+   "source_url": "https://jobs.medizin.uni-tuebingen.de/Job/8236/PhD-Student-in-Bioinformatics-Pediatric-Kidney-Disease",
+   "application_url": "https://jobs.medizin.uni-tuebingen.de/Job/8236/PhD-Student-in-Bioinformatics-Pediatric-Kidney-Disease",
+   "employer_url": "https://www.medizin.uni-tuebingen.de/",
+   "last_verified": "2027-01-02",
+   "verification": "verified",
+   "notes": "University Hospital for Pediatric and Adolescent Medicine, Translational Cardiorenal Medicine group. Work spans the 4C and GCKD cohorts, from omics quality control to paediatric risk models. Index number 8236; apply by 18 January 2027 with CV and cover letter.",
+   "id": "tuebingen-bioinformatics-kidney-phd-2027",
+   "title": "PhD Student in Bioinformatics, Paediatric Kidney Disease",
+   "organisation": "University Hospital Tübingen",
+   "department": "University Hospital for Pediatric and Adolescent Medicine, Translational Cardiorenal Medicine",
+   "city": "Tübingen",
+   "country": "Germany",
+   "type": "PhD position"
   }
  ]
 }

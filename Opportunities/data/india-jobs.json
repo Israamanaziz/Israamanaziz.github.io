@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "contract": "Temporary, contractual",
@@ -300,6 +300,79 @@
    "verification": "verified",
    "notes": "Rolling advertisement IITDH/PS/Rec/01/2026-2027: no last date, applications stay valid for 180 days and must be updated on the portal to stay in the pool. Posts are filled as projects need them; shortlisted candidates are called for an interview. The application form is linked from the institute's Other Recruitment page. Queries: recruit.rndprojectstaff@iitdh.ac.in. The same page currently carries a BSBE Project Assistant post under Dr Badri Nath Dubey (DBT-RRF), closing 25 December 2026.",
    "curated": true
+  },
+  {
+   "contract": "Temporary, contractual, coterminous with the project",
+   "sector": "BRIC-DBT institute",
+   "experience": "Not specified",
+   "qualification": "Master's degree with first class in life sciences or computational biology and four years of research experience, or a doctoral degree; age below 40 as on 10 January 2027",
+   "research_areas": [
+    "Paediatric rare genetic disorders",
+    "Genomics and cytogenetics",
+    "NGS library preparation and variant interpretation"
+   ],
+   "disciplines": [
+    "Life sciences",
+    "Genomics",
+    "Computational biology"
+   ],
+   "salary": "Rs 42,000 + 16% HRA per month",
+   "funding": "",
+   "visa": "Not applicable - Indian nationals",
+   "deadline": "2027-01-10",
+   "posted": "2026-12-21",
+   "added": "2027-01-02",
+   "status": "open",
+   "source": "BRIC-Institute of Life Sciences - official advertisement 45/2026 (PDF)",
+   "source_url": "https://www.ils.res.in/wp-content/uploads/2026/12/Advt-no-45-2026.pdf",
+   "application_url": "https://app.ils.res.in/apply.php?post=U1BBIChEci4gUC5WLiBSYW1jaGFuZGVyKV8yMTM=",
+   "employer_url": "https://www.ils.res.in/advertisements/",
+   "last_verified": "2027-01-02",
+   "verification": "verified",
+   "notes": "DBT Mission Program on Paediatric Rare Genetic Disorders, Dr P.V. Ramchander. Wet lab and analysis: DNA/RNA isolation, MLPA, Sanger sequencing, NGS library preparation, variant interpretation and reporting. One post; apply online by 10 January 2027, shortlist published 13 January.",
+   "id": "ils-senior-project-associate-2027",
+   "title": "BRIC-ILS: Senior Project Associate, paediatric rare genetic disorders",
+   "organisation": "BRIC-Institute of Life Sciences (ILS), Bhubaneswar",
+   "department": "DBT Mission Program on Pediatric Rare Genetic Disorders",
+   "city": "Bhubaneswar",
+   "country": "India",
+   "type": "Project position"
+  },
+  {
+   "contract": "Six months, extendable on review",
+   "sector": "Grant-in-aid cancer research institute (Dept. of Atomic Energy)",
+   "experience": "Not specified",
+   "qualification": "M.Sc. in life sciences or biotechnology with a national-level exam (UGC-CSIR, DBT or ICMR); two years of cancer biology experience preferred; a one-year M.Sc. is not considered",
+   "research_areas": [
+    "Cancer pain",
+    "Intranasal nano-neuropeptide delivery"
+   ],
+   "disciplines": [
+    "Life sciences",
+    "Cancer biology",
+    "Biotechnology"
+   ],
+   "salary": "Rs 48,100 per month consolidated (Rs 37,000 + 30% HRA)",
+   "funding": "",
+   "visa": "Not applicable - Indian nationals",
+   "deadline": "2027-01-18",
+   "posted": "2026-12-30",
+   "added": "2027-01-02",
+   "status": "open",
+   "source": "ACTREC, Tata Memorial Centre - official advertisement ACTREC/ADVT-256/2026 (PDF)",
+   "source_url": "https://www.actrec.gov.in/sites/default/files/2026-12/Final%20ADVT-256-Junior%20Research%20Fellow..pdf",
+   "application_url": "https://www.actrec.gov.in/sites/default/files/2026-12/Final%20ADVT-256-Junior%20Research%20Fellow..pdf",
+   "employer_url": "https://www.actrec.gov.in/jobs",
+   "last_verified": "2027-01-02",
+   "verification": "verified",
+   "notes": "Walk-in interview on 18 January 2027, Meeting Room-I, 3rd floor, Khanolkar Shodhika, Kharghar, Navi Mumbai; report between 10:00 and 10:30 with originals and self-attested copies plus Aadhaar and a photograph. Result-awaited candidates are not eligible.",
+   "id": "actrec-jrf-cancer-pain-2027",
+   "title": "ACTREC: Junior Research Fellow, cancer pain project",
+   "organisation": "Advanced Centre for Treatment, Research and Education in Cancer (ACTREC), Tata Memorial Centre",
+   "department": "Project on intranasal nano-endogenous-neuropeptide delivery",
+   "city": "Navi Mumbai",
+   "country": "India",
+   "type": "Project position"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "contract": "Fixed term, subject to German rules for scientific training",
@@ -998,6 +998,82 @@
     "Bioinformatics"
    ],
    "notes": "Found on EURAXESS (offer 490680); the advert on DKFZ's own job site gives the closing date as 20 January 2027 and accepts a completed master's, with a PhD preferred. Two years, extendable."
+  },
+  {
+   "contract": "Fixed-term postdoctoral appointment under Swedish university terms",
+   "sector": "Academic / university",
+   "experience": "Postdoctoral candidate",
+   "qualification": "Doctoral degree from Sweden or an equivalent degree from another country; a degree completed no more than three years before the deadline is an advantage",
+   "research_areas": [
+    "Microbial evolution",
+    "Eukaryote-prokaryote interactions",
+    "Evolution of multicellularity",
+    "Endosymbionts"
+   ],
+   "disciplines": [
+    "Evolutionary biology",
+    "Microbiology",
+    "Genomics"
+   ],
+   "salary": "See advert (Stockholm University postdoctoral agreement)",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-15",
+   "posted": "2026-12-28",
+   "added": "2027-01-02",
+   "status": "open",
+   "source": "Stockholm University - official vacancy notice, Department of Ecology, Environment and Plant Sciences",
+   "source_url": "https://www.su.se/english/divisions/department-of-ecology-environment-and-plant-sciences/news/articles/2026-12-28-deep-seeks-postdoctoral-fellow-to-study-microbial-interactions-and-the-evolution-of-multicellularity",
+   "application_url": "https://su.varbi.com/en/what:job/jobID:993980",
+   "employer_url": "https://www.su.se/",
+   "last_verified": "2027-01-02",
+   "verification": "verified",
+   "notes": "New group led by Jennah Dharamshi, based at SciLifeLab Campus Solna. Two lines of work: bacteria and the unicellular relatives of animals, and how transitions to multicellularity reshaped endosymbiont genomes. Apply by 15 January 2027 in Stockholm University's own Varbi system.",
+   "id": "su-microbial-evolution-postdoc-2027",
+   "title": "Postdoctoral Fellow in Microbial Evolution",
+   "organisation": "Stockholm University",
+   "department": "Department of Ecology, Environment and Plant Sciences (DEEP), SciLifeLab",
+   "city": "Stockholm (Solna)",
+   "country": "Sweden",
+   "type": "Postdoctoral"
+  },
+  {
+   "contract": "24-month employment contract with CSIC",
+   "sector": "Research institute (Severo Ochoa centre of excellence)",
+   "experience": "Postdoctoral candidate",
+   "qualification": "PhD held no more than three years at the deadline, with documented career breaks able to extend that; applicants must not have lived or worked in Spain for more than six months in the three years before the deadline",
+   "research_areas": [
+    "Plant development",
+    "Environmental adaptation",
+    "Crop productivity",
+    "Plant molecular and cellular biology"
+   ],
+   "disciplines": [
+    "Plant biology",
+    "Molecular biology",
+    "Biotechnology"
+   ],
+   "salary": "About EUR 44,000 gross per year, with Spanish social security cover and project research expenses",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-02-28",
+   "posted": "2027-01-01",
+   "added": "2027-01-02",
+   "status": "open",
+   "source": "Instituto de Biología Celular y Molecular de Plantas (IBMCP, CSIC) - official call",
+   "source_url": "https://ibmcp.upv.es/ibmcp-call-for-postdoctoral-fellowships-2027/",
+   "application_url": "https://ibmcp.upv.es/ibmcp-call-for-postdoctoral-fellowships-2027/",
+   "employer_url": "https://ibmcp.upv.es/",
+   "last_verified": "2027-01-02",
+   "verification": "verified",
+   "notes": "Eight two-year posts under the centre's Severo Ochoa programme. Apply in English to ochoa@ibmcp.upv.es between 1 January and 28 February 2027, ranking up to three projects; contracts start between June and December 2027.",
+   "id": "ibmcp-severo-ochoa-postdocs-2027",
+   "title": "Eight postdoctoral positions, Severo Ochoa programme",
+   "organisation": "Instituto de Biología Celular y Molecular de Plantas (IBMCP-CSIC)",
+   "department": "Severo Ochoa Centre of Excellence programme",
+   "city": "Valencia",
+   "country": "Spain",
+   "type": "Postdoctoral"
   }
  ]
 }
