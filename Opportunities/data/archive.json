@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": "csmcri-project-associate-i-mmp025302-2026",
@@ -486,6 +486,44 @@
    "verification": "verified",
    "notes": "Postgraduate research training post in pharmacotherapy; the advert lists fellow, research associate and research assistant levels.",
    "status_note": "Deadline passed (2026-12-31); moved to the archive on 2027-01-01."
+  },
+  {
+   "id": "ja-d5956b",
+   "title": "Research Scientist - Environmental Health in Arid Regions",
+   "organisation": "Hamad Bin Khalifa University",
+   "department": "Qatar Environment and Energy Research Institute (QEERI)",
+   "city": "Doha",
+   "country": "Qatar",
+   "type": "Full-time",
+   "contract": "Full-time",
+   "sector": "Research institute",
+   "experience": "Not specified",
+   "qualification": "PhD (see advert)",
+   "research_areas": [
+    "Environmental health",
+    "Air pollution and health",
+    "Environmental epidemiology",
+    "Toxicology"
+   ],
+   "disciplines": [
+    "Healthcare and clinical",
+    "Life sciences"
+   ],
+   "salary": "Not specified",
+   "funding": "",
+   "visa": "Not specified",
+   "deadline": "2027-01-01",
+   "posted": "2026-12-25",
+   "added": "2026-12-25",
+   "status": "closed",
+   "source": "Hamad Bin Khalifa University - official careers site",
+   "source_url": "https://www.hbku.edu.qa/en/careers/scientist-enviromental-health-in-arid-regions",
+   "application_url": "https://www.hbku.edu.qa/en/careers/scientist-enviromental-health-in-arid-regions",
+   "employer_url": "https://www.hbku.edu.qa/",
+   "last_verified": "2027-01-02",
+   "verification": "verified",
+   "notes": "Leads applied research on how air pollutants affect health in arid, urbanised environments; epidemiology and toxicology methods.",
+   "status_note": "Deadline passed (2027-01-01); moved to the archive on 2027-01-02."
   }
  ]
 }

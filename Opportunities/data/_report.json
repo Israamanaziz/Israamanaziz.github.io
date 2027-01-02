@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "new": [],
  "updated": [
   {
@@ -46,17 +46,17 @@
   }
  ],
  "merged": [],
- "verified": 129,
+ "verified": 133,
  "failed": [
   {
-   "id": "sanger-generative-genomics-2027",
-   "url": "https://sanger.wd103.myworkdayjobs.com/en-US/WellcomeSangerInstitute/job/Staff-Scientist---Generative-Genomics_JR104220",
-   "error": "HTTP Error 429: Too Many Requests"
+   "id": "actrec-jrf-cancer-pain-2027",
+   "url": "https://www.actrec.gov.in/sites/default/files/2026-12/Final%20ADVT-256-Junior%20Research%20Fellow..pdf",
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
   },
   {
-   "id": "embl-ebi-ensembl-microbes-2027",
-   "url": "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Bioinformatician_JR4343",
-   "error": "HTTP Error 429: Too Many Requests"
+   "id": "ja-dtv311",
+   "url": "https://careers.exeter.ac.uk/vacancies/2222/graduate-research-assistant.html",
+   "error": "HTTP Error 530: <none>"
   },
   {
    "id": "alfaisal-postdoc-biosensors",
@@ -175,12 +175,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUA452/research-assistant-in-advanced-t-cell-therapeutics",
+   "url": "https://www.jobs.ac.uk/job/DUA465/research-assistant-in-advanced-t-cell-therapeutics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DUA465/research-assistant-in-advanced-t-cell-therapeutics",
+   "url": "https://www.jobs.ac.uk/job/DUA452/research-assistant-in-advanced-t-cell-therapeutics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -350,12 +350,12 @@
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
+   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
    "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTL157/phd-studentship-functional-genomics-of-health-and-unhealthy-fat-distribution",
+   "url": "https://www.jobs.ac.uk/job/DTL133/phd-studentship-functional-genomic-approaches-to-convergent-mechanisms-in-chromatinopathies",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -376,11 +376,6 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DTL145/phd-studentship-decoding-the-rules-of-human-gene-interaction-networks-using-combinatorial-functional-genomics",
-   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
-  },
-  {
-   "source": "jobs.ac.uk discovery only",
-   "url": "https://www.jobs.ac.uk/job/DTY177/associate-lecturer-lecturer-eands",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -431,6 +426,11 @@
   {
    "source": "jobs.ac.uk discovery only",
    "url": "https://www.jobs.ac.uk/job/DUB464/research-assistant-research-associate-fixed-term",
+   "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
+  },
+  {
+   "source": "jobs.ac.uk discovery only",
+   "url": "https://www.jobs.ac.uk/job/DTL151/phd-studentship-dissecting-metabolic-heterogeneity-in-severe-mental-illness-through-genetic-clustering-and-single-cell-functional-genomics",
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
@@ -614,15 +614,16 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
    "url": "https://careers.mapmygenome.in/",
    "error": "HTTP Error 500: Internal Server Error"
   }
  ],
- "archived": [],
+ "archived": [
+  {
+   "title": "Research Scientist - Environmental Health in Arid Regions",
+   "deadline": "2027-01-01"
+  }
+ ],
  "closing_soon": [
   {
    "title": "CSIR-CCMB: project posts in muscle mRNA biology and TB immunology (notification 1226/A)",
@@ -693,16 +694,12 @@
    "deadline": "2027-01-05"
   },
   {
-   "title": "Research Scientist - Environmental Health in Arid Regions",
-   "deadline": "2027-01-01"
-  },
-  {
    "title": "PhD: how soil microbial composition shapes carbon cycle feedbacks",
    "deadline": "2027-01-05"
   },
   {
    "title": "Two PhD positions in quantitative genetics of infectious disease transmission",
-   "deadline": "2027-01-07"
+   "deadline": "2027-01-06"
   },
   {
    "title": "Doctoral Researcher (f/m/d), Generative AI in the Sciences (10 positions)",
@@ -815,7 +812,7 @@
    "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
-   "url": "https://www.jncasr.ac.in/fandeprogrammes",
+   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
    "note": "Page content changed since the last check - read it for new postings."
   },
   {
@@ -833,8 +830,8 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 0,
-   "fresh": 0,
+   "scanned": 8,
+   "fresh": 8,
    "leads": 0,
    "published": 0,
    "queued": 0
