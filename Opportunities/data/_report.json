@@ -46,13 +46,8 @@
   }
  ],
  "merged": [],
- "verified": 133,
+ "verified": 132,
  "failed": [
-  {
-   "id": "actrec-jrf-cancer-pain-2027",
-   "url": "https://www.actrec.gov.in/sites/default/files/2026-12/Final%20ADVT-256-Junior%20Research%20Fellow..pdf",
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
-  },
   {
    "id": "ja-dtv311",
    "url": "https://careers.exeter.ac.uk/vacancies/2222/graduate-research-assistant.html",
@@ -62,6 +57,11 @@
    "id": "alfaisal-postdoc-biosensors",
    "url": "https://jobs.alfaisal.edu/cos/pages/postdoctoral",
    "error": "<urlopen error timed out>"
+  },
+  {
+   "id": "ccmb-1226a-project-posts-2027",
+   "url": "https://www.ccmb.res.in/wp-content/uploads/2026/12/notif_1226A_24_12_2026_new.pdf",
+   "error": "The read operation timed out"
   },
   {
    "source": "jobs.ac.uk discovery only",
@@ -614,16 +614,15 @@
    "error": "Not added: confirm the exact vacancy on the organisation's official website or recruitment portal first."
   },
   {
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
    "url": "https://careers.mapmygenome.in/",
    "error": "HTTP Error 500: Internal Server Error"
   }
  ],
- "archived": [
-  {
-   "title": "Research Scientist - Environmental Health in Arid Regions",
-   "deadline": "2027-01-01"
-  }
- ],
+ "archived": [],
  "closing_soon": [
   {
    "title": "CSIR-CCMB: project posts in muscle mRNA biology and TB immunology (notification 1226/A)",
@@ -812,10 +811,6 @@
    "note": "Application period stated but not readable; check the closing date by hand."
   },
   {
-   "url": "https://www.ccmb.res.in/job-notifications/?category=project",
-   "note": "Page content changed since the last check - read it for new postings."
-  },
-  {
    "url": "https://www.nbri.res.in/",
    "note": "Page content changed since the last check - read it for new postings."
   }
@@ -830,8 +825,8 @@
   },
   {
    "source": "EURAXESS",
-   "scanned": 8,
-   "fresh": 8,
+   "scanned": 0,
+   "fresh": 0,
    "leads": 0,
    "published": 0,
    "queued": 0

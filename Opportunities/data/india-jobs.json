@@ -36,7 +36,9 @@
    "department": "Project positions, notification 1226/A dated 24 December 2026",
    "city": "Hyderabad",
    "country": "India",
-   "type": "Project position"
+   "type": "Project position",
+   "unread_count": 1,
+   "status_note": "Source page could not be read on 2027-01-02 (TimeoutError); kept because it was read on an earlier run."
   },
   {
    "id": "aganitha-scientist-bioinformatics-computational-biology-2026",
@@ -373,7 +375,6 @@
    "city": "Navi Mumbai",
    "country": "India",
    "type": "Project position",
-   "unread_count": 1,
    "status_note": "Source page could not be read on 2027-01-02 (URLError); kept because it was read on an earlier run."
   }
  ]
